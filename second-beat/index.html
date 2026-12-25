@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>回鼓 · 一招四解</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#28231f;background:#eee6d0;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(1120px,92vw);margin:0 auto;padding:26px 0 45px}
+aside{display:flex;align-items:center;justify-content:space-between;font-size:12px;letter-spacing:1px;border-top:4px double #39291f;border-bottom:1px solid #57453b;padding:8px 0}
+h1,h2{font-family:Georgia,'STKaiti','KaiTi','SimSun',serif;margin:0}
+h1{font-size:clamp(52px,7vw,98px);letter-spacing:.08em;line-height:1.1;white-space:nowrap}
+h2{font-size:clamp(23px,2.3vw,34px);line-height:1.42}
+.brand{display:flex;align-items:center;gap:14px}.stamp{padding:7px 5px;background:#ad3227;color:#ffebc2;letter-spacing:.28em;font:700 14px serif;writing-mode:vertical-rl;transform:rotate(4deg);border:1px solid #eee6d0;outline:2px solid #ad3227}
+header{margin:25px 0;display:flex;align-items:center;gap:clamp(20px,5vw,70px)}header p{margin:4px 0 0;font-size:15px}
+figure{margin:0;display:grid;grid-template-columns:minmax(0,1fr) 158px;gap:20px}
+video{width:100%;display:block;background:#141624;aspect-ratio:16/9}
+a{color:#873326;font-weight:600;text-underline-offset:4px}.cues{display:flex;flex-direction:column;border-block:2px solid #4b392e}
+button{font:inherit;color:inherit;padding:10px 0;border:0;cursor:pointer;text-align:left;background:none;display:flex;align-items:center;gap:9px}
+.cues button{border-bottom:1px solid #b8a98f;flex:1}.cues button b{font:italic 25px/1 Georgia,serif;color:#8f362a;min-width:40px}
+button:hover,button[aria-pressed=true]{color:#972c1e;background:#b6673714}button:focus-visible{outline:2px solid #a02721;outline-offset:2px}
+.cues button:last-child{border:0;font-weight:bold;color:#a23427}
+.seek{margin:14px 0 4px;display:flex;align-items:center;gap:12px}input{flex:1;min-width:0;accent-color:#a33626}
+output{font:700 19px Georgia,serif;min-width:94px}.seek button{padding:4px 10px;border:1px solid #86715d}
+.foot{display:flex;gap:24px;justify-content:space-between;border-top:1px solid #8d7c67;margin-top:14px;padding:13px 0}
+.foot p{font-size:14px;margin:0;max-width:830px}small{font-size:13px}#readout{min-height:2em;color:#572f26;font-weight:650}
+@media(max-width:780px){header{align-items:flex-start;flex-wrap:wrap;margin:18px 0;gap:12px}main{padding:12px 0;width:94vw}figure{grid-template-columns:1fr;gap:6px}
+.cues{flex-direction:row;flex-wrap:wrap;gap:0}.cues button{flex:1 1 33%;padding:9px 0;font-size:12px;gap:4px;border:none}
+.cues button b{min-width:29px;font-size:17px}.seek{gap:6px}.foot{flex-wrap:wrap}.brand .stamp{font-size:12px}#readout{font-size:14px}aside{letter-spacing:0}}
+</style></head>
+<body><main>
+<aside><b>TIDEPOSTLAB　 /　 影戏场</b><span>交手谱　·　卷一</span></aside>
+<header><div class="brand"><h1>回鼓</h1><span class="stamp">一招四解</span></div>
+<div><h2>防守晚一帧，掉血的换了人。</h2>
+<p>青鹭挥杖，朱狮接招。看第 71 帧留下的鼓印，42 帧以后再响一次。</p></div></header>
+<figure>
+<video id="film" playsinline controls preload="metadata" poster="cover.webp" aria-label="先演示对战，再并排比较不操作、起跳、提前防守和精准防守"><source src="preview.mp4" type="video/mp4"></video>
+<div class="cues" aria-label="关键帧">
+<button data-frame="71"><b>71</b> 重击留印</button>
+<button data-frame="100"><b>100</b> 起跳</button>
+<button data-frame="103"><b>103</b> 提前格挡</button>
+<button data-frame="109"><b>109</b> 精准格挡</button>
+<button data-frame="113"><b>113</b> 回响判定</button>
+<button id="play">从头看对战　↗</button>
+</div></figure>
+<div class="seek"><output id="frame">F 113 / 144</output><button id="prev" aria-label="上一帧">−</button><input id="scrub" type="range" min="48" max="144" value="113" aria-label="四格对照的战斗帧"><button id="next" aria-label="下一帧">＋</button></div>
+<div id="readout">点“113 回响判定”，对照四种选择。拖动时间线可以逐帧看。</div>
+<div class="foot"><p>每秒 60 个战斗帧。四格从同一局面出发，前 99 帧输入相同。第 113 帧回响到达时，防守按下后的第 1 到 7 帧能回敬。按下时刻从 106 改成 107，正好从第 8 帧移入第 7 帧。画面第三、四格分别在 103 和 109 开始防守，便于肉眼比较。另附 <a href="boundary.json">106 / 107 帧实测对照</a>。</p><a href="frames.json">逐帧数据 ↗</a></div>
+<small>《回鼓》原生 Canvas 2D 作品片段　 /　 角色、灯笼、场景与动作由程序绘制。对照段取自同一战斗引擎的四组输入，按慢速展示。　<a href="../cape-post/">另一款可玩作品《风岬邮差》</a></small>
+</main>
+<script>
+const el=id=>document.getElementById(id),v=el('film'),bar=el('scrub'),cue=Array.from(document.querySelectorAll('[data-frame]'));
+let pending=null,frames=null;
+const start=n=>258+(n-48)*2+(n>71?17:0)+(n>113?40:0);
+function display(n){
+  bar.value=n;
+  el('frame').value='F '+n+' / 144';
+  for(const b of cue)b.setAttribute('aria-pressed',+b.dataset.frame===n);
+  let msg=n<71?'出招前。红方还没有选择如何应对第二拍。':n<113?'距离第二拍还有 '+(113-n)+' 帧。四组输入从第 100 帧开始分开。':'看右下格。朱狮把回响打了回去，青鹭损失 12 点生命。';
+  if(frames&&n>=113){
+    let [a,b,c,d]=frames.data[n-48];
+    msg='留在原地，朱狮剩 '+a[1]+' 血。跳起剩 '+b[1]+' 血。提前防守剩 '+c[2]+' 架势。精准回敬后，青鹭剩 '+d[0]+' 血。'
+  }
+  el('readout').textContent=msg;
+}
+function seek(n){
+  n=Math.max(48,Math.min(144,n));v.pause();display(n);
+  if(v.readyState<1){pending=n;return}
+  pending=null;v.currentTime=(start(n)+.48)/30;
+}
+v.addEventListener('loadedmetadata',()=>{if(pending!==null)seek(pending)});
+v.addEventListener('timeupdate',()=>{
+  if(v.paused)return;
+  if(v.currentTime<8.6){el('frame').value='实战';el('readout').textContent='前半段是完整画幅的对战演示，四格对照从第 8.6 秒开始。';return}
+  for(let n=144;n>=48;n--)if(v.currentTime*30>=start(n)){display(n);break}
+});
+el('play').onclick=()=>{pending=null;v.currentTime=0;v.play().catch(()=>{el('readout').textContent='请点播放器中央的播放按钮。'})};
+bar.oninput=()=>seek(+bar.value);for(const b of cue)b.onclick=()=>seek(+b.dataset.frame);
+el('prev').onclick=()=>seek(+bar.value-1);el('next').onclick=()=>seek(+bar.value+1);
+if(location.hash==='#113')seek(113);
+fetch('frames.json').then(r=>r.json()).then(d=>{frames=d}).catch(()=>{});
+</script></body></html>

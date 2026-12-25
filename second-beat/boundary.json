@@ -1,0 +1,89 @@
+{
+  "fps": 60,
+  "origin": "A moves right for 51 fight frames, then taps K on 53. B holds L starting at guardFrom. No other inputs.",
+  "trials": [
+    {
+      "guardFrom": 106,
+      "age": 8,
+      "resolution": "block",
+      "HP": [
+        100,
+        83
+      ],
+      "guard": 46,
+      "events": [
+        {
+          "kind": "gong",
+          "at": 0
+        },
+        {
+          "kind": "cue",
+          "at": 53
+        },
+        {
+          "kind": "swing",
+          "at": 71
+        },
+        {
+          "kind": "mark",
+          "at": 71
+        },
+        {
+          "kind": "hit",
+          "at": 71,
+          "damage": 17
+        },
+        {
+          "kind": "echo",
+          "at": 113
+        },
+        {
+          "kind": "block",
+          "at": 113
+        }
+      ]
+    },
+    {
+      "guardFrom": 107,
+      "age": 7,
+      "resolution": "reflect",
+      "HP": [
+        88,
+        83
+      ],
+      "guard": 60,
+      "events": [
+        {
+          "kind": "gong",
+          "at": 0
+        },
+        {
+          "kind": "cue",
+          "at": 53
+        },
+        {
+          "kind": "swing",
+          "at": 71
+        },
+        {
+          "kind": "mark",
+          "at": 71
+        },
+        {
+          "kind": "hit",
+          "at": 71,
+          "damage": 17
+        },
+        {
+          "kind": "echo",
+          "at": 113
+        },
+        {
+          "kind": "reflect",
+          "at": 113,
+          "damage": 12
+        }
+      ]
+    }
+  ]
+}
