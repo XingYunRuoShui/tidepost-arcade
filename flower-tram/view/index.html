@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>海湾花电 · 17 路随车记录</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eae6d1;color:#263d3d;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{margin:22px auto;width:min(94vw,1250px)}header,nav,.position,.data,.scrub,footer{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+header{border-block:4px double #284a40;padding:10px 0}h1{font:900 clamp(26px,4vw,40px) 'SimSun',serif;margin:0}p{margin:0}small{font:700 13px/1.5 Consolas,monospace;letter-spacing:1px}
+nav{justify-content:flex-start;margin:12px 0}button{padding:7px 13px;border:1px solid #7e8b72;background:transparent;color:#2c4b41;font:700 14px/1.5 inherit;font-family:inherit;cursor:pointer}
+button:hover,button[aria-pressed=true]{background:#315947;color:#ffefc8}button:focus-visible{outline:3px solid #a43c2c}
+section{display:grid;grid-template-columns:minmax(0,1fr) 252px;gap:20px}video{width:100%;aspect-ratio:16/9;display:block;background:#1b302c;border:1px solid #443f2d}
+aside{border:1px solid #877b59;background:#f9f4dc;padding:18px;position:relative}aside h2{font-size:21px;line-height:1.33;margin:0 0 6px}
+aside p{font-size:14px}#events{display:grid;grid-template-columns:1fr;gap:0;border-top:1px dashed #6c7558;margin-top:12px}
+#events button{font:14px/1.5 system-ui;border:none;border-bottom:1px dashed #8a8565;padding:10px 0;text-align:left;display:flex;justify-content:space-between;align-items:center}
+#events button b{font:700 15px Consolas,monospace}#events button:hover{padding-inline:4px}
+article{min-width:0}.scrub{padding:9px 0;gap:6px}
+input{flex:1;min-width:85px;accent-color:#b54428}
+output{font:700 16px Consolas,monospace;color:#85351c}.plot{width:100%;height:auto;display:block;cursor:crosshair}
+.data{align-items:stretch;gap:0;border-block:2px solid #415443;margin:8px 0 12px}
+.data div{padding:8px 12px;border-right:1px dotted #807859;flex:1;min-width:115px;font-size:12px}.data div:last-child{border:none}
+.data strong{display:block;font:700 17px/1.6 system-ui;color:#85351c;white-space:nowrap}
+footer{font-size:13px;margin-top:15px}a{color:#844021;font-weight:700;text-underline-offset:3px}
+#message{font-weight:650;color:#284635;margin-bottom:5px}#status{min-width:80px}
+@media(max-width:940px){section{display:flex;flex-direction:column;gap:9px}#events{grid-template-columns:1fr 1fr;column-gap:23px}.data div{padding:6px 8px;min-width:105px}.data strong{font-size:15px}main{margin:10px auto}nav{gap:5px}button{padding:6px 8px}aside{padding:12px}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>海湾花电　随车记录</h1><small>17　/　花圃 ─ 报亭 ─ 影院 ─ 钟表铺</small></header>
+<nav id="trips" aria-label="选择车次"></nav>
+<section>
+<article>
+<video id="film" playsinline muted controls preload="metadata" aria-label="按键、画面与结果同步对照"></video>
+<div class="scrub"><button id="prev" aria-label="上一帧">−1</button><input id="bar" type="range" min="0" max="1" step="1" aria-label="帧号"><button id="next" aria-label="下一帧">+1</button><output id="pos"></output></div>
+<canvas width="960" height="112" id="chart" class="plot" aria-label="逐帧按键条，点击可定位"></canvas>
+</article>
+<aside><h2 id="name"></h2><p id="desc"></p><div id="events"></div></aside>
+</section>
+<div class="data">
+<div>车次 · 帧号<strong id="frame"></strong></div>
+<div>时间<strong id="stamp"></strong></div>
+<div>当前按键<strong id="buttons"></strong></div>
+<div>位置变化 / cm<strong id="loc"></strong></div>
+<div>速度 / cm/s<strong id="speed"></strong></div>
+<div>得分变化<strong id="score"></strong></div>
+<div>已送花束<strong id="gifts"></strong></div>
+</div>
+<p id="message"></p>
+<footer><span>每秒 30 帧。点击事件跳到动作发生的那一帧。按左右键逐帧，空格暂停或播放。画面右下角印有车次、帧号和机器可读的票码。</span><span><a href="../">开一趟花车</a>　<a id="file" href="#">查看本趟 JSONL</a>　<a href="../manifest.json">清单</a></span></footer>
+</main>
+<script src="records.js"></script>
+<script>
+'use strict';
+const el=name=>document.getElementById(name),bar=el('bar'),v=el('film'),chart=el('chart'),g=chart.getContext('2d');
+const keys=['D 前进','A 刹车','R 倒车','空格 递花'];
+const names={perfect:'准点递花',given:'收花',speed:'速度过快',range:'未到递花区',miss:'错过站点',depart:'离站',timeout:'时间耗尽',complete:'三束送达',partial:'部分送达'};
+let current=0,rows=[],index=0,goAfter=null,seq='',videoSerial=0;
+function update(n){
+ n=Math.min(rows.length-1,Math.max(0,n|0));index=n;const r=rows[n],q=n?rows[n-1]:[0,0,0,0,0,0,'running',''];
+ bar.value=n;el('pos').value=n+' / '+(rows.length-1);
+ el('frame').textContent=seq+' · '+String(n).padStart(4,'0');
+ el('stamp').textContent=(n/30).toFixed(3)+' s';
+ el('buttons').textContent=['D','A','R','Space'].filter((k,i)=>r[0]&(1<<i)).join(' + ')||'松开';
+ el('loc').textContent=q[1]+' → '+r[1];el('speed').textContent=String(r[2]);
+ el('score').textContent=q[5]+' → '+r[5];el('gifts').textContent=r[4]+' / 3';
+ const tag=r[7]?r[7].split('+').map(k=>names[k]||k).join(' · '):'行车中';
+ el('message').textContent=tag+'　·　视频时刻 '+n+'/30 秒　·　逐帧文件第 '+(n+1)+' 行';
+ for(let b of el('events').children)b.setAttribute('aria-pressed',Number(b.dataset.f)===n);
+ g.fillStyle='#f9f3db';g.fillRect(0,0,960,112);
+ const step=856/rows.length;
+ for(let i=0;i<4;i++){
+  g.font='bold 14px system-ui';g.fillStyle='#26443b';g.fillText(keys[i],10,i*26+21);
+  g.fillStyle='#d7d9bd';g.fillRect(95,i*26+8,856,16);
+  g.fillStyle=['#237563','#ae3e24','#86699c','#d9901e'][i];
+  for(let j=0;j<rows.length;j++)if(rows[j][0]&(1<<i))g.fillRect(95+j*step,i*26+8,Math.max(step+1,i===3?4:1),16)
+ }
+ g.fillStyle='#172523';g.fillRect(95+n*step,0,2,112)
+}
+function seek(n){
+ v.pause();update(n);
+ if(v.readyState<1){goAfter=index;return}
+ goAfter=null; v.currentTime=(index+.25)/30
+}
+function follow(){
+ if(!v.paused&&!v.ended)update(Math.floor(v.currentTime*30+.0001));
+ if(v.ended)update(rows.length-1)
+}
+function button(label,action){
+ const b=document.createElement('button');b.textContent=label;b.onclick=action;return b
+}
+function choose(i,frame=0){
+ current=i;let t=ledger.tracks[i];seq=t.id;rows=samples[i];bar.max=rows.length-1;
+ for(let [j,b] of [...el('trips').children].entries())b.setAttribute('aria-pressed',i===j);
+ el('name').textContent=t.id+'  '+t.label;el('desc').textContent=t.desc;
+ el('events').replaceChildren();
+ for(let e of t.events){
+   let b=button(names[e.kind]||e.kind,()=>seek(e.frame));b.dataset.f=e.frame;
+   const number=document.createElement('b');number.textContent='F'+String(e.frame).padStart(4,'0');
+   b.append(number);el('events').append(b)
+ }
+ el('file').href='../'+t.folder+'/frames.jsonl';
+ v.pause();v.src='../'+t.folder+'/screen.mp4';goAfter=frame;update(frame);v.load()
+}
+v.onloadedmetadata=()=>{if(goAfter!==null)seek(goAfter)};
+v.onended=follow;v.ontimeupdate=follow;
+v.onseeked=()=>{if(v.paused)update(Math.floor(v.currentTime*30+.0001))};
+v.onplay=()=>{
+ const token=++videoSerial;
+ if(v.requestVideoFrameCallback){
+  function step(_,meta){
+    if(token!==videoSerial||v.paused)return;
+    update(Math.round(meta.mediaTime*30));v.requestVideoFrameCallback(step)
+  }v.requestVideoFrameCallback(step)
+ }
+};
+bar.oninput=()=>seek(+bar.value);
+chart.onclick=e=>{let r=chart.getBoundingClientRect();seek(Math.floor(((e.clientX-r.left)*960/r.width-95)*rows.length/856))};
+el('prev').onclick=()=>seek(index-1);el('next').onclick=()=>seek(index+1);
+for(let [j,t] of ledger.tracks.entries())el('trips').append(button(t.id+' · '+t.label,()=>choose(j)));
+window.addEventListener('keydown',e=>{
+ if(e.target.matches('input,button,video'))return;
+ if(e.code==='ArrowRight'||e.code==='ArrowLeft'){e.preventDefault();seek(index+(e.code==='ArrowRight'?1:-1))}
+ if(e.code==='Space'){e.preventDefault();if(v.paused)v.play().catch(()=>{});else v.pause()}
+});
+const entry=location.hash.match(/^#([A-D])-(\d{1,4})$/);
+const j=entry?ledger.tracks.findIndex(t=>t.id===entry[1]):0;
+choose(Math.max(0,j),entry?+entry[2]:0);
+</script>
+</body></html>

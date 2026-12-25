@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>末班车，捎束花 · 海湾花电 17 路</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#293f39;background:#f5efd8;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif;
+background-image:repeating-linear-gradient(0deg,#775f2505 0px,#775f2505 1px,transparent 1px,transparent 4px)}
+main{width:min(94vw,1100px,calc(156vh - 170px));min-width:min(94vw,648px);margin:auto;padding:22px 0}
+header,.actions,.drive,.trainline,.line,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-top:6px double #2e564b;padding:16px 0 13px}.actions{gap:8px}
+h1{margin:0;font:900 clamp(24px,3.5vw,39px)/1.2 'STKaiti','KaiTi','SimSun',serif}p{margin:0}
+.line{color:#80563a;font:600 12px/1.6 ui-monospace,monospace;letter-spacing:1.2px}
+button{cursor:pointer;padding:8px 16px;background:#fff9dd;font:inherit;font-weight:650;color:#293f39;border:1.5px solid #294939;border-radius:2px;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+button:disabled{opacity:.5;cursor:default}.go,button:enabled:hover{background:#275b4a;color:#fff9d9}
+button:focus-visible,summary:focus-visible{outline:3px solid #c35532;outline-offset:2px}
+canvas{display:block;width:100%;aspect-ratio:16/9;border:2px solid #233f37;outline:0;touch-action:manipulation}
+.trainline{position:relative;justify-content:flex-start;gap:0;flex-wrap:nowrap;padding:0 0 10px;font-size:14px;color:#3a5547;font-weight:750}
+.trainline b{display:block;white-space:nowrap}.trainline i{flex:1;height:2px;background:#587267;margin:0 10px}
+.trainline b::before{content:'○';margin-right:5px}.trainline .here{color:#ad422c}.trainline .here::before{content:'●'}
+.trainline .done::before{content:'✓'}.trainline .miss{text-decoration:line-through;color:#8a755e}
+.drive{display:none}
+#note{margin-top:14px;color:#7e3021;font-weight:700;font-size:17px}footer{margin-top:13px;border-bottom:2px solid #325545;border-top:1px solid #325545;padding:13px 0;align-items:flex-start;font-size:14px;gap:9px}footer b{letter-spacing:1.2px}
+summary{font-weight:bold;color:#295442;cursor:pointer}details[open]{width:100%}li{margin:6px 0}
+a{color:#8f3725;text-decoration-color:#c89870;text-underline-offset:4px}
+@media(pointer:coarse),(max-width:750px){
+  .drive{display:flex;margin-top:14px;gap:6px;flex-wrap:nowrap}
+  .drive button{flex:1;touch-action:none;min-height:52px;font-size:16px;padding:3px 4px;box-shadow:0 3px #254337}
+  .drive button.on{background:#b2402f;color:#fff3cd;transform:translateY(3px);box-shadow:none}
+  main{width:96vw;min-width:0;padding:10px 0}header{gap:10px}.line{letter-spacing:0;font-size:11px}button{font-size:13px;padding:7px 11px}
+  .trainline{font-size:11px}.trainline i{margin:0 4px}#note{font-size:14px}footer{font-size:12px}.trainline b::before{margin-right:2px}
+}
+@media(pointer:coarse) and (max-height:510px) and (orientation:landscape){
+  main{max-width:145vh;padding:0}header{position:absolute;top:0;left:0;right:0;padding:3px;justify-content:center;border:0;z-index:2}
+  .name,.trainline,#record{display:none}header button{font-size:12px;padding:4px 8px}.drive{margin-top:4px}.drive button{min-height:39px}
+}
+</style>
+</head>
+<body><main>
+<header>
+  <div class="name"><h1>末班车，捎束花</h1><div class="line">海湾花电　HARBOR LINE　/　NO. 17</div></div>
+  <div class="actions">
+    <button id="record">看一趟补送</button><button id="pause" disabled>暂停</button><button id="go" class="go">发车 →</button>
+  </div>
+</header>
+<div class="trainline" aria-label="停靠路线"><b>花圃</b><i></i><b>海风报亭</b><i></i><b>星期六影院</b><i></i><b>钟表修理所</b></div>
+<canvas id="game" width="960" height="540" tabindex="0" aria-label="操纵载花的电车停在站牌旁，按空格递花。限时三十八秒。"></canvas>
+<div class="drive"><button data-k="1">前进</button><button data-k="2">刹车</button><button data-k="4">倒车</button><button data-k="8">递花</button></div>
+<div role="status" id="note">三站，三束花。车门下的小黄尖对准站牌，刹稳了再递。</div>
+<footer><b>D 前进　A 刹车　R 倒车　空格 递花　P 暂停</b>
+<details><summary>售票员的叮嘱</summary>
+<ol><li>一趟车开 38 秒。按住 D 或右方向键提速。松开只会滑行，快到站了记得按 A 或左方向键刹车。第一站离起点 24 米，新手可以在距离约 11 米时踩刹车。</li>
+<li>车门黄尖对准地上白条，离中心不超过 1.45 米，车速不超过 1.26 千米每小时，才收下这束花。按一次空格或“递花”。车身停在中央前后 35 厘米内多得 20 分。</li>
+<li>稍微开过了，按住 R 倒回去，A 也能刹住倒车。开过 6.5 米还没送，这站就错过了。递花占用 29 个后续时间步。时间用光即收车。</li>
+<li>“看一趟补送”由记录的按键驾驶，第一站先失手再追回。点发车可以随时自己上手。手指按住手机下方按键也能开。</li></ol>
+</details></footer>
+<p><a href="view/#B-135">想看这次失手？打开 B 车随车记录 ↗</a></p></main>
+<script src="car.js"></script><script src="street.js"></script><script src="example.js"></script><script src="drive.js"></script>
+</body></html>

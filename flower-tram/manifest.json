@@ -1,0 +1,49 @@
+{
+  "game": "末班车，捎束花",
+  "version": "line17-1.0.0",
+  "format": "line17-trace-v1",
+  "controller": "agent scripted policy, actual simulator steps, no human data",
+  "fps": 30,
+  "resolution": [
+    960,
+    540
+  ],
+  "firstFrame": 0,
+  "source": "state after applying input for the same f, presentation timestamp f/30 seconds",
+  "totalFrames": 295,
+  "tracks": [
+    {
+      "id": "B",
+      "label": "报亭这一站",
+      "desc": "刹车没踩稳，第一次递花失败。车子倒回报亭，第二次终于交到了收报人手里。这里截取前 295 帧。",
+      "folder": "tracks/B",
+      "frames": 295,
+      "seconds": 9.833333333333334,
+      "changes": 9,
+      "result": "excerpt",
+      "delivered": 1,
+      "score": 120,
+      "events": [
+        {
+          "frame": 135,
+          "kind": "speed",
+          "stop": 0,
+          "deltaCm": -86
+        },
+        {
+          "frame": 262,
+          "kind": "perfect",
+          "stop": 0,
+          "deltaCm": 13
+        },
+        {
+          "frame": 291,
+          "kind": "depart",
+          "stop": 1,
+          "deltaCm": -3457
+        }
+      ]
+    }
+  ],
+  "scope": "excerpt only"
+}
