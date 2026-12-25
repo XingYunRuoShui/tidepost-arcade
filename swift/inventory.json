@@ -1,0 +1,103 @@
+{
+  "project": "SWIFT / II",
+  "blender": "5.2.4 LTS",
+  "start": 1,
+  "end": 342,
+  "fps": 30,
+  "all_objects": {
+    "CAMERA": 8,
+    "CURVE": 103,
+    "FONT": 7,
+    "LIGHT": 4,
+    "MESH": 401
+  },
+  "materials": [
+    "Background | night blue",
+    "Blackened bronze",
+    "Brushed brass",
+    "Cut bone | resin",
+    "Deep petrol | linoleum",
+    "Enamel | inky blue",
+    "Gold leaf",
+    "Lacquer | cinnabar",
+    "Lacquer | flame",
+    "Lacquer | indigo",
+    "Lacquer | jade",
+    "Lacquer | sea glass",
+    "Walnut | oiled burl"
+  ],
+  "node_types": {
+    "ShaderNodeBsdfPrincipled": 13,
+    "ShaderNodeBump": 4,
+    "ShaderNodeMapping": 4,
+    "ShaderNodeOutputMaterial": 13,
+    "ShaderNodeTexCoord": 4,
+    "ShaderNodeTexNoise": 4,
+    "ShaderNodeValToRGB": 4
+  },
+  "groups": [
+    {
+      "name": "01  |  WORKING MECHANISM",
+      "count": 134,
+      "types": {
+        "MESH": 134
+      },
+      "rigid": {
+        "ACTIVE": 134
+      }
+    },
+    {
+      "name": "02  |  CABINET",
+      "count": 114,
+      "types": {
+        "CURVE": 4,
+        "MESH": 110
+      },
+      "rigid": {
+        "PASSIVE": 1
+      }
+    },
+    {
+      "name": "03  |  ENGRAVING",
+      "count": 128,
+      "types": {
+        "CURVE": 99,
+        "FONT": 7,
+        "MESH": 22
+      },
+      "rigid": {}
+    },
+    {
+      "name": "04  |  TILE MARQUETRY",
+      "count": 134,
+      "types": {
+        "MESH": 134
+      },
+      "rigid": {}
+    },
+    {
+      "name": "05  |  STUDIO",
+      "count": 13,
+      "types": {
+        "CAMERA": 8,
+        "LIGHT": 4,
+        "MESH": 1
+      },
+      "rigid": {}
+    }
+  ],
+  "modifier_types": {
+    "BEVEL": 246,
+    "SOLIDIFY": 15,
+    "WEIGHTED_NORMAL": 246
+  },
+  "external_images": 0,
+  "external_libraries": 0,
+  "font_mode": "built-in",
+  "rigid_bodies_with_transform_animation": 0,
+  "world": {
+    "substeps": 12,
+    "iterations": 28,
+    "disk_cache": false
+  }
+}
