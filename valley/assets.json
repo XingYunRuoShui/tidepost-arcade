@@ -1,0 +1,181 @@
+{
+  "blender": "5.2.4 LTS",
+  "file": "Watchline.blend",
+  "external_paths": 0,
+  "linked_blends": 0,
+  "file_images": 0,
+  "cache_files": 0,
+  "actions": 0,
+  "fonts": [
+    {
+      "name": "Bfont Regular",
+      "builtin": true,
+      "users": 20
+    }
+  ],
+  "host": "Valley | forest host",
+  "modifier": "Mixed forest | field controls",
+  "groups": [
+    "01 | Read land and line in plan",
+    "02 | Choose one of four local trees",
+    "03 | Planting limits",
+    "Fire-watch line | Mixed mountain forest"
+  ],
+  "library": {
+    "0 | Spire spruce": {
+      "vertices": 3410,
+      "faces": 5335,
+      "instances": 129
+    },
+    "1 | Blue fir": {
+      "vertices": 4082,
+      "faces": 6399,
+      "instances": 148
+    },
+    "2 | Yellow aspen": {
+      "vertices": 1722,
+      "faces": 2459,
+      "instances": 85
+    },
+    "3 | Rust rowan": {
+      "vertices": 1590,
+      "faces": 2371,
+      "instances": 91
+    }
+  },
+  "collections": {
+    "01 | PLANT HERE": {
+      "objects": 1,
+      "materials": [
+        "Meadow | altitude bands"
+      ],
+      "meshes": 1,
+      "curves": 0,
+      "missing_slots": 0
+    },
+    "02 | GUIDES - edit rail curve or move empty": {
+      "objects": 2,
+      "materials": [],
+      "meshes": 0,
+      "curves": 1,
+      "missing_slots": 0
+    },
+    "03 | TREE LIBRARY - 4 hidden originals": {
+      "objects": 4,
+      "materials": [
+        "Aspen | 0",
+        "Aspen | 1",
+        "Aspen | 2",
+        "Aspen | 3",
+        "Birch bark",
+        "Fissured bark",
+        "Mountain ash | 0",
+        "Mountain ash | 1",
+        "Mountain ash | 2",
+        "Mountain ash | 3",
+        "Silver fir | 0",
+        "Silver fir | 1",
+        "Silver fir | 2",
+        "Silver fir | 3",
+        "Spruce | 0",
+        "Spruce | 1",
+        "Spruce | 2",
+        "Spruce | 3"
+      ],
+      "meshes": 4,
+      "curves": 0,
+      "missing_slots": 0
+    },
+    "04 | STREAM AND GEOLOGY": {
+      "objects": 73,
+      "materials": [
+        "Alpine stream",
+        "Aspen | 1",
+        "Aspen | 2",
+        "Ballast",
+        "Basalt",
+        "Brass",
+        "Exposed earth",
+        "Foam and light",
+        "Graphite | powdercoat",
+        "Limestone | sun",
+        "Ochre seam",
+        "Paint | parchment",
+        "Schist | blue mica",
+        "Shale | cool",
+        "Slope | hay",
+        "Slope | heath",
+        "Slope | shadowed grass",
+        "Spruce | 1",
+        "Spruce | 2",
+        "Spruce | 3",
+        "Stonework | light",
+        "Summit | fresh frost"
+      ],
+      "meshes": 34,
+      "curves": 34,
+      "missing_slots": 0
+    },
+    "05 | THE CROSSING": {
+      "objects": 324,
+      "materials": [
+        "Ballast",
+        "Basalt",
+        "Dark heartwood",
+        "Girder paint",
+        "Graphite | powdercoat",
+        "Headlamps",
+        "Paint | parchment",
+        "Rail | shiny steel",
+        "Shale | cool",
+        "Stonework | light",
+        "Vermilion enamel"
+      ],
+      "meshes": 324,
+      "curves": 0,
+      "missing_slots": 0
+    },
+    "06 | AUTUMN LOCAL": {
+      "objects": 278,
+      "materials": [
+        "Brass",
+        "Carriage windows",
+        "Graphite | powdercoat",
+        "Headlamps",
+        "Honey enamel",
+        "Paint | parchment",
+        "Rail | shiny steel",
+        "Vermilion enamel"
+      ],
+      "meshes": 244,
+      "curves": 32,
+      "missing_slots": 0
+    },
+    "07 | FIRE WATCH": {
+      "objects": 145,
+      "materials": [
+        "Ballast",
+        "Carriage windows",
+        "Dark heartwood",
+        "Exposed heartwood",
+        "Fissured bark",
+        "Girder paint",
+        "Graphite | powdercoat",
+        "Honey enamel",
+        "Paint | parchment",
+        "Stonework | light",
+        "Vermilion enamel"
+      ],
+      "meshes": 144,
+      "curves": 0,
+      "missing_slots": 0
+    },
+    "08 | CAMERAS AND LIGHT": {
+      "objects": 8,
+      "materials": [],
+      "meshes": 0,
+      "curves": 0,
+      "missing_slots": 0
+    }
+  }
+}
