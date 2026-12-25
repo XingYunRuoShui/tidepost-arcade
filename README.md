@@ -2,6 +2,12 @@
 
 [打开作品页](https://xingyunruoshui.github.io/tidepost-arcade/)　·　[开电车](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)　·　[看一招四解](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/#113)　·　[送三封信](https://xingyunruoshui.github.io/tidepost-arcade/cape-post/)
 
+## 杉湾慢车 · 林场
+
+[![有小火车、红顶塔楼和一条绿河的秋日林场剖面](valley/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/valley/)
+
+护林员的木尺上，七米二到七米二一之间，夹着一棵花楸。把铁轨两边的留空线往外挪一小格，看看它还在不在。[多留一厘米](https://xingyunruoshui.github.io/tidepost-arcade/valley/#change)　·　[看火车过桥处](valley/preview.mp4)
+
 ## 借一盏蜗牛灯 · 夜巡
 
 [![戴着嫩芽雨帽的小满，左手托蜗牛，右手握伞](dew/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/dew/)

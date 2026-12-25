@@ -1,0 +1,221 @@
+{
+  "version": "5.2.4 LTS",
+  "system": "Fire-watch line | Mixed mountain forest",
+  "tree_library": [
+    "0 | Spire spruce",
+    "1 | Blue fir",
+    "2 | Yellow aspen",
+    "3 | Rust rowan"
+  ],
+  "nodes": {
+    "01 | Read land and line in plan": 17,
+    "02 | Choose one of four local trees": 15,
+    "03 | Planting limits": 15,
+    "Fire-watch line | Mixed mountain forest": 27
+  },
+  "external_libraries": 0,
+  "image_files": 0,
+  "cameras": [
+    "CAM 1 | Watershed",
+    "CAM 2 | River crossing",
+    "CAM 3 | Survey",
+    "CAM 4 | Lookout",
+    "CAM 5 | From upstream",
+    "CAM 6 | Timber line"
+  ],
+  "observations": {
+    "base": {
+      "name": "base",
+      "candidate_count": 1248,
+      "instances": 453,
+      "matched": 453,
+      "rail_verge_m": 3.4,
+      "bank_m": 0.52,
+      "line_m": 11.45,
+      "slope_limit_deg": 33.0,
+      "hut_radius_m": 5.5,
+      "min_rail_m": 3.440807,
+      "min_hut_m": 5.650623,
+      "max_slope_deg": 32.99525,
+      "min_z": 0.52972,
+      "max_z": 11.27498,
+      "max_xy_error_m": 3.1e-06,
+      "max_scale_error": 2e-07,
+      "rule_mismatches": 0,
+      "by_species": {
+        "0 | Spire spruce": 129,
+        "1 | Blue fir": 148,
+        "2 | Yellow aspen": 85,
+        "3 | Rust rowan": 91
+      }
+    },
+    "wide": {
+      "name": "wide",
+      "candidate_count": 1248,
+      "instances": 381,
+      "matched": 381,
+      "rail_verge_m": 7.2,
+      "bank_m": 0.52,
+      "line_m": 11.45,
+      "slope_limit_deg": 33.0,
+      "hut_radius_m": 5.5,
+      "min_rail_m": 7.204135,
+      "min_hut_m": 5.650623,
+      "max_slope_deg": 32.99525,
+      "min_z": 0.52972,
+      "max_z": 11.27498,
+      "max_xy_error_m": 3.1e-06,
+      "max_scale_error": 1e-07,
+      "rule_mismatches": 0,
+      "by_species": {
+        "0 | Spire spruce": 109,
+        "1 | Blue fir": 117,
+        "2 | Yellow aspen": 78,
+        "3 | Rust rowan": 77
+      }
+    },
+    "one_cm": {
+      "name": "one_cm",
+      "candidate_count": 1248,
+      "instances": 380,
+      "matched": 380,
+      "rail_verge_m": 7.21,
+      "bank_m": 0.52,
+      "line_m": 11.45,
+      "slope_limit_deg": 33.0,
+      "hut_radius_m": 5.5,
+      "min_rail_m": 7.248598,
+      "min_hut_m": 5.650623,
+      "max_slope_deg": 32.99525,
+      "min_z": 0.52972,
+      "max_z": 11.27498,
+      "max_xy_error_m": 3.1e-06,
+      "max_scale_error": 1e-07,
+      "rule_mismatches": 0,
+      "by_species": {
+        "0 | Spire spruce": 109,
+        "1 | Blue fir": 117,
+        "2 | Yellow aspen": 78,
+        "3 | Rust rowan": 76
+      }
+    },
+    "conifers": {
+      "name": "conifers",
+      "candidate_count": 1248,
+      "instances": 453,
+      "matched": 453,
+      "rail_verge_m": 3.4,
+      "bank_m": 0.52,
+      "line_m": 11.45,
+      "slope_limit_deg": 33.0,
+      "hut_radius_m": 5.5,
+      "min_rail_m": 3.440807,
+      "min_hut_m": 5.650623,
+      "max_slope_deg": 32.99525,
+      "min_z": 0.52972,
+      "max_z": 11.27498,
+      "max_xy_error_m": 3.1e-06,
+      "max_scale_error": 2e-07,
+      "rule_mismatches": 0,
+      "by_species": {
+        "0 | Spire spruce": 214,
+        "1 | Blue fir": 239
+      }
+    },
+    "parcel_B": {
+      "name": "parcel_B",
+      "candidate_count": 114,
+      "instances": 87,
+      "matched": 87,
+      "rail_verge_m": 3.4,
+      "bank_m": 0.52,
+      "line_m": 11.45,
+      "slope_limit_deg": 33.0,
+      "hut_radius_m": 3.1,
+      "min_rail_m": 3.479027,
+      "min_hut_m": 3.178272,
+      "max_slope_deg": 3.93293,
+      "min_z": 0.92418,
+      "max_z": 3.09577,
+      "max_xy_error_m": 0.0,
+      "max_scale_error": 1e-07,
+      "rule_mismatches": 0,
+      "by_species": {
+        "0 | Spire spruce": 22,
+        "1 | Blue fir": 25,
+        "2 | Yellow aspen": 14,
+        "3 | Rust rowan": 26
+      }
+    }
+  },
+  "one_cm_witness": [
+    {
+      "site_id": 642924111,
+      "rail_m": 7.204134941101074,
+      "hut_m": 9.76866340637207,
+      "elevation_m": 1.9162718057632446,
+      "grade_rad": 0.28655317425727844,
+      "slot": 3,
+      "scale_factor": 0.7921945452690125,
+      "keep": true,
+      "x": 6.776424407958984,
+      "y": -6.826481819152832,
+      "z": 1.9162718057632446,
+      "plan_m": 7.204135288941153
+    }
+  ],
+  "comparisons": {
+    "removed_count": 72,
+    "surviving_count": 381,
+    "max_shift_m": 0.0,
+    "removed_range_m": [
+      3.4408068579627895,
+      7.116683339339508
+    ],
+    "changed_to_conifer": 176,
+    "witnesses": [
+      {
+        "site_id": 1884084913,
+        "rail_m": 3.4408068656921387,
+        "hut_m": 28.797426223754883,
+        "elevation_m": 0.9252479672431946,
+        "grade_rad": 0.3126506209373474,
+        "slot": 1,
+        "scale_factor": 0.9795435070991516,
+        "keep": true,
+        "x": -12.139667510986328,
+        "y": -4.2858076095581055,
+        "z": 0.9252479672431946,
+        "plan_m": 3.4408068579627895
+      },
+      {
+        "site_id": -64652097,
+        "rail_m": 7.116683006286621,
+        "hut_m": 31.443159103393555,
+        "elevation_m": 1.1062064170837402,
+        "grade_rad": 0.44790220260620117,
+        "slot": 1,
+        "scale_factor": 0.8910237550735474,
+        "keep": true,
+        "x": -15.243130683898926,
+        "y": -9.442081451416016,
+        "z": 1.1062064170837402,
+        "plan_m": 7.116683339339508
+      },
+      {
+        "site_id": 642924111,
+        "rail_m": 7.204134941101074,
+        "hut_m": 9.76866340637207,
+        "elevation_m": 1.9162718057632446,
+        "grade_rad": 0.28655317425727844,
+        "slot": 3,
+        "scale_factor": 0.7921945452690125,
+        "keep": true,
+        "x": 6.776424407958984,
+        "y": -6.826481819152832,
+        "z": 1.9162718057632446,
+        "plan_m": 7.204135288941153
+      }
+    ]
+  }
+}
