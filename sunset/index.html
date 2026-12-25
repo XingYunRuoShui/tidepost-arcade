@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><title>晚霞罐头　/　南岸制罐所</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#112d3e">
+<style>
+*{box-sizing:border-box}html{background:#102838;color:#fff3cb;--gold:#ffc366;--faint:#b2c6c1;--ink:#142e3d;--blue:#428588;--red:#fa6740;--tone:#f6e7b9}
+body{margin:0;font:16px/1.7 "Microsoft YaHei","PingFang SC",sans-serif;background:radial-gradient(ellipse at 16% 26%,#174452,#102838 62%)}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}a:hover{color:var(--gold)}
+main{width:min(1210px,92%);margin:auto}
+nav,footer,.row,.name,.bar,.tick,.switch,.short{display:flex;align-items:center;justify-content:space-between;gap:12px}
+nav{padding:13px 0;border-bottom:3px double #b2a478;color:#fff0c5;font-size:14px}
+nav a:first-child{text-decoration:none}nav span{font:700 15px/1.5 Consolas,monospace;color:var(--gold);letter-spacing:.1em}
+header{display:grid;grid-template-columns:1.12fr 1fr;gap:5%;padding:37px 0 42px;align-items:center}
+.hero{position:relative}video{border:1px solid #6a9092;display:block;width:100%;aspect-ratio:5/6;max-height:min(74vh,715px);object-fit:contain;background:#112940}
+.hero .row{margin-top:9px;color:var(--faint);font-size:14px}h1,h2,p,figure{margin:0}
+.caps{font-size:15px;letter-spacing:.17em;color:var(--gold);font-weight:650}
+h1{font-size:clamp(44px,6.5vw,89px);line-height:1.13;letter-spacing:.025em;text-shadow:.048em .057em #b33722;transform:rotate(-2.6deg);margin:16px 0 35px}
+h1 b{display:inline-block;vertical-align:top;letter-spacing:0;transform:translate(.21em,-.5em) rotate(13deg);font:800 .245em/1.13 "Microsoft YaHei",sans-serif;color:var(--ink);background:var(--gold);padding:.34em .52em;text-shadow:none}
+p{margin:14px 0 18px;max-width:34em;line-height:1.87}
+.lead{font:600 clamp(20px,2.4vw,32px)/1.65 SimSun,"Songti SC",serif;color:#f7e8c7}
+.short{border-top:1px solid #79948b;border-bottom:1px solid #79948b;margin:23px 0 7px;padding:11px 0;text-align:left;color:var(--faint);font-size:13px}
+.short strong{display:block;font:600 clamp(24px,2.65vw,36px)/1.25 Georgia,serif;color:var(--gold);font-variant-numeric:lining-nums tabular-nums}
+.call{display:inline-block;color:#ffca79;font-weight:bold;letter-spacing:.09em;margin-top:14px}
+.board{padding:29px 0 30px;border-top:3px double #cdae74;scroll-margin-top:0}
+h2{font-size:clamp(25px,2.9vw,41px);line-height:1.26}
+.hat{display:flex;align-items:center;justify-content:space-between;gap:30px;margin-bottom:20px}.hat p{margin:0}
+.hat .caps{margin:0 0 7px;letter-spacing:.09em}
+.twin{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.twin figure{background:#eeddaf;outline:1px solid #ceb779;padding:7px;color:var(--ink)}
+.twin .pane{position:relative;background:#152c3b}
+.twin img{display:block;width:100%;height:clamp(415px,59vh,636px);object-fit:contain;background:#102434}
+figcaption{display:flex;align-items:center;justify-content:space-between;padding:6px 9px;gap:10px;font-weight:650;font-size:16px}
+figcaption em{font:700 16px Consolas,monospace;color:#a23120;font-style:normal}
+.title{border-top:1px solid #756344;padding:8px 8px 3px;font-size:14px;line-height:1.45}
+.inspector{padding:31px 0 36px;border-top:1px solid #7c977f}
+.inspector .row{align-items:baseline}
+.bar{display:grid;grid-template-columns:104px 1fr auto;gap:25px;padding:16px 0 21px}
+label{font-size:15px;font-weight:bold;white-space:nowrap}output{font:700 31px Consolas,monospace;color:var(--gold)}
+input{appearance:none;width:100%;height:7px;background:linear-gradient(to right,#fcbe53 var(--p,53%),#3b6571 var(--p,53%));cursor:ew-resize;border:0;margin:12px 0}
+input::-webkit-slider-thumb{appearance:none;width:17px;height:26px;background:#ff7049;box-shadow:0 0 0 2px var(--tone);border:0;clip-path:polygon(0 0,100% 0,100% 72%,50% 100%,0 72%)}
+.tick{font:13px "Microsoft YaHei",sans-serif;color:var(--faint);margin-top:2px}
+.switch{gap:6px}button{border:1px solid #fcd194;border-radius:0;padding:8px 16px;font:600 15px "Microsoft YaHei",sans-serif;color:var(--tone);background:none;min-height:42px;cursor:pointer;touch-action:manipulation}
+button:hover,button[aria-pressed=true]{color:#0e2734;background:var(--gold)}:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+.entry{background:#081f2e;border:1px solid #4d7476;padding:16px 14px 12px}
+canvas{width:100%;height:auto;display:block}
+.name{font-size:14px;color:#c8e4d4;line-height:1.4}.name strong{font:650 19px Consolas,monospace;color:var(--gold)}
+.desc{margin-top:15px;font-size:14px;color:var(--faint)}.desc p{max-width:72em;margin:7px 0}
+.end{display:grid;grid-template-columns:.76fr 1fr;gap:5%;border-top:1px solid #818d84;align-items:center;padding:38px 0}.end img{display:block;width:100%}
+footer{border-top:1px solid #4b686f;font-size:13px;color:#b0c8be;padding:15px 0 30px}
+@media(max-width:930px){.hat{display:block}.hat p{margin-top:10px;max-width:none}.twin img{height:auto;aspect-ratio:5/6}.title{font-size:13px}.bar{gap:12px}figcaption{font-size:14px}video{max-height:none}}
+@media(max-width:700px){nav span{display:none}main{width:94%}header{display:flex;flex-direction:column;padding:20px 0 25px;gap:18px}.hero{order:-1}.hero video{width:100%;object-fit:cover;max-height:none}.hero .row{font-size:12px}h1{margin:10px 0 22px}.lead{font-size:21px}p{font-size:15px;margin:10px 0 13px}.short{margin-top:15px}.caps{font-size:13px}.twin{gap:8px}.twin figure{padding:4px}figcaption{display:block;font-size:14px;padding:2px 4px 7px;line-height:1.5}figcaption em{display:block;font-size:14px}.title{padding:6px 4px;font-size:12px}.bar{grid-template-columns:90px 1fr;gap:7px 5px}.switch{grid-column:1/3;justify-content:flex-start;flex-wrap:wrap;text-align:center;margin-top:9px}.switch button{flex:1;padding:7px}.entry{padding:9px 6px}.name{display:block;font-size:12px}.name strong{display:block;font-size:16px}.end{display:block;padding:22px 0}.end img{margin-bottom:16px}footer a{white-space:nowrap}.inspector .row{display:block}}
+</style></head>
+<body><main>
+<nav><a href="../">← 潮汐邮局</a><span>西 堤　/　18:42</span><a href="#flow">看烟往哪边跑 ↓</a></nav>
+<header>
+ <div>
+  <div class="caps">南岸制罐所　·　第七号样品</div>
+  <h1>晚霞罐头<b>试<br>制</b></h1>
+  <p class="lead">“开罐前请挑一个好位置。<br>有半扇朝西的窗就行。”</p>
+  <p>这是罐贴背面的小字。拉环一翘，四股橙红的烟冲上来，三只纸鸥从里面飞了出来。罐盖在桌边弹了两下。</p>
+  <div class="short"><span><strong>4</strong>股烟源</span><span><strong>90</strong>帧实算</span><span><strong>3.75</strong>秒放完</span></div>
+  <a class="call" href="#change">把第三股烟往左转 →</a>
+ </div>
+ <div class="hero"><video poster="cover.webp" src="preview.mp4" muted playsinline controls loop autoplay aria-label="开罐，喷出一团晚霞，纸海鸥从中飞出。原速无声循环。"></video><div class="row"><span>Blender 5.2.4　/　Cycles</span><a href="preview.mp4">原速短片 ↗</a></div></div>
+</header>
+<section class="board" id="change">
+ <div class="hat"><div><div class="caps">02 号机位　/　第 48 帧</div><h2>同一个罐头，两种晚霞</h2></div><p>只把第三个烟源的初始横向速度调成负值，重新算一遍。罐子、镜头、灯和纸鸥都留在原位。点图可放大。</p></div>
+ <div class="twin">
+  <figure><figcaption><span>原方向</span><em>X　+3.7908</em></figcaption><a href="outward.webp"><img loading="lazy" src="outward.webp" alt="第48帧，云冠偏向右边"></a><div class="title" id="n0">读取原方向的烟量……</div></figure>
+  <figure><figcaption><span>反转后</span><em>X　−3.7908</em></figcaption><a href="inward.webp"><img loading="lazy" src="inward.webp" alt="第48帧，烟向左侧聚拢"></a><div class="title" id="n1">读取反转后的烟量……</div></figure>
+ </div>
+</section>
+<section class="inspector" id="flow">
+ <div class="row"><h2>把罐子拿开，只看烟</h2><span>正面累计密度　·　竖虚线在罐心</span></div>
+ <div class="bar">
+  <label for="f">第 <output id="frame">48</output> 帧</label>
+  <div><input type="range" id="f" min="1" max="90" value="48" step="1"><div class="tick"><span>开罐前</span><span>烟源关闭</span><span>余烟散开</span></div></div>
+  <div class="switch"><button type="button" data-frame="14">14 帧</button><button type="button" data-frame="25">25 帧</button><button type="button" data-frame="48">48 帧</button><button type="button" data-frame="80">80 帧</button></div>
+ </div>
+ <div class="twin">
+  <div class="entry"><div class="name">原方向 · 重心 X<strong id="x0">—</strong></div><canvas id="front0" width="600" height="590" aria-label="原方向烟团的密度投影"></canvas><div class="name">右侧占比<strong id="rate0">—</strong></div></div>
+  <div class="entry"><div class="name">反转后 · 重心 X<strong id="x1">—</strong></div><canvas id="front1" width="600" height="590" aria-label="反转后的密度投影"></canvas><div class="name">右侧占比<strong id="rate1">—</strong></div></div>
+ </div>
+ <div class="desc"><p id="readout" aria-live="polite">正在载入测量记录。</p>
+ <p>两张图沿 Y 轴累加 Blender 气体网格的密度，按同一亮度刻度显示。细圈是密度加权中心。右侧占比取 X 大于 0.8 个场景单位的格子，除以整团烟的密度总和。没有烟时不计算。网格只有有限分辨率，坐标是估计值。</p>
+ <a href="profile.json">逐帧原始读数 ↗</a></div>
+</section>
+<section class="end"><a href="rim.webp"><img loading="lazy" src="rim.webp" alt="开盖前的银色罐口和黄铜拉环"></a><div><div class="caps">罐 贴 背 面</div><h2>下回拿它来装纽扣。</h2><p>海面、船和三只鸥都画在一张弧形标签上。镜头里飞出来的鸥是折纸模型，翅膀绕折痕转。罐盖、拉环、纸鸥和金箔用关键帧控制。云团由 Blender 原生气体模拟生成，体积材质负责颜色与薄雾的细节。</p><a href="cover.webp">看第 38 帧 ↗</a></div></section>
+<footer><span>TidepostLab 借助 AI 原创　·　影像与模拟节选</span><a href="#change">回到对照 ↑</a></footer></main>
+<script src="data.js"></script><script src="cloud.js"></script>
+</body></html>

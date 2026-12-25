@@ -2,6 +2,12 @@
 
 [打开作品页](https://xingyunruoshui.github.io/tidepost-arcade/)　·　[开电车](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)　·　[看一招四解](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/#113)　·　[送三封信](https://xingyunruoshui.github.io/tidepost-arcade/cape-post/)
 
+## 晚霞罐头 · 烟雾爆发
+
+[![金色罐盖从晚霞罐头上弹开，纸海鸥穿过橙色云团](sunset/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/sunset/)
+
+装罐时刻，傍晚六点四十二。开盖，罐贴上的三只鸥飞了出来。把第三股烟往左转，再开一次。[看两次开罐](https://xingyunruoshui.github.io/tidepost-arcade/sunset/#change)　·　[放一遍晚霞](sunset/preview.mp4)
+
 ## 锈蟹湾 · 俯视角射击
 
 [![短吻号避开五发炮弹，倒钩正从海面向拖轮收拢](cove/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/cove/)
