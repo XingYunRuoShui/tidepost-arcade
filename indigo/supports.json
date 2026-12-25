@@ -1,0 +1,443 @@
+{
+  "frame": 148,
+  "software": "5.2.4 LTS",
+  "length_unit": "m",
+  "parts": [
+    {
+      "name": "Backstop",
+      "centre": [
+        0.0,
+        0.79,
+        1.46
+      ],
+      "size_local": [
+        0.128,
+        0.128,
+        5.1
+      ],
+      "modifiers": [
+        "COLLISION"
+      ],
+      "axis_ends": [
+        [
+          -2.55,
+          0.79,
+          1.46
+        ],
+        [
+          2.55,
+          0.79,
+          1.46
+        ]
+      ]
+    },
+    {
+      "name": "Diagonal brace",
+      "centre": [
+        -2.4,
+        0.309,
+        1.2825
+      ],
+      "size_local": [
+        0.114,
+        0.114,
+        1.0599
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "axis_ends": [
+        [
+          -2.4,
+          -0.172,
+          1.06
+        ],
+        [
+          -2.4,
+          0.79,
+          1.505
+        ]
+      ]
+    },
+    {
+      "name": "Diagonal brace.001",
+      "centre": [
+        -2.4,
+        0.366,
+        2.1345
+      ],
+      "size_local": [
+        0.114,
+        0.114,
+        1.5113
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "axis_ends": [
+        [
+          -2.4,
+          -0.058,
+          2.76
+        ],
+        [
+          -2.4,
+          0.79,
+          1.509
+        ]
+      ]
+    },
+    {
+      "name": "Diagonal brace.002",
+      "centre": [
+        2.4,
+        0.309,
+        1.2825
+      ],
+      "size_local": [
+        0.114,
+        0.114,
+        1.0599
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "axis_ends": [
+        [
+          2.4,
+          -0.172,
+          1.06
+        ],
+        [
+          2.4,
+          0.79,
+          1.505
+        ]
+      ]
+    },
+    {
+      "name": "Diagonal brace.003",
+      "centre": [
+        2.4,
+        0.366,
+        2.1345
+      ],
+      "size_local": [
+        0.114,
+        0.114,
+        1.5113
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "axis_ends": [
+        [
+          2.4,
+          -0.058,
+          2.76
+        ],
+        [
+          2.4,
+          0.79,
+          1.509
+        ]
+      ]
+    },
+    {
+      "name": "Floor runner",
+      "centre": [
+        -2.4,
+        0.274,
+        0.067
+      ],
+      "size_local": [
+        0.24,
+        1.67,
+        0.128
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    {
+      "name": "Floor runner.001",
+      "centre": [
+        2.4,
+        0.274,
+        0.067
+      ],
+      "size_local": [
+        0.24,
+        1.67,
+        0.128
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    {
+      "name": "Loom foot",
+      "centre": [
+        -2.4,
+        -0.24,
+        0.17
+      ],
+      "size_local": [
+        0.34,
+        0.36,
+        0.29
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    {
+      "name": "Loom foot.001",
+      "centre": [
+        -2.4,
+        0.83,
+        0.17
+      ],
+      "size_local": [
+        0.34,
+        0.36,
+        0.29
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    {
+      "name": "Loom foot.002",
+      "centre": [
+        2.4,
+        -0.24,
+        0.17
+      ],
+      "size_local": [
+        0.34,
+        0.36,
+        0.29
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    {
+      "name": "Loom foot.003",
+      "centre": [
+        2.4,
+        0.83,
+        0.17
+      ],
+      "size_local": [
+        0.34,
+        0.36,
+        0.29
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    },
+    {
+      "name": "Rack",
+      "centre": [
+        0.0,
+        0.0,
+        3.463
+      ],
+      "size_local": [
+        0.094,
+        0.094,
+        5.46
+      ],
+      "modifiers": [
+        "COLLISION"
+      ],
+      "axis_ends": [
+        [
+          -2.73,
+          -0.0,
+          3.463
+        ],
+        [
+          2.73,
+          0.0,
+          3.463
+        ]
+      ]
+    },
+    {
+      "name": "Rack standard",
+      "centre": [
+        -2.4,
+        -0.12,
+        1.885
+      ],
+      "size_local": [
+        0.164,
+        0.164,
+        3.2588
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "axis_ends": [
+        [
+          -2.4,
+          -0.24,
+          0.26
+        ],
+        [
+          -2.4,
+          0.0,
+          3.51
+        ]
+      ]
+    },
+    {
+      "name": "Rack standard.001",
+      "centre": [
+        -2.4,
+        0.81,
+        0.95
+      ],
+      "size_local": [
+        0.15,
+        0.15,
+        1.3806
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "axis_ends": [
+        [
+          -2.4,
+          0.83,
+          0.26
+        ],
+        [
+          -2.4,
+          0.79,
+          1.64
+        ]
+      ]
+    },
+    {
+      "name": "Rack standard.002",
+      "centre": [
+        2.4,
+        -0.12,
+        1.885
+      ],
+      "size_local": [
+        0.164,
+        0.164,
+        3.2588
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "axis_ends": [
+        [
+          2.4,
+          -0.24,
+          0.26
+        ],
+        [
+          2.4,
+          0.0,
+          3.51
+        ]
+      ]
+    },
+    {
+      "name": "Rack standard.003",
+      "centre": [
+        2.4,
+        0.81,
+        0.95
+      ],
+      "size_local": [
+        0.15,
+        0.15,
+        1.3806
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "axis_ends": [
+        [
+          2.4,
+          0.83,
+          0.26
+        ],
+        [
+          2.4,
+          0.79,
+          1.64
+        ]
+      ]
+    },
+    {
+      "name": "Tell-tale",
+      "centre": [
+        2.662,
+        0.2325,
+        2.5496
+      ],
+      "size_local": [
+        0.186,
+        0.016,
+        0.476
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ]
+    }
+  ],
+  "physics": [
+    {
+      "name": "Panel.L",
+      "pins": "Clips",
+      "modifiers": [
+        "CLOTH",
+        "SUBSURF",
+        "SOLIDIFY"
+      ]
+    },
+    {
+      "name": "Panel.R",
+      "pins": "Clips",
+      "modifiers": [
+        "CLOTH",
+        "SUBSURF",
+        "SOLIDIFY"
+      ]
+    }
+  ],
+  "views": [
+    "CAM 1 | Indigo | courtyard",
+    "CAM 2 | Three clips",
+    "CAM 3 | Sail",
+    "CAM 4 | Back of drying rack",
+    "CAM 5 | Ink side",
+    "CAM 6 | Paper tag"
+  ],
+  "note": "Recomputed from a fresh copy at F148. camera 1 moved only for this orthographic diagram. Courtyard hidden for this illustration. Original remains unchanged."
+}
