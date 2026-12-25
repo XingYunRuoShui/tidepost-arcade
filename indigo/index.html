@@ -1,0 +1,109 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第三只木夹 · 染坊风记</title>
+<style>
+:root{color-scheme:light;--blue:#173858;--indigo:#0c2a49;--paper:#f5f2e8;--rust:#a13d22;--light:#6b7c87}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--indigo);font:16px/1.85 system-ui,"Microsoft YaHei",sans-serif}main{width:min(1210px,91vw);margin:auto}
+nav,footer,.l,.bar,.action,figcaption{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+nav,footer{font-size:14px;padding:22px 0 15px;border-bottom:1px solid var(--blue)}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}a:hover{color:var(--rust)}
+h1,h2,h3{font-family:SimSun,"Songti SC",serif;line-height:1.29;margin:0}h1{font-size:clamp(44px,5vw,72px);letter-spacing:.015em;margin:21px 0 25px}h2{font-size:clamp(30px,3.3vw,49px);margin:11px 0 16px}p{margin:13px 0}small{font:700 13px/1.5 monospace;color:var(--rust);letter-spacing:.13em}
+header{display:grid;grid-template-columns:1fr 1.93fr;gap:5%;align-items:center;padding:42px 0}header p,.description{max-width:34em;color:#476179}.title{padding:0 0 0 9px}
+header video{width:100%;aspect-ratio:3/2;background:var(--blue);box-shadow:6px 6px var(--paper),7px 7px var(--blue)}
+a.deep{display:inline-block;text-decoration:none;background:var(--indigo);color:white;font-weight:600;padding:9px 19px;margin-top:12px}
+.pattern{height:30px;background:radial-gradient(circle at 50% 50%,var(--paper) 2px,transparent 2.5px),radial-gradient(circle at 25% 25%,var(--paper) 1.2px,transparent 1.6px),radial-gradient(circle at 75% 75%,var(--paper) 1.2px,transparent 1.6px),var(--indigo);background-size:22px 22px;background-position:0 4px;border:3px double var(--paper)}
+section{padding:31px 0 42px;border-bottom:1px solid #516b7f;scroll-margin-top:15px}
+.compare{display:grid;grid-template-columns:1.83fr 1fr;gap:5%;align-items:start;margin-top:23px}figure{margin:0}
+.sash{--pos:47%;width:100%;position:relative;aspect-ratio:3/2;background:#d8d0bf;isolation:isolate;cursor:ew-resize;touch-action:pan-y}
+.sash img{display:block;position:absolute;width:100%;height:100%;left:0;top:0;object-fit:cover;pointer-events:none;user-select:none}
+#overlay{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.sash em{position:absolute;font:600 14px/1.4 system-ui;top:14px;left:15px;padding:6px 13px;background:var(--blue);color:#fffbe9;pointer-events:none}.sash em#labelB{right:15px;left:auto;background:var(--rust)}
+.sash div{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:white;pointer-events:none;box-shadow:1px 1px 2px #01142266}.sash div span{position:absolute;left:-22px;top:calc(50% - 23px);line-height:45px;text-align:center;width:45px;border-radius:50%;background:#fffbeb;color:var(--blue);font-size:28px}
+.sash input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:ew-resize;touch-action:pan-y}.sash:focus-within{outline:3px solid #ba5925;outline-offset:3px}
+figcaption{color:#52677a;font-size:14px;margin:7px 0}button{font:inherit;color:inherit;cursor:pointer;border:1px solid #728799;background:transparent;padding:6px 13px;border-radius:0}button:hover,button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:white}
+.action{justify-content:flex-start;gap:7px}.action button{margin:0;font-size:15px}#stat{margin:23px 0 9px;padding:16px 0;border-top:1px solid #617c90;border-bottom:1px solid #617c90;font:700 17px/1.7 system-ui}
+#stat b{color:var(--rust);font:700 33px/1.35 Georgia,serif}
+#measured{color:#374f64;font-size:15px;min-height:5.5em}#source{font-size:14px}
+.reading{display:grid;grid-template-columns:1fr 1.6fr;gap:4%;align-items:center}
+canvas{width:100%;height:auto;display:block;background:#e8e7d9}
+.bar{gap:13px}.bar input{flex:1;accent-color:var(--blue);height:38px;min-width:135px}.bar output{font:600 18px Georgia,serif}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:0}th,td{padding:6px 0;text-align:right;border-bottom:1px solid #a6b1ad;font-variant-numeric:tabular-nums}th:first-child,td:first-child{text-align:left}.footerGrid{display:grid;grid-template-columns:1.1fr 1fr;gap:6%;align-items:center;margin:49px 0}.footerGrid img{width:100%}footer{border-bottom:none;border-top:1px solid var(--indigo);padding-bottom:35px}
+@media(max-width:820px){header,.compare,.reading,.footerGrid{grid-template-columns:1fr;gap:23px}.title{padding:0}header{padding:24px 0 31px}h1{margin:11px 0 13px}nav{font-size:13px}.sash em{font-size:12px;padding:5px 7px;top:9px;left:8px}.sash em#labelB{right:8px}#stat{margin-top:13px}figcaption{font-size:13px}.action button{font-size:14px;padding:5px 9px}#measured{min-height:0}section{padding:25px 0}}
+</style>
+<main>
+<nav><a href="../">← 潮汐邮局</a><span>染坊风记　/　布料与铰链</span></nav>
+<header><article class="title">
+<small>一阵风　·　两匹布</small>
+<h1>第三只木夹</h1>
+<p>左边是双鱼，右边是白鹭。晒在同一根竹竿上，白鹭头顶多一只红夹。</p><p>少了这只夹子，风停时，上沿的莲花还挨着竹竿吗？</p><a href="#change" class="deep">取下红夹看看 ↓</a>
+</article><video controls playsinline poster="cover.webp" preload="metadata" src="preview.mp4" aria-label="染坊内两匹蓝印花布受风、触杆、回落，204帧实机模拟"></video></header>
+<div class="pattern"></div>
+<section id="change">
+<small>在同一匹布上试一次</small>
+<h2>夹住，松开</h2>
+<div class="compare">
+<figure><div class="sash" id="sash"><img id="under" src="released.webp" alt="解除中夹后重新模拟的右布"><img id="overlay" src="pinned.webp" alt="保留中间红夹的右布"><em id="labelA">留着中夹</em><em id="labelB">解除中夹</em><div><span>↔</span></div>
+<input type="range" min="0" max="100" value="47" aria-label="拖动对比两张同角度渲染"></div>
+<figcaption><span>拖动白线　·　同一机位、同一帧</span><span id="fnum">第 204 帧</span></figcaption></figure>
+<article>
+<div class="action"><button data-mode="204" aria-pressed="true">风停后</button><button data-mode="42" aria-pressed="false">起风前</button><button data-mode="88" aria-pressed="false">关掉风</button></div>
+<div id="stat"></div><p id="measured"></p>
+<p class="description">每次实验都从第一帧重新计算。移动白线只改变两张实测画面的可见范围。</p>
+<div class="action"><button id="solo">只看原状</button><button id="other">只看改动</button></div>
+</article>
+</div></section>
+<section class="reading"><article>
+<small>从第一帧读到最后</small>
+<h2>量一量白鹭的衣摆</h2>
+<p class="description">每一步都量右布下沿 33 个网格点相对架子的平均前后位置。图上读数单位为厘米，正数表示吹向后杆。</p>
+<table><thead><tr><th>条件</th><th>顶边下垂</th><th>下摆位置</th></tr></thead><tbody id="values"></tbody></table>
+</article>
+<figure><canvas width="980" height="400" id="plot" aria-label="三次试验的右布下沿位置曲线"></canvas>
+<div class="bar"><button id="prev">−1</button><input type="range" min="1" max="204" value="204" id="cursor" aria-label="模拟帧"><button id="next">+1</button><output id="where">F204</output></div>
+<figcaption><span>蓝　原状　　 朱　去中夹　　 灰　无风</span><a href="wind.js">逐帧读数</a></figcaption></figure></section>
+<div class="footerGrid"><figure><a href="rear.webp"><img src="rear.webp" alt="从架后看，下沿卷到了竹杆外侧" loading="lazy"></a><figcaption>从背后看，风把两匹布抵在了低处的竹竿上。</figcaption></figure>
+<article><small>原生 Blender 工程　·　5.2.4 LTS</small>
+<h2>布上没有动画关键帧</h2><p class="description">两块棉布各有 1,353 个控制点，夹子固定的是顶边的顶点组。场里只给风力强度设了变化。架子右侧另挂一片带铰链的风牌，它也会摆起来。</p><p class="description">双鱼、白鹭和染坊由 TidepostLab 使用 AI 辅助独立制作。纹样在程序中绘出，随工程打包。这里展示实际渲染和测量记录。</p><div class="action">
+<a href="original.json">原状数据</a>　<a href="unclip.json">解除中夹</a>　<a href="calm.json">无风记录</a></div></article></div>
+<footer><span>24 帧 / 秒　·　204 帧　·　8.50 秒</span><a href="https://github.com/XingYunRuoShui/tidepost-arcade/tree/main/indigo">查看测量方法</a></footer></main>
+<script src="wind.js"></script><script>
+const $=x=>document.getElementById(x),modes={
+ 204:['pinned','released','留着中夹','解除中夹','右布顶边中央下垂','unclip',2,'风已经停了。右布保留中夹时，中点仍在原位。去掉夹子，从头算到同一帧，顶边中间沉了近半米。'],
+ 42:['cover','before','留着中夹','解除中夹','右布顶边中央下垂','unclip',2,'风场在第 43 帧后才增强。这个时候右布单靠自重就会下垂。夹住顶边中点，花边会留在竹竿下。'],
+ 88:['gust','still','有风','无风','右布下沿前后位置','calm',4,'两块布的夹子都原样保留，只把风力设为零。看下面一排莲花，原先它们正被吹向后杆。']
+};
+const cm=n=>(Math.abs(n)<.05?0:n/10).toFixed(1);
+const series=[['original','原状','#173f64'],['unclip','去中夹','#ad4629'],['calm','无风','#6b7978']];
+function pull(n){$('sash').style.setProperty('--pos',n+'%');$('sash').querySelector('input').value=n;
+ $('labelA').style.visibility=n<25?'hidden':'visible';$('labelB').style.visibility=n>75?'hidden':'visible'}
+$('sash').querySelector('input').oninput=e=>pull(+e.target.value);
+$('solo').onclick=()=>pull(100);$('other').onclick=()=>pull(0);
+function select(t){
+ let [a,b,l,r,metric,run,i,notes]=modes[t];
+ $('overlay').src=a+'.webp';$('under').src=b+'.webp';$('overlay').alt=l+'，第 '+t+' 帧';$('under').alt=r+'，第 '+t+' 帧';
+ $('labelA').textContent=l;$('labelB').textContent=r;$('fnum').textContent='第 '+t+' 帧';
+ $('stat').innerHTML=metric+'<br><b>'+cm(shifts.original[t-1][i])+'</b> cm　→　<b>'+cm(shifts[run][t-1][i])+'</b> cm';
+ $('measured').textContent=notes;
+ for(let b of document.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',String(+b.dataset.mode===t));
+ pull(47);plot(t)
+}
+function plot(n){
+ n=Math.min(204,Math.max(n,1));$('cursor').value=n;$('where').value='F'+n;
+ const g=$('plot').getContext('2d'),x=i=>92+(i-1)*849/203,y=v=>338-v*.283;
+ g.clearRect(0,0,980,400);g.font='500 21px Georgia';g.textAlign='right';
+ for(let i=0;i<=100;i+=25){
+     g.fillStyle='#465865';g.fillText(i,75,y(i*10)+8);g.fillStyle='#bbc8bf';g.fillRect(92,y(i*10),850,i?1:2)
+ }
+ g.textAlign='center';g.fillStyle='#44546b';
+ for(let i of [1,42,88,138,204])g.fillText(i,x(i),390);
+ $('values').replaceChildren();
+ for(let [tag,lab,color] of series){
+    g.strokeStyle=color;g.lineWidth=4;g.beginPath();
+    for(let j=1;j<=204;j++)g[j===1?'moveTo':'lineTo'](x(j),y(shifts[tag][j-1][4]));
+    g.stroke();let value=shifts[tag][n-1];
+    g.fillStyle=color;g.beginPath();g.arc(x(n),y(value[4]),8,0,Math.PI*2);g.fill();
+    let tr=document.createElement('tr');tr.innerHTML='<td style="color:'+color+'">'+lab+'</td><td>'+cm(value[2])+' cm</td><td>'+cm(value[4])+' cm</td>';$('values').append(tr)
+ }
+ g.fillStyle='#0c29468a';g.fillRect(x(n)-1,25,3,339)
+}
+for(let b of document.querySelectorAll('[data-mode]'))b.onclick=()=>select(+b.dataset.mode);
+$('cursor').oninput=e=>plot(+e.target.value);$('prev').onclick=()=>plot(+$('cursor').value-1);$('next').onclick=()=>plot(+$('cursor').value+1);select(204)
+</script></html>

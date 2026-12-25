@@ -1,0 +1,119 @@
+{
+  "mode": "original",
+  "software": "5.2.4 LTS",
+  "fps": 24,
+  "cage_vertices": [
+    1353,
+    1353
+  ],
+  "cage_faces": [
+    1280,
+    1280
+  ],
+  "full_stacks": {
+    "Panel.L": [
+      "CLOTH",
+      "SUBSURF",
+      "SOLIDIFY"
+    ],
+    "Panel.R": [
+      "CLOTH",
+      "SUBSURF",
+      "SOLIDIFY"
+    ]
+  },
+  "pin_vertices": [
+    [
+      0,
+      1,
+      31,
+      32
+    ],
+    [
+      0,
+      1,
+      15,
+      16,
+      17,
+      31,
+      32
+    ]
+  ],
+  "field": "WIND",
+  "rigid": "ACTIVE",
+  "hinge": "HINGE",
+  "packed_art": [
+    {
+      "name": "Heron | cotton resist",
+      "size": [
+        1024,
+        1320
+      ],
+      "packed": true
+    },
+    {
+      "name": "River | cotton resist",
+      "size": [
+        1024,
+        1320
+      ],
+      "packed": true
+    }
+  ],
+  "samples": {
+    "42": {
+      "frame": 42,
+      "second": 1.708333,
+      "field_strength": 0.0,
+      "L_drop_mm": 103.35,
+      "L_crown_y_mm": 127.814,
+      "L_hem_y_mm": -6.387,
+      "L_hem_lift_mm": -28.792,
+      "L_backstop_clearance_mm": 531.166,
+      "L_rack_clearance_mm": 36.0,
+      "R_drop_mm": -0.0,
+      "R_crown_y_mm": 0.0,
+      "R_hem_y_mm": -5.214,
+      "R_hem_lift_mm": -2.672,
+      "R_backstop_clearance_mm": 567.457,
+      "R_rack_clearance_mm": 36.0,
+      "tag_y_mm": 0.0
+    },
+    "88": {
+      "frame": 88,
+      "second": 3.625,
+      "field_strength": 350.0,
+      "L_drop_mm": -163.903,
+      "L_crown_y_mm": 525.748,
+      "L_hem_y_mm": 838.32,
+      "L_hem_lift_mm": 357.279,
+      "L_backstop_clearance_mm": 21.534,
+      "L_rack_clearance_mm": 31.381,
+      "R_drop_mm": -0.0,
+      "R_crown_y_mm": 0.0,
+      "R_hem_y_mm": 784.839,
+      "R_hem_lift_mm": 296.396,
+      "R_backstop_clearance_mm": 21.58,
+      "R_rack_clearance_mm": 26.243,
+      "tag_y_mm": 258.746
+    },
+    "204": {
+      "frame": 204,
+      "second": 8.458333,
+      "field_strength": 0.0,
+      "L_drop_mm": 560.279,
+      "L_crown_y_mm": 67.148,
+      "L_hem_y_mm": 177.869,
+      "L_hem_lift_mm": -13.857,
+      "L_backstop_clearance_mm": 427.927,
+      "L_rack_clearance_mm": 36.0,
+      "R_drop_mm": -0.0,
+      "R_crown_y_mm": 0.0,
+      "R_hem_y_mm": 118.471,
+      "R_hem_lift_mm": 5.423,
+      "R_backstop_clearance_mm": 488.422,
+      "R_rack_clearance_mm": 36.0,
+      "tag_y_mm": -96.26
+    }
+  }
+}

@@ -2,6 +2,12 @@
 
 [打开作品页](https://xingyunruoshui.github.io/tidepost-arcade/)　·　[开电车](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)　·　[看一招四解](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/#113)　·　[送三封信](https://xingyunruoshui.github.io/tidepost-arcade/cape-post/)
 
+## 第三只木夹 · 布料模拟
+
+[![第三只木夹](indigo/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/indigo/)
+
+把白鹭头顶的红夹去掉，荷花边会从竹竿下面沉到什么位置？[拖动对照线](https://xingyunruoshui.github.io/tidepost-arcade/indigo/#change)　·　[读三次实验](indigo/README.md)
+
 ## 五点半付印 · 卡牌构筑
 
 [![梧桐里早报](press/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/press/)
