@@ -20,9 +20,15 @@ footer{padding:21px 0;color:var(--muted);font-size:13px}nav{font-size:14px;font-
 @media(max-width:845px){section,section:nth-of-type(2n){grid-template-columns:1fr;gap:21px}section:nth-of-type(2n) article{order:0}
 h2{font-size:39px;margin:14px 0}h2 br{display:none}header,.identity,nav{gap:10px}nav{font-size:12px}.identity svg{width:40px;height:40px}.slug{font-size:9px}h1{font-size:17px}header{padding:16px 0}footer{flex-wrap:wrap}article p{font-size:15px}.actions{margin-top:15px}figcaption{font-size:11px}}
 @media(max-width:420px){nav a:first-child{display:none}}
+nav select{border:1px solid var(--muted);border-width:0 0 1px;font:inherit;color:inherit;background:var(--paper);width:9.4em;padding:6px;cursor:pointer;border-radius:0}section{scroll-margin-top:12px} @media(max-width:540px){nav label{display:none}nav select{width:8.3em}}
 </style>
 <main>
-<header><div class="identity"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#bb4525" stroke-width="2.5"><circle cx="32" cy="32" r="29"/><circle cx="32" cy="32" r="25"/><path d="M17 25h30v17H17z M17 25l15 10 15-10 M23 19h18M27 15h10M22 48q5-3 10 0t10 0"/></svg><div><h1>潮汐邮局</h1><div class="slug">TIDEPOSTLAB</div></div></div><nav><a href="#tram">花车</a><a href="#echo">回鼓</a><a href="#cape">邮差</a></nav></header>
+<header><div class="identity"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#bb4525" stroke-width="2.5"><circle cx="32" cy="32" r="29"/><circle cx="32" cy="32" r="25"/><path d="M17 25h30v17H17z M17 25l15 10 15-10 M23 19h18M27 15h10M22 48q5-3 10 0t10 0"/></svg><div><h1>潮汐邮局</h1><div class="slug">TIDEPOSTLAB</div></div></div><nav aria-label="选一件作品"><label for="作品目录">目录</label><select id="作品目录" aria-label="选择作品" onchange="if(this.value)location.hash=this.value;this.selectedIndex=0"><option value="">全部 8 件</option><option value="#dew">借一盏蜗牛灯</option><option value="#indigo">第三只木夹</option><option value="#paper">五点半付印</option><option value="#swifts">双燕报时台</option><option value="#tram">末班车，捎束花</option><option value="#echo">回鼓</option><option value="#ferry">寄给四秒前的自己</option><option value="#cape">风岬邮差</option></select></nav></header>
+<section id="dew">
+<article><div class="kicker">夜巡<span></span>CHARACTER</div><h2>借一盏蜗牛灯</h2><p>池塘边的路灯坏了。小满把手肘抬高一点，掌心里的蜗牛先亮了。替她动动手，再合上眼，试试哪几个地方会跟着变。</p>
+<div class="actions"><a href="dew/#pose">给小满摆个姿势 →</a><a href="dew/preview.mp4">看五秒夜巡</a></div></article>
+<figure><a href="dew/"><img src="dew/cover.webp" style="aspect-ratio:1" alt="戴着嫩芽雨帽的小满，左手托蜗牛，右手握伞"></a><figcaption><span>骨骼与表情　/　十张同帧对照</span><span>28 根骨骼 · 120 帧</span></figcaption></figure>
+</section>
 <section id="indigo">
 <article><div class="kicker">染坊<span></span>CLOTH</div><h2>第三只木夹</h2><p>双鱼和白鹭晒在同一根竹竿上。白鹭头顶多了一只红夹。把它取下来，等风停，看看荷花边垂了多少。</p>
 <div class="actions"><a href="indigo/#change">松开中夹 →</a><a href="indigo/preview.mp4">看布料起落</a></div></article>
@@ -31,18 +37,18 @@ h2{font-size:39px;margin:14px 0}h2 br{display:none}header,.identity,nav{gap:10px
 <section id="paper">
 <article><div class="kicker">铅印所<span></span>DECK</div><h2>五点半付印</h2><p>头条给早班车上的黑猫。看完手里的牌，再决定最后一栏到底印不印那把伞。两张活版前后调一下，早报就可能送不出去了。</p>
 <div class="actions"><a href="press/#order">先出一张牌 →</a><a href="press/edition.webp">读第 513 号</a></div></article>
-<figure><a href="press/"><img src="press/cover.webp" style="aspect-ratio:1360/840" alt="旧式印刷台上的木刻纸牌，黑猫和修鞋摊两份稿件等人挑选"></a><figcaption><span>卡牌构筑　/　两种出牌顺序</span><span>六轮 · 三栏 · 一份早报</span></figcaption></figure>
+<figure><a href="press/"><img loading="lazy" src="press/cover.webp" style="aspect-ratio:1360/840" alt="旧式印刷台上的木刻纸牌，黑猫和修鞋摊两份稿件等人挑选"></a><figcaption><span>卡牌构筑　/　两种出牌顺序</span><span>六轮 · 三栏 · 一份早报</span></figcaption></figure>
 </section>
 <section id="swifts">
 <article><div class="kicker">木作<span></span>BLENDER</div><h2>双燕报时台</h2><p>没有人推第一块牌。它向前倚了十八度，然后把一声轻响分给两条路。抽掉朱路的三块，另一边还走得完吗？</p>
 <div class="actions"><a href="swift/">听两声落牌 →</a><a href="swift/#bench">抽走三块</a></div></article>
-<figure><a href="swift/"><img src="swift/cover.webp" style="aspect-ratio:4/3" alt="木匣上的两圈漆牌共用一块黄铜分流板"></a><figcaption><span>原生刚体　/　正常与断路</span><span>134 块 · 73 帧之差</span></figcaption></figure>
+<figure><a href="swift/"><img loading="lazy" src="swift/cover.webp" style="aspect-ratio:4/3" alt="木匣上的两圈漆牌共用一块黄铜分流板"></a><figcaption><span>原生刚体　/　正常与断路</span><span>134 块 · 73 帧之差</span></figcaption></figure>
 </section>
 <section id="tram">
 <article><div class="kicker">17 路<span></span>DRIVE</div>
 <h2>末班车，<br>捎束花</h2><p>报亭的阿姨还没下班。手里的向日葵递了两次，她才肯接。开上一趟，或者翻开车票，看看第一次到底差在哪。</p>
 <div class="actions"><a href="flower-tram/">从花圃发车 →</a><a href="flower-tram/view/#B-135">翻看第 135 帧</a></div></article>
-<figure><a href="flower-tram/"><img src="flower-tram/cover.webp" alt="绿色电车驶入报亭前的站台，三扇窗里装着鲜花"></a><figcaption><span>海风报亭　/　第一站</span><span>38 秒 · 3 束花</span></figcaption></figure>
+<figure><a href="flower-tram/"><img loading="lazy" src="flower-tram/cover.webp" alt="绿色电车驶入报亭前的站台，三扇窗里装着鲜花"></a><figcaption><span>海风报亭　/　第一站</span><span>38 秒 · 3 束花</span></figcaption></figure>
 </section>
 <section id="echo">
 <article><div class="kicker">戏台<span></span>REPLAY</div><h2>回鼓</h2><p>一杖落下，桥面记住了它。再过四十二帧，鼓印会把这一击送回来。把四场交手停在同一刻，看谁躲开了第二拍。</p>

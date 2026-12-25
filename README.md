@@ -2,6 +2,12 @@
 
 [打开作品页](https://xingyunruoshui.github.io/tidepost-arcade/)　·　[开电车](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)　·　[看一招四解](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/#113)　·　[送三封信](https://xingyunruoshui.github.io/tidepost-arcade/cape-post/)
 
+## 借一盏蜗牛灯 · 夜巡
+
+[![戴着嫩芽雨帽的小满，左手托蜗牛，右手握伞](dew/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/dew/)
+
+池塘边的路灯坏了。小满把手肘抬高一点，掌心里的蜗牛先亮了。替她动动手，再合上眼，试试哪几个地方会跟着变。[给小满摆个姿势](https://xingyunruoshui.github.io/tidepost-arcade/dew/#pose)　·　[看五秒夜巡](dew/preview.mp4)
+
 ## 第三只木夹 · 布料模拟
 
 [![第三只木夹](indigo/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/indigo/)
