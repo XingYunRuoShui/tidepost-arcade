@@ -2,6 +2,12 @@
 
 [打开作品页](https://xingyunruoshui.github.io/tidepost-arcade/)　·　[开电车](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)　·　[看一招四解](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/#113)　·　[送三封信](https://xingyunruoshui.github.io/tidepost-arcade/cape-post/)
 
+## 走马影匣 · 皮影戏
+
+[![雕花灯盘里衔鱼的白鹭和一张带齿孔的戏票](lanternbox/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/lanternbox/)
+
+白鹭叼着一尾鱼，在十二盏灯底下等着。试试内轮的两个方向，看看灯对得越多，是不是越快开戏。[上台转一格](https://xingyunruoshui.github.io/tidepost-arcade/lanternbox/#stage)　·　[看三折选场](lanternbox/preview.mp4)
+
 ## 杉湾慢车 · 林场
 
 [![有小火车、红顶塔楼和一条绿河的秋日林场剖面](valley/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/valley/)

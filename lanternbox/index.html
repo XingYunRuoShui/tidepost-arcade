@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>白鹭问水　/　走马影匣第九场</title><meta name="theme-color" content="#210f16"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--ink:#30141b;--wine:#892722;--bay:#14514c;--brass:#f6c875;--p:#f9e5b4;background:#210f16;color:var(--p);font:16px/1.6 "Microsoft YaHei","PingFang SC",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 40% 35%,#542129,transparent 75%)}h1,h2,p{margin:0}
+a{color:inherit;text-underline-offset:.27em;text-decoration-thickness:1px}a:hover{color:var(--brass)}
+nav,main,footer,.bill{width:min(96%,1210px);margin:auto}nav,.strip,footer,.line,.bar,.rates,.train{display:flex;justify-content:space-between;align-items:center;gap:12px}
+nav{font-size:14px;padding:14px 0;border-bottom:3px double #a16d48;letter-spacing:.07em}
+nav a:first-child{text-decoration:none;color:#ffda90}nav a:last-child{font-size:13px}
+main{display:grid;align-items:center;grid-template-columns:minmax(0,1.38fr) minmax(425px,1fr);padding:clamp(10px,2vw,23px) 0;gap:clamp(8px,1.8vw,30px)}
+figure{margin:0;border:1px solid #81502f;box-shadow:0 15px 48px #0b010c6b}canvas,video,img{display:block;width:100%;height:auto}
+canvas{aspect-ratio:1;user-select:none;touch-action:manipulation}
+article{color:var(--ink);padding:9px;position:relative;background:radial-gradient(ellipse at 30% 13%,#fff1cf,#f2d397 85%);box-shadow:0 15px 40px #0e040933}
+article:before,article:after{content:'';position:absolute;top:34%;width:13px;height:24px;background:#35131d}
+article:before{left:0;border-radius:0 18px 18px 0}article:after{right:0;border-radius:18px 0 0 18px}
+.sheet{border:3px double #a26036;padding:clamp(14px,2vw,29px)}
+.strip{font-size:13px;color:var(--wine);font-weight:650;letter-spacing:.16em}
+h1,h2,.turn b,.sign{font-family:STSong,SimSun,"Songti SC",serif}
+h1{font-size:clamp(37px,4.4vw,62px);letter-spacing:.08em;line-height:1.25;margin:9px 0 10px}
+h1 i{display:inline-block;vertical-align:middle;margin:-5px 0 0 10px;font-style:normal;letter-spacing:0;background:var(--wine);color:#ffeabc;font-size:.4em;line-height:1;padding:.23em .19em;border:1px solid #ffeabc;outline:1px solid var(--wine);transform:rotate(-5deg)}
+.lead{font-size:16px;line-height:1.66;margin-bottom:16px}
+.rates{border-block:1px solid #b07a4f;padding:9px 0;margin:0 0 14px;justify-content:space-around;gap:6px}
+.rates span{font-size:14px;white-space:nowrap}
+.rates strong{display:inline-block;font:700 26px/1 Georgia,serif;vertical-align:-2px;color:var(--wine);margin-left:.26em}
+button{font:inherit;color:inherit;border:1px solid #945934;cursor:pointer;touch-action:manipulation;border-radius:3px;font-weight:650;background:#f5d89e}
+button:disabled{cursor:default;opacity:.5}button:enabled:hover{background:#ffc369;color:#34131e}button:active{translate:0 1px}
+:focus-visible{outline:3px solid #4475c2;outline-offset:3px}
+.turn{display:grid;grid-template-columns:1fr 1.1fr 1fr;align-items:stretch;border-radius:6px;margin:9px 0;box-shadow:0 2px 0 #67402f}
+.turn button{min-height:53px;background:#f5dfb3;border:1.5px solid var(--ink);border-radius:5px 0 0 5px;font-size:17px}
+.turn button:last-child{border-radius:0 5px 5px 0}
+.turn b{display:grid;line-height:1.15;align-content:center;text-align:center;font-size:20px;letter-spacing:.07em;color:#fff1cf;background:#942d20}
+.turn small{font:500 12px "Microsoft YaHei",sans-serif;letter-spacing:0;color:var(--p);margin:2px 0 0}
+.turn:nth-child(2) b{background:var(--bay)}.turn:nth-child(3) b{background:#885117}
+em{font:500 13px monospace;color:#7e4224;font-style:normal}
+#say{display:flex;align-items:center;min-height:4.3em;color:var(--wine);font-size:15px;font-weight:600;line-height:1.45}
+.bar{border-top:1px dashed #956336;gap:7px;padding-top:15px}
+.bar button{min-height:44px;flex:1;font-size:15px}.bar button:last-child{flex:1.5;background:var(--bay);color:#ffecbf;border-color:var(--bay)}
+.bar button:last-child:hover{background:#23776c}
+#steps{font-size:13px;line-height:1.65;min-height:22px;margin-top:12px;color:#754429;word-break:break-word}
+.bill{padding:30px 0 40px;display:grid;grid-template-columns:1fr 1.24fr;gap:5%;border-top:3px double #a16d48}
+.bill a{color:var(--brass)}h2{font-size:clamp(26px,2.5vw,38px);margin:0 0 14px;line-height:1.29}
+.bill p{margin:10px 0 18px;max-width:31em}
+.train{justify-content:flex-start;flex-wrap:wrap;margin:24px 0 6px;gap:10px}.train button{background:none;color:#ffdb9c;border-color:#c09861;font-size:15px;padding:9px 14px}
+video{background:#16070e;outline:1px solid #875535}
+footer{font-size:13px;color:#d3af88;padding:14px 0 27px;border-top:1px solid #77452f}
+@media(max-width:930px){main{grid-template-columns:1fr 1fr;gap:12px}.turn button{min-height:49px;font-size:15px}.sheet{padding:14px}.bar button{font-size:14px}em{display:none}}
+@media(max-width:770px){nav,main,.bill,footer{max-width:560px}nav{font-size:12px;padding:9px 0}nav a:last-child{font-size:12px}main,.bill{display:block}figure{border:0}article{padding:6px;margin:5px 0 8px}
+h1{font-size:31px;line-height:1.15;text-align:left;letter-spacing:.04em;margin:0 0 9px}.strip{float:right;letter-spacing:.04em;font-size:12px;display:block;text-align:right}.strip span{display:block}
+.sheet{padding:13px}.lead{font-size:14px;line-height:1.5;margin-bottom:8px}.rates{padding:6px 0;margin-bottom:8px}.rates strong{font-size:22px}.turn{margin:7px 0}.turn b{font-size:18px}.turn button{min-height:44px}.turn small{font-size:11px}
+#say{font-size:14px;min-height:3.7em}#steps{font-size:12px;min-height:0;margin-top:6px}.bar{padding-top:10px}.bill{padding:24px 0}.bill p{font-size:15px}.train button{padding:8px 11px}
+footer{align-items:start;font-size:12px}footer a{white-space:nowrap}video{margin-top:20px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style></head>
+<body>
+<nav><a href="../">← 潮汐邮局</a><span>走 马 影 匣</span><a href="#film">看三折戏 ↓</a></nav>
+<main id="stage">
+ <figure><canvas width="908" height="908" aria-label="白鹭背后的三层纸轮。点边上的灯笼，可以查挡光的是哪一层。"></canvas></figure>
+ <article><div class="sheet">
+  <div class="strip"><span>第 09 场</span><span>鹭影送鱼</span></div>
+  <h1>白鹭问水<i>試</i></h1>
+  <p class="lead">给四盏金穗灯笼对光。三层都是圆孔才透光。空圈等着亮，红叉要熄掉。</p>
+  <div class="rates"><span>对上<strong id="hits">9</strong> / 12</span><span>已走<strong id="moves">0</strong></span><span>最少还要<strong id="dist">4</strong> 步</span></div>
+  <div id="wheels"></div>
+  <div id="say" role="status" aria-live="polite"></div>
+  <div class="bar"><button id="undo">悔一步</button><button id="again">重来</button><button id="hint">指一下路</button></div>
+  <p id="steps"></p>
+ </div></article>
+</main>
+<section class="bill" id="choice">
+ <div>
+  <h2>同一张内轮，往哪边转？</h2>
+  <p>白鹭叼着鱼站在岸上。水里那只偏要往另一边走。试试这两手，看看对上的灯越多，是不是越快开戏。</p>
+  <div class="train"><button id="clock">开局先顺转内轮</button><button id="anti">开局先逆转内轮</button></div>
+  <p>每次会从原位开始。转轮下的小字写着这一手会带谁走。假如另外一张静止的纸轮正上方有孔，被带的那张就反着走一格。</p>
+  <a href="stub.webp">看一张盖金印的票根 ↗</a>
+ </div>
+ <video id="film" src="preview.mp4" preload="none" controls playsinline poster="cover.webp" aria-label="三折选场，依次展示狐狸、白兔、白鹭与票根回看。无声，自带文字说明。"></video>
+</section>
+<footer><span>TidepostLab 借助 AI 创作　·　这里只借第九场的戏台。完整版有三折十二场、盖印和回看。</span><a href="#stage">回戏台 ↑</a></footer>
+<script src="stage.js"></script><script src="visit.js"></script>
+</body></html>
