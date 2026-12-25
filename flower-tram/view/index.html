@@ -65,7 +65,7 @@ function update(n){
  el('loc').textContent=q[1]+' → '+r[1];el('speed').textContent=String(r[2]);
  el('score').textContent=q[5]+' → '+r[5];el('gifts').textContent=r[4]+' / 3';
  const tag=r[7]?r[7].split('+').map(k=>names[k]||k).join(' · '):'行车中';
- el('message').textContent=tag+'　·　视频时刻 '+n+'/30 秒　·　逐帧文件第 '+(n+1)+' 行';
+ el('message').textContent=tag+'　·　'+ledger.version+'/bay17-evening/'+seq+'/'+String(n).padStart(4,'0')+'　·　时刻 '+n+'/30 秒　·　第 '+(n+1)+' 行';
  for(let b of el('events').children)b.setAttribute('aria-pressed',Number(b.dataset.f)===n);
  g.fillStyle='#f9f3db';g.fillRect(0,0,960,112);
  const step=856/rows.length;
@@ -103,8 +103,9 @@ function choose(i,frame=0){
  v.pause();v.src='../'+t.folder+'/screen.mp4';goAfter=frame;update(frame);v.load()
 }
 v.onloadedmetadata=()=>{if(goAfter!==null)seek(goAfter)};
-v.onended=follow;v.ontimeupdate=follow;
+v.onended=follow;v.ontimeupdate=()=>{if(!v.requestVideoFrameCallback)follow()};
 v.onseeked=()=>{if(v.paused)update(Math.floor(v.currentTime*30+.0001))};
+v.onpause=()=>{if(!v.seeking&&v.readyState>=2)update(Math.floor(v.currentTime*30+.0001))};
 v.onplay=()=>{
  const token=++videoSerial;
  if(v.requestVideoFrameCallback){

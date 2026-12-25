@@ -45,5 +45,8 @@
       ]
     }
   ],
-  "scope": "excerpt only"
+  "scope": "excerpt only",
+  "scene_id": "bay17-evening",
+  "scene_name": "海湾 17 路 · 末班车",
+  "clock": "CFR 30, pts=f/30, post-input"
 }

@@ -1,4 +1,20 @@
-# TidepostLab · 风岬邮差
+# TidepostLab · 潮汐邮局
+
+[打开作品页](https://xingyunruoshui.github.io/tidepost-arcade/)　·　[开电车](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)　·　[看一招四解](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/#113)　·　[送三封信](https://xingyunruoshui.github.io/tidepost-arcade/cape-post/)
+
+## 末班车，捎束花
+
+[![海湾花电 17 路](flower-tram/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)
+
+驾驶末班车去报亭、影院和钟表铺送花。按 D 提速，A 刹车，R 倒车，停稳按空格交接。第一次按了空格却没有得分，可以从[随车记录](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/view/#B-135)直接跳到第 135 帧。公开部分含一款可玩游戏和一段 295 帧的程序输入样本，无真人数据。
+
+## 回鼓 · 对战片段
+
+[![回鼓擂台](second-beat/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/)
+
+同一记重击，四种选择。第 113 帧可以比较受击、跳跃、格挡和回敬的差异。[单帧边界案例](second-beat/boundary.json)另将防守起点从 106 推迟到 107。这里展示视频和观测记录，完整游戏独立保存。
+
+## 风岬邮差
 
 **一封信只有一次计数。那落水重来呢？**
 
