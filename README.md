@@ -2,6 +2,12 @@
 
 [打开作品页](https://xingyunruoshui.github.io/tidepost-arcade/)　·　[开电车](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)　·　[看一招四解](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/#113)　·　[送三封信](https://xingyunruoshui.github.io/tidepost-arcade/cape-post/)
 
+## 刻度58 · 手压咖啡机
+
+[![一台姜黄色手压咖啡机，金属连杆和玻璃缸体，小白瓷杯在出液口正下方](lever/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/lever/)
+
+手柄走了一半，活塞还差一毫米。把两根黄铜连杆换短些，看看小红针往哪边偏。[换一对连杆](https://xingyunruoshui.github.io/tidepost-arcade/lever/#bench)　·　[看一次压杆](lever/preview.mp4)
+
 ## 晚霞罐头 · 烟雾爆发
 
 [![金色罐盖从晚霞罐头上弹开，纸海鸥穿过橙色云团](sunset/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/sunset/)

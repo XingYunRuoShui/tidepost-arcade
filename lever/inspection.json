@@ -1,0 +1,315 @@
+{
+  "blender": "5.2.4 LTS",
+  "objects": 725,
+  "materials": 21,
+  "cameras": 8,
+  "units_mm": 100.0,
+  "components": {
+    "EMPTY": 72,
+    "MESH": 554,
+    "FONT": 16,
+    "CURVE": 70,
+    "LIGHT": 5,
+    "CAMERA": 8
+  },
+  "modifiers": {
+    "BEVEL": 475,
+    "WEIGHTED_NORMAL": 475,
+    "ARRAY": 2,
+    "SUBSURF": 6
+  },
+  "constraints": [
+    "DAMPED_TRACK",
+    "DAMPED_TRACK"
+  ],
+  "valid_drivers": 16,
+  "simple_drivers": 16,
+  "drivers": 16,
+  "images_from_files": 0,
+  "external_libraries": 0,
+  "external_fonts": 0,
+  "other_paths": 0,
+  "max_eye_gap_mm": 7.5e-05,
+  "max_kinematic_error_mm": 2.4e-05,
+  "max_readout_error_mm": 1.5e-05,
+  "cases": [
+    {
+      "frame": 13,
+      "pull": 0.0,
+      "link_mm": 102.0,
+      "angle_deg": 52.000017,
+      "By": -7.708364,
+      "Bz": 399.204651,
+      "Cy": -36.0,
+      "Cz": 301.206757,
+      "piston_z": 219.706757,
+      "reading_mm": -5e-06,
+      "angle_needle": 198.000026,
+      "rod_L": 102.000013,
+      "rod_R": 102.000013,
+      "gap_L": 1.5e-05,
+      "gap_R": 1.5e-05,
+      "crank_mm": 58.000021,
+      "axial_error": 0.0,
+      "model_error": 7e-06,
+      "dial_error": 2e-06
+    },
+    {
+      "frame": 43,
+      "pull": 0.5,
+      "link_mm": 102.0,
+      "angle_deg": 28.499996,
+      "By": -22.971388,
+      "Bz": 381.175201,
+      "Cy": -36.0,
+      "Cz": 280.010712,
+      "piston_z": 198.510696,
+      "reading_mm": 21.196049,
+      "angle_needle": 96.258962,
+      "rod_L": 101.999997,
+      "rod_R": 101.999997,
+      "gap_L": 3.1e-05,
+      "gap_R": 3.1e-05,
+      "crank_mm": 57.999994,
+      "axial_error": 0.0,
+      "model_error": 0.0,
+      "dial_error": 1.2e-05
+    },
+    {
+      "frame": 73,
+      "pull": 1.0,
+      "link_mm": 102.0,
+      "angle_deg": 4.99999,
+      "By": -29.779295,
+      "Bz": 358.555023,
+      "Cy": -36.0,
+      "Cz": 256.744904,
+      "piston_z": 175.244904,
+      "reading_mm": 44.46184,
+      "angle_needle": -15.416831,
+      "rod_L": 101.99999,
+      "rod_R": 101.99999,
+      "gap_L": 0.0,
+      "gap_R": 0.0,
+      "crank_mm": 58.000005,
+      "axial_error": 0.0,
+      "model_error": 2e-06,
+      "dial_error": 6e-06
+    },
+    {
+      "frame": 13,
+      "pull": 0.0,
+      "link_mm": 100.0,
+      "angle_deg": 52.000017,
+      "By": -7.708364,
+      "Bz": 399.204651,
+      "Cy": -36.0,
+      "Cz": 303.290161,
+      "piston_z": 221.790176,
+      "reading_mm": -2.083427,
+      "angle_needle": 208.000447,
+      "rod_L": 100.000027,
+      "rod_R": 100.000027,
+      "gap_L": 0.0,
+      "gap_R": 0.0,
+      "crank_mm": 58.000021,
+      "axial_error": 0.0,
+      "model_error": 4e-06,
+      "dial_error": 1.5e-05
+    },
+    {
+      "frame": 43,
+      "pull": 0.5,
+      "link_mm": 100.0,
+      "angle_deg": 28.499996,
+      "By": -22.971388,
+      "Bz": 381.175201,
+      "Cy": -36.0,
+      "Cz": 282.027557,
+      "piston_z": 200.527542,
+      "reading_mm": 19.179194,
+      "angle_needle": 105.939868,
+      "rod_L": 99.999971,
+      "rod_R": 99.999971,
+      "gap_L": 3.4e-05,
+      "gap_R": 3.4e-05,
+      "crank_mm": 57.999994,
+      "axial_error": 0.0,
+      "model_error": 6e-06,
+      "dial_error": 2e-06
+    },
+    {
+      "frame": 73,
+      "pull": 1.0,
+      "link_mm": 100.0,
+      "angle_deg": 4.99999,
+      "By": -29.779295,
+      "Bz": 358.555023,
+      "Cy": -36.0,
+      "Cz": 258.748688,
+      "piston_z": 177.248688,
+      "reading_mm": 42.458051,
+      "angle_needle": -5.798644,
+      "rod_L": 100.000009,
+      "rod_R": 100.000009,
+      "gap_L": 0.0,
+      "gap_R": 0.0,
+      "crank_mm": 58.000005,
+      "axial_error": 0.0,
+      "model_error": 1.9e-05,
+      "dial_error": 1e-05
+    },
+    {
+      "frame": 13,
+      "pull": 0.0,
+      "link_mm": 104.0,
+      "angle_deg": 52.000017,
+      "By": -7.708364,
+      "Bz": 399.204651,
+      "Cy": -36.0,
+      "Cz": 299.12674,
+      "piston_z": 217.62674,
+      "reading_mm": 2.080003,
+      "angle_needle": 188.015983,
+      "rod_L": 104.000018,
+      "rod_R": 104.000018,
+      "gap_L": 1.5e-05,
+      "gap_R": 1.5e-05,
+      "crank_mm": 58.000021,
+      "axial_error": 0.0,
+      "model_error": 3e-06,
+      "dial_error": 6e-06
+    },
+    {
+      "frame": 43,
+      "pull": 0.5,
+      "link_mm": 104.0,
+      "angle_deg": 28.499996,
+      "By": -22.971388,
+      "Bz": 381.175201,
+      "Cy": -36.0,
+      "Cz": 277.994507,
+      "piston_z": 196.494507,
+      "reading_mm": 23.212236,
+      "angle_needle": 86.581267,
+      "rod_L": 104.000005,
+      "rod_R": 104.000005,
+      "gap_L": 1.9e-05,
+      "gap_R": 1.9e-05,
+      "crank_mm": 57.999994,
+      "axial_error": 0.0,
+      "model_error": 8e-06,
+      "dial_error": 6e-06
+    },
+    {
+      "frame": 73,
+      "pull": 1.0,
+      "link_mm": 104.0,
+      "angle_deg": 4.99999,
+      "By": -29.779295,
+      "Bz": 358.555023,
+      "Cy": -36.0,
+      "Cz": 254.741241,
+      "piston_z": 173.241241,
+      "reading_mm": 46.46551,
+      "angle_needle": -25.034446,
+      "rod_L": 103.999995,
+      "rod_R": 103.999995,
+      "gap_L": 0.0,
+      "gap_R": 0.0,
+      "crank_mm": 58.000005,
+      "axial_error": 0.0,
+      "model_error": 3e-06,
+      "dial_error": 2e-06
+    }
+  ],
+  "restored_midpoint": {
+    "frame": 43,
+    "pull": 0.5,
+    "link_mm": 102.0,
+    "angle_deg": 28.499996,
+    "By": -22.971388,
+    "Bz": 381.175201,
+    "Cy": -36.0,
+    "Cz": 280.010712,
+    "piston_z": 198.510696,
+    "reading_mm": 21.196049,
+    "angle_needle": 96.258962,
+    "rod_L": 101.999997,
+    "rod_R": 101.999997,
+    "gap_L": 3.1e-05,
+    "gap_R": 3.1e-05,
+    "crank_mm": 57.999994,
+    "axial_error": 0.0,
+    "model_error": 0.0,
+    "dial_error": 1.2e-05
+  },
+  "service": [
+    {
+      "Portafilter | remove as unit": [
+        0.0,
+        -36.0,
+        134.5
+      ],
+      "Demitasse | move cup here": [
+        0.0,
+        -37.799999,
+        52.899998
+      ],
+      "C | wrist pin": [
+        0.0,
+        -36.0,
+        280.010712
+      ],
+      "Mat | lift onto the table": [
+        0.0,
+        0.0,
+        -250.0
+      ]
+    },
+    {
+      "Portafilter | remove as unit": [
+        -187.0,
+        67.500008,
+        34.5
+      ],
+      "Demitasse | move cup here": [
+        -192.700012,
+        -79.5,
+        6.9
+      ],
+      "C | wrist pin": [
+        0.0,
+        -36.0,
+        280.010712
+      ],
+      "Mat | lift onto the table": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "Portafilter | remove as unit": [
+        0.0,
+        -36.0,
+        134.5
+      ],
+      "Demitasse | move cup here": [
+        0.0,
+        -37.799999,
+        52.899998
+      ],
+      "C | wrist pin": [
+        0.0,
+        -36.0,
+        280.010712
+      ],
+      "Mat | lift onto the table": [
+        0.0,
+        0.0,
+        -250.0
+      ]
+    }
+  ]
+}
