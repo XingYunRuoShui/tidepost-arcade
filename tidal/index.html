@@ -1,0 +1,90 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark">
+<title>寄给四秒前的自己 ｜ 赶上这班船</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#06243b;color:#fbf3d3;font:16px/1.75 "Microsoft YaHei",system-ui,sans-serif}
+main{width:min(1060px,91%);margin:auto;padding-bottom:45px}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#ffbd68}nav,header,.bar,.label,footer,.meta,.row{display:flex;justify-content:space-between;align-items:center;gap:18px}nav,footer,.meta,.label{color:#aad9d5;font:14px/1.6 system-ui,sans-serif}
+nav{padding:19px 0;border-bottom:1px solid #639098}h1,h2{font-family:"SimSun",serif;font-weight:800;letter-spacing:.02em;line-height:1.28}h1{font-size:clamp(35px,5vw,57px);margin:9px 0 15px}h2{font-size:clamp(27px,4vw,42px);margin:0}p{margin:.6em 0;color:#b9dadb}header{padding:29px 0;gap:43px}header p{max-width:29em}header article{width:42%}video{display:block;width:56%;min-width:0;background:#052036;aspect-ratio:16/9;outline:1px solid #497787;box-shadow:6px 7px #031d31}small{font:650 13px/1.55 monospace;color:#f7bb6e;letter-spacing:.12em}
+section{border-top:1px solid #639098;padding-top:30px;scroll-margin-top:18px}.meta{margin-bottom:20px}canvas{width:100%;display:block;aspect-ratio:1000/328;background:#092b47;border:1px solid #4d828f}aside{padding:24px 0 29px;max-width:48em}.bar{flex-wrap:wrap;gap:9px}button{color:#f9f0cd;background:#10344c;border:1px solid #668893;border-radius:3px;font:inherit;padding:7px 15px;cursor:pointer;touch-action:manipulation}button.active,button:hover{border-color:#ffbf73;color:#ffbf73}button:first-of-type{background:#ffd38c;color:#10344c;border-color:#ffd38c;font-weight:700}
+.label{margin-top:12px;flex-wrap:wrap;gap:7px}.label output{color:#fff2ca;font-size:18px}input{display:block;width:100%;height:32px;accent-color:#ffb25b;margin:0;cursor:ew-resize}.row{margin-bottom:12px}.row span{font-size:16px;color:#73e6d5;font-family:monospace;white-space:nowrap}.bar .set{display:flex;gap:7px;flex-wrap:wrap}.set button{font-size:15px;padding:7px 11px}#outcome{color:#fbf2d5;font-size:18px;margin-top:19px}strong{color:#faba72}footer{border-top:1px solid #497887;padding-top:18px;flex-wrap:wrap}
+@media(max-width:765px){body{font-size:15px}header{flex-direction:column;gap:18px;align-items:start}video,header article{width:100%}nav{font-size:12px}.row span{font-size:13px}.bar{gap:10px}.set button{font-size:14px;padding:7px 9px}#outcome{font-size:16px}.meta{display:block}.label{display:block}.row{flex-wrap:wrap;gap:5px}section{padding-top:24px}}
+</style>
+<main><nav><a href="../">← 潮汐邮局</a><span>夜航存根　03　涨潮桥</span></nav>
+<header>
+<article><small>三段海港　 /　平台跳跃</small>
+<h1>寄给四秒前<br>的自己</h1>
+<p>把脚步录在铜板上，再把自己寄回原地。四秒之内，岸上有人替你踩着门闩。海上只有一条船。</p><a href="preview.mp4">看三封信是怎么送到的 ↗</a></article>
+<video controls playsinline preload="metadata" poster="cover.webp" aria-label="完整航迹和晚跳落水对照，无声"><source src="preview.mp4" type="video/mp4"></video></header>
+<section id="test">
+<div class="row"><h2>晚一步，来得及吗？</h2><span>60 步 / 秒 · 从第 510 帧试起</span></div>
+<div class="meta">渡台上站的是你。铜板上的回声已经替你站稳。拖动下面的起跳刻度，看看脚尖最后落在哪里。</div>
+<canvas id="sea" width="1600" height="525" aria-label="第三段渡台起跳轨迹和闸门时序示意。结局文字在下方。"></canvas>
+<div class="label"><label for="slider">选一帧往右跳　<output id="when">534</output></label><span>● 金点是邮差　┄ 青线标着门开的时候</span></div>
+<input type="range" id="slider" min="511" max="611" value="534" aria-label="起跳帧">
+<div class="bar"><div class="set"><button id="replay">看这一步</button><button data-value="534">534　早班</button><button data-value="585">585　末班</button><button data-value="586">586　迟一帧</button><button data-value="589">589　错过</button></div><a href="sail.js">看实际记录 ↗</a></div>
+<p id="outcome" aria-live="polite"></p></section>
+<aside>视频里的邮差从头走到第 625 帧。这里单独取第 510 帧上船后的状态，放开方向键，等到选定时刻才同时按下向右和跳跃，随后一直向右，直到拿信或落水。记录共 101 条。图按游戏中的坐标重画，影片放慢了关键动作。<p>所有结局都来自同一套 Canvas 游戏规则。这一页展示第三段的一次选择，游戏另外还有录制、升旗与落水后重试。</p></aside>
+<footer><span>TidepostLab　/　原生 Canvas 2D，AI 辅助开发</span><a href="https://github.com/XingYunRuoShui/tidepost-arcade/tree/main/tidal">公开样例与读数说明</a></footer>
+</main>
+<script src="sail.js"></script>
+<script>
+const $=s=>document.getElementById(s),g=$('sea').getContext('2d'),r=$('slider');
+const ink='#06243b',sea='#0b3450',gold='#ffc26c',foam='#79e3d8',paper='#fff6d7',coral='#ff815f';
+const X=x=>33+(x-363)*1.46,Y=y=>y*.61-69;
+const line=(a,b,x,y,c,w=1)=>{g.strokeStyle=c;g.lineWidth=w;g.beginPath();g.moveTo(a,b);g.lineTo(x,y);g.stroke()};
+const dot=(x,y,k,c)=>{g.fillStyle=c;g.beginPath();g.arc(x,y,k,0,Math.PI*2);g.fill()};
+const rect=(x,y,w,h,c)=>{g.fillStyle=c;g.fillRect(x,y,w,h)};
+const say=(v,x,y,c=paper,z=18,align='left')=>{g.fillStyle=c;g.font='600 '+z+'px system-ui,sans-serif';g.textAlign=align;g.fillText(v,x,y)};
+const tt=t=>30+940*(t-510)/148;
+let token=0;
+function render(row,count){
+ const n=Math.min(count,row.rows.length)-1,t=511+n,fallen=t===row.fell;
+ const [x,y,f,k,open]=row.rows[fallen?n-1:n];
+ g.setTransform(1.6,0,0,1.6,0,0);rect(0,0,1000,329,sea);
+ for(let i=10;i<1000;i+=32)line(i,0,i,328,'#1c4660',.9);
+ for(let i=5;i<328;i+=32)line(0,i,1000,i,'#1c4660',.9);
+ rect(0,222,1000,36,'#0a455d');for(let i=0;i<108;i++)rect(i*37%999,224+i*9%31,6+(i%4)*13,1.6,'#347b8c');
+ rect(0,258,1000,72,ink);rect(30,286,940,2,'#41718a');rect(tt(528),283,tt(611)-tt(528),7,foam);
+ for(let j of [510,528,611,658])say(j,tt(j),311,j===528||j===611?foam:paper,15,'center');
+ line(tt(row.jump),272,tt(row.jump),296,gold,2);dot(tt(row.jump),274,4,gold);
+ dot(tt(t),286,6,paper);dot(tt(t),286,3,ink);
+ let gx=X(trial.gate);
+ g.setLineDash([4,5]);line(gx,56,gx,215,open?foam:coral,open?2:6);g.setLineDash([]);
+ rect(gx-32,25,64,28,ink);dot(gx-14,39,8,foam);dot(gx+14,39,8,open?foam:coral);
+ say('闸门',gx+47,45,open?foam:coral,16);
+ rect(X(784),Y(392),X(960)-X(784),53,ink);rect(X(784),Y(392),X(960)-X(784),5,paper);
+ for(let j=0;j<6;j++)rect(X(788+j*29),Y(392)+11,23,3,'#216279');
+ say('右 岸',X(940),Y(392)+34,paper,15,'right');
+ rect(X(f),Y(429),219,20,ink);rect(X(f),Y(429),219,5,gold);
+ for(let j=0;j<7;j++)dot(X(f)+21+j*29,Y(429)+13,2.5,foam);
+ if(!row.letter||t<row.letter){
+   const xx=X(881),yy=Y(356)-6;rect(xx-15,yy-10,30,20,paper);
+   line(xx-15,yy-10,xx,yy+1,ink,1.7);line(xx+15,yy-10,xx,yy+1,ink,1.7);dot(xx,yy+1,3,coral)
+ }
+ for(let i=0;i<=(fallen?n-1:n);i++){
+  let [u,v]=row.rows[i],a=X(u),b=Y(v)-9;
+  if(i>0){let before=row.rows[i-1];line(X(before[0]),Y(before[1])-9,a,b,i+511<row.jump?'#579ea9':gold,2)}
+  if(i%5===0)dot(a,b,2.7,paper)
+ }
+ if(!fallen){dot(X(x),Y(y)-9,10,ink);dot(X(x),Y(y)-9,7,gold)}
+ else {for(let i=0;i<12;i++){let a=i*.524;line(X(x)+8*Math.cos(a),227+7*Math.sin(a),X(x)+21*Math.cos(a),227+16*Math.sin(a),coral,2)}}
+ say('F '+t,26,39,paper,23);say(fallen?'落水':row.letter===t?'拿到信了':t<row.jump?'等船':t===row.jump?'起跳':y===429?'在船上':'朝右走',26,67,fallen?coral:foam,19);
+}
+function update(play=false){
+ const target=Number(r.value),v=trial.run[target-511],id=++token;$('when').value=target+' 帧';
+ document.querySelectorAll('[data-value]').forEach(b=>b.classList.toggle('active',+b.dataset.value===target));
+ let out=v.letter?'第 '+v.pass+' 帧穿过闸门，第 '+v.touch+' 帧落到右岸，第 '+v.letter+' 帧拿到第三封信。':
+ v.pass?'过了闸，可脚下还差一截。第 '+v.fell+' 帧落水。':'船灯在第 611 帧熄灭，人还没过去。第 '+v.fell+' 帧落水。';
+ $('outcome').textContent=out;
+ if(play&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+   let then=performance.now();
+   function advance(now){if(id!==token)return;let k=1+Math.floor((now-then)*.038);render(v,k);if(k<v.rows.length)requestAnimationFrame(advance)}
+   requestAnimationFrame(advance)
+ }else render(v,v.rows.length);
+ history.replaceState(null,'','#'+target)
+}
+r.oninput=()=>update();$('replay').onclick=()=>update(true);
+document.querySelectorAll('[data-value]').forEach(el=>el.onclick=()=>{r.value=el.dataset.value;update(true)});
+let n=Number(location.hash.slice(1));if(Number.isInteger(n)&&n>=511&&n<=611)r.value=n;
+update();
+</script></html>
