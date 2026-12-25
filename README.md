@@ -2,6 +2,12 @@
 
 [打开作品页](https://xingyunruoshui.github.io/tidepost-arcade/)　·　[开电车](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)　·　[看一招四解](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/#113)　·　[送三封信](https://xingyunruoshui.github.io/tidepost-arcade/cape-post/)
 
+## 锈蟹湾 · 俯视角射击
+
+[![短吻号避开五发炮弹，倒钩正从海面向拖轮收拢](cove/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/cove/)
+
+一枚倒钩从锈蟹的铁壳上滑过去，回来时才能勾住蟹腹。拖动海图下方的尺子，试试往哪儿开船才够得着。[量一量回程](https://xingyunruoshui.github.io/tidepost-arcade/cove/#trial)　·　[看短吻号靠岸](cove/preview.mp4)
+
 ## 走马影匣 · 皮影戏
 
 [![雕花灯盘里衔鱼的白鹭和一张带齿孔的戏票](lanternbox/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/lanternbox/)
