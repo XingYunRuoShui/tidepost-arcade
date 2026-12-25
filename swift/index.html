@@ -1,0 +1,90 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双燕报时台 · 抽去三块牌</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3eddb;color:#173739;font:16px/1.8 "Microsoft YaHei",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}main{width:min(1210px,92vw);margin:auto}nav,footer,.strip,.label,.controls,.legend{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+nav,footer{padding:17px 0;border-bottom:1px solid #416261;font-size:14px}footer{border-bottom:none;border-top:1px solid #416261;margin:48px auto 22px;font-size:13px}
+header{display:grid;grid-template-columns:1fr minmax(0,2.25fr);gap:5.5%;align-items:center;margin:clamp(25px,5vw,56px) auto}
+h1,h2,h3{font-family:SimSun,serif;line-height:1.2}h1{font-size:clamp(40px,4.4vw,65px);margin:20px -20px 19px 0;letter-spacing:.01em}h2{font-size:clamp(28px,3.23vw,43px);margin:12px 0 16px}p{margin:.7em 0}article p{color:#446260}small{font:600 13px/1.6 'Consolas',monospace;color:#945634;letter-spacing:2px}
+video{background:#0d2c32;display:block;aspect-ratio:1494/840;width:100%;box-shadow:3px 3px #b3915a,7px 7px #153436}
+.seal{font:bold 14px/1 Georgia,serif;letter-spacing:2px}section{border-top:1px solid #446664;padding:32px 0 5px;scroll-margin-top:16px}.strip{align-items:baseline}.strip p{max-width:38em}
+#readings{display:grid;grid-template-columns:1fr 1fr;gap:23px;margin:20px 0}figure{margin:0}
+canvas{width:100%;height:auto;display:block;background:#0a3033}figcaption,.caption{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;margin:6px 0 0;gap:10px;flex-wrap:wrap}.legend{margin-top:15px;color:#46645e;font-size:14px}
+b.orange{color:#a64722}b.blue{color:#006e67}.large{font-family:Georgia,serif;font-size:32px;line-height:1.4;color:#9a502c}button{font:inherit;border:1px solid #677b6a;background:transparent;padding:5px 12px;color:#173739;cursor:pointer}
+button:hover,button[aria-pressed=true],button:focus-visible{background:#143939;color:#fff3d6}input{accent-color:#a65527;width:100%;cursor:pointer;margin:11px 0;height:26px}.actions{display:flex;gap:6px;flex-wrap:wrap}
+#detail{min-height:2em;font-size:17px;font-weight:600}.gallery{display:grid;gap:1.5%;grid-template-columns:repeat(3,1fr);margin:12px 0 18px}.gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.gallery figcaption{font-size:13px}
+.notes{max-width:50em;color:#45605f}#peek{margin-top:13px;font-weight:650;border-bottom:1px solid #936441;padding:6px 0;display:inline-block;text-decoration:none}
+@media(max-width:850px){header{display:flex;flex-direction:column;align-items:stretch;gap:19px}h1{margin:14px 0}article p{max-width:42em}.gallery{grid-template-columns:1fr 1fr;gap:14px}.gallery figure:first-child{grid-column:1/-1}#readings{gap:11px}figcaption{font-size:13px}.strip,.legend{gap:3px}.legend{margin-top:12px}.label{font-size:13px}.actions{font-size:14px}button{padding:6px 9px}.seal{font-size:12px}.strip p{font-size:14px}.large{font-size:26px}#detail{font-size:15px}}
+</style>
+<main><nav><a href="../">← 潮汐邮局</a><span class="seal">SWIFT　/　II</span><span>刚体试验　01</span></nav>
+<header>
+<article><small>BLENDER 5.2　·　30 FPS</small>
+<h1>双燕报时台</h1>
+<p>起手牌向前倚了十八度。等它自己倒下，黄铜横板会把这一下分给两只燕子。</p>
+<p>朱路走五十三步，青路多走二十步。听见两声重响，相隔几秒？</p>
+<a href="#bench" id="peek">抽走三块牌，看看哪边会停 ↓</a></article>
+<video playsinline preload="metadata" controls poster="cover.webp" title="原生刚体模拟。声音按翻倒时刻合成。"><source src="preview.mp4" type="video/mp4"></video></header>
+<section id="bench">
+<div class="strip"><h2>少了三块，能传多远？</h2><p>两次都从第一帧放手。第二次移走朱路的 A.17、A.18、A.19。每个点是一个原生刚体，首次倾斜到 45° 时点亮。十字标出缺口。</p></div>
+<div id="readings">
+<figure><canvas id="standard" width="880" height="665" aria-label="完整路线的倾倒情况"></canvas><figcaption><b>完整路线</b><output id="complete"></output></figcaption></figure>
+<figure><canvas id="broken" width="880" height="665" aria-label="断开朱路三块后的倾倒情况"></canvas><figcaption><b>抽走三块</b><output id="partial"></output></figcaption></figure></div>
+<div class="label"><label for="when">两次试验的同一时刻　　 <output class="large" id="current"></output></label><span>第 1 至 342 帧　/　铜板与起手共 8 块</span></div>
+<input id="when" min="1" max="342" type="range" value="297">
+<div class="controls"><div class="actions"><button id="run">一起播放</button><button data-at="54">54 分流</button><button data-at="106">106 缺口</button><button data-at="224">224 朱路到</button><button data-at="297">297 青路到</button></div><a href="preview.mp4">单独看影片 ↗</a></div>
+<p id="detail" aria-live="polite"></p>
+<div class="legend"><span>朱路、青路和入口合并统计。缺口以后的暗点是留在原地的牌。</span><span><a href="release.json">完整读数</a>　<a href="cut.json">断路读数</a>　<a href="readings.js">逐帧数据</a></span></div>
+</section>
+<section style="margin-top:37px">
+<h2>台面下没有定时器</h2>
+<div class="gallery">
+<figure><a href="split.webp"><img src="split.webp" loading="lazy" alt="黄铜横板同时向两排倾倒"></a><figcaption><b>01　分流</b>第 55 帧</figcaption></figure>
+<figure><a href="turn.webp"><img src="turn.webp" loading="lazy" alt="朱路终点的黑漆太阳牌"></a><figcaption><b>02　朱路末牌</b>第 219 帧</figcaption></figure>
+<figure><a href="end.webp"><img src="end.webp" loading="lazy" alt="青路末牌接近倒下"></a><figcaption><b>03　青路末牌</b>第 294 帧</figcaption></figure>
+</div>
+<p class="notes">两路一共 134 个活动刚体，一块固定台面。运动由 Blender 刚体世界求解，所有活动牌都保留独立对象和倒角。没有给牌打位移或旋转关键帧。木纹、金属、漆面与刻线都在工程内生成。<a href="plan.webp">从正上方看两条路</a>。</p>
+<p class="notes">完整工程的本机读数为第 224 与 297 帧，相差 73 帧，约 2.43 秒。两次试验独立求解，分流发生时间可略有差异。影片使用完整路线的画面和按事件合成的拟音，图上的亮点只表示已跨过角度阈值，不表示此刻的空间姿态。</p>
+</section>
+<footer><span>TidepostLab　·　AI 辅助制作的独立 Blender 作品，展示影片与测量摘录</span><a href="https://github.com/XingYunRuoShui/tidepost-arcade/tree/main/swift">读数说明</a></footer></main>
+<script src="readings.js"></script>
+<script>
+const $=t=>document.getElementById(t),range=$('when'),button=$('run');
+let playing=false,origin=0;
+function table(canvas,frame,missing){
+ const c=canvas.getContext('2d');c.clearRect(0,0,880,665);
+ function ln(x,y,a,b,col,w=1){c.strokeStyle=col;c.lineWidth=w;c.beginPath();c.moveTo(x,y);c.lineTo(a,b);c.stroke()}
+ function dot(x,y,r,col){c.beginPath();c.arc(x,y,r,0,2*Math.PI);c.fillStyle=col;c.fill()}
+ for(let i=0;i<21;i++){ln(0,18+i*31,880,18+i*31,'#17413f',1);ln(29+i*41,0,29+i*41,665,'#17413f',1)}
+ c.strokeStyle='#a98c54';c.lineWidth=1.5;c.strokeRect(13,13,854,639);
+ const pos=(x,y)=>[440+70*x,289-70*y];
+ for(let [id,h,v,r,b] of relay.positions){
+  let [x,y]=pos(h,v),u=missing?b:r;
+  const color=id.startsWith('A')?'#ff9760':id.startsWith('B')?'#76e4c0':'#ebc57f';
+  if(u===-1){ln(x-6,y-6,x+6,y+6,'#fff6cf',3);ln(x+6,y-6,x-6,y+6,'#fff6cf',3);continue}
+  const lit=u>0&&u<=frame;
+  dot(x,y,lit?7.9:5.8,lit?color:'#4d746f');
+  if(lit&&frame-u<7){c.strokeStyle='#fff5c8';c.lineWidth=1.9;c.beginPath();c.arc(x,y,10+(frame-u)*1.45,0,Math.PI*2);c.stroke()}
+ }
+ const vals=missing?relay.cut[frame-1]:relay.release[frame-1];
+ c.textAlign='center';c.font='bold 43px Georgia';c.fillStyle='#f9d9a0';c.fillText(String(vals[3]),440,303);
+ for(let [k,lab,x] of [[1,'A',209],[2,'B',660]]){
+  c.font='bold 32px Georgia';c.fillStyle=k===1?'#f7a37f':'#9be4c6';
+  c.fillText(lab+'   '+vals[k]+' / '+(k===1?(missing?50:53):73),x,598)
+ }
+ (missing?$('partial'):$('complete')).value=vals[3]+' / '+(missing?131:134)+' 块';
+}
+function show(t){
+ range.value=t;$('current').value='F '+String(t).padStart(3,'0');
+ table($('standard'),t,false);table($('broken'),t,true);
+ let a=t<20?'第一块还在倾斜。':t<58?'起手七块接力，轮到横板了。':t<103?'两路各自往前。':t<224?'右图的朱路停在第 16 块。留意青路，它还在走。':t<297?'左图朱路已到，右图朱路末牌仍然直立。':'两边的青路都在第 297 帧走完。右图朱路只倒了 16 块。';
+ if($('detail').textContent!==a)$('detail').textContent=a;
+ for(let b of document.querySelectorAll('[data-at]'))b.setAttribute('aria-pressed',String(+b.dataset.at===t))
+}
+function stop(){playing=false;button.textContent='一起播放'}
+function step(now){if(!playing)return;let t=Math.max(1,1+Math.floor((now-origin)*.03));show(Math.min(342,t));if(t>=342)stop();else requestAnimationFrame(step)}
+button.onclick=()=>{if(playing)stop();else{playing=true;button.textContent='暂停';origin=performance.now();requestAnimationFrame(step)}};
+range.oninput=()=>{stop();show(+range.value)};
+for(let b of document.querySelectorAll('[data-at]'))b.onclick=()=>{stop();show(+b.dataset.at)};
+show(297)
+</script></html>

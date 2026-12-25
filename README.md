@@ -2,6 +2,12 @@
 
 [打开作品页](https://xingyunruoshui.github.io/tidepost-arcade/)　·　[开电车](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)　·　[看一招四解](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/#113)　·　[送三封信](https://xingyunruoshui.github.io/tidepost-arcade/cape-post/)
 
+## 双燕报时台 · Blender
+
+[![双燕报时台](swift/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/swift/)
+
+首牌向前倾 18 度，黄铜横板把重力接力传到两路。抽走朱路的三块牌，两端会怎么变？[看两份同帧读数](https://xingyunruoshui.github.io/tidepost-arcade/swift/#bench)　·　[查看读数说明](swift/README.md)
+
 ## 末班车，捎束花
 
 [![海湾花电 17 路](flower-tram/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)

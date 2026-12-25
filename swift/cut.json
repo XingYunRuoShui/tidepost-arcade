@@ -1,0 +1,31 @@
+{
+  "blender": "5.2.4 LTS",
+  "experiment": "cut",
+  "fps": 30,
+  "frames": 342,
+  "active": 131,
+  "passive": 1,
+  "animated_or_constrained": [],
+  "missing_or_external": [],
+  "bodies_with_bevel": 131,
+  "substeps": 12,
+  "iterations": 28,
+  "total_45": 97,
+  "counts": {
+    "IN": 7,
+    "Y": 1,
+    "A": 16,
+    "B": 73
+  },
+  "first_45": {
+    "IN.01": 20,
+    "Y.01": 53,
+    "A.01": 58,
+    "B.01": 58,
+    "A.16": 103,
+    "A.20": null,
+    "A.53": null,
+    "B.73": 297
+  },
+  "delay": null
+}
