@@ -1,2 +1,36 @@
-# tidepost-arcade
-TidepostLab · 原创浏览器游戏试玩与可复现的操作回放 | Original browser game previews and reproducible input replays.
+# TidepostLab · 风岬邮差
+
+**一封信只有一次计数。那落水重来呢？**
+
+沿港口向右，借浮台送三封信到灯塔。风旗升起后，落水会把邮差送回风旗处，已经收下的信仍在包里。两种演示使用同一套移动、落地、收集和复活判定。试着在第二封信后故意少跳一次。
+
+[![海港与三封来信](cape-post/cover.webp)](cape-post/preview.mp4)
+
+[下载单文件试玩](https://raw.githubusercontent.com/XingYunRuoShui/tidepost-arcade/main/cape-post/index.html) · [查看演示视频](cape-post/preview.mp4) · [阅读验收脚本](cape-post/check.cjs)
+
+## 试玩
+
+下载仓库压缩包，解压后用现代浏览器打开 `cape-post/index.html`。也可单独将上面的 HTML 文件另存为本地网页。全部图形由 Canvas 2D 绘制，无需联网、账号或外部素材。
+
+| 操作 | 键盘 | 触屏 |
+|---|---|---|
+| 移动 | A / D 或左右方向键 | 左右按钮 |
+| 跳跃 | 空格或上方向键 | 跳跃按钮 |
+| 暂停、重来 | P、R | 页眉按钮 |
+
+## 比较两条路线
+
+`直达演示` 一次过桥。`落水复盘` 在激活风旗后停止跳跃，落水一次再继续。逻辑按每秒 120 步推进，渲染帧率可以不同。演示片开头含片名，时间与逻辑步数分开计。
+
+在仓库根目录运行 `node cape-post/check.cjs`，不需要安装依赖。脚本读取同目录 HTML 里的运动逻辑，替换浏览器绘图入口，核对两条路线的状态。它只验证游戏逻辑，视觉和操作手感可以在浏览器中检查。
+
+| 路线 | 通关步数 | 落水次数 | 可观察结果 |
+|---|---:|---:|---|
+| 直达 | 773 | 0 | 经过移动平台，收齐三封信后抵达灯塔 |
+| 复活 | 1,071 | 1 | 第 513 步在风旗处复活，仍有两封信。抵达灯塔时共三封 |
+
+## 作品说明
+
+这是 TidepostLab 制作的独立作品样例。开发由 AI 辅助，包含独立设计的玩法规则、程序绘制的场景和按固定步长录制的示范。画面、交互和脚本均随样例提供，无第三方引擎、图片、字体文件或音乐。界面调用设备的系统字体。
+
+**Cape Post** is a self-contained Canvas platformer. Carry three letters to the lighthouse. Compare a clean run with a checkpoint recovery using the two replay buttons. Download the repository and open `cape-post/index.html` locally, or run the simulation check with Node.js.
