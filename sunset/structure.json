@@ -1,0 +1,567 @@
+{
+  "blender": "5.2.4 LTS",
+  "frame_rate": 24,
+  "collections": {
+    "01   VAPOUR     |    Domain and emitters": {
+      "objects": 5,
+      "types": {
+        "MESH": 5
+      },
+      "animated": 4,
+      "modifiers": {
+        "FLUID": 5
+      },
+      "parents": 0
+    },
+    "02   TIN              |    Double seam and wrap": {
+      "objects": 19,
+      "types": {
+        "EMPTY": 1,
+        "MESH": 18
+      },
+      "animated": 0,
+      "modifiers": {
+        "SUBSURF": 1,
+        "SOLIDIFY": 1
+      },
+      "parents": 18
+    },
+    "03   LID              |    Stamped top and tab": {
+      "objects": 60,
+      "types": {
+        "EMPTY": 2,
+        "MESH": 10,
+        "CURVE": 48
+      },
+      "animated": 2,
+      "modifiers": {
+        "BEVEL": 3,
+        "WEIGHTED_NORMAL": 3
+      },
+      "parents": 59
+    },
+    "04   GULLS        |    Creased paper, hinged wings": {
+      "objects": 30,
+      "types": {
+        "EMPTY": 9,
+        "MESH": 15,
+        "CURVE": 6
+      },
+      "animated": 9,
+      "modifiers": {
+        "SOLIDIFY": 15,
+        "BEVEL": 15
+      },
+      "parents": 27
+    },
+    "05   FLECKS      |    Foil thrown from the seam": {
+      "objects": 94,
+      "types": {
+        "MESH": 94
+      },
+      "animated": 94,
+      "modifiers": {},
+      "parents": 0
+    },
+    "06   TABLE        |    Enamel and studio paper": {
+      "objects": 47,
+      "types": {
+        "MESH": 3,
+        "CURVE": 44
+      },
+      "animated": 0,
+      "modifiers": {
+        "BEVEL": 1,
+        "WEIGHTED_NORMAL": 1
+      },
+      "parents": 0
+    },
+    "07   CAMERA    |    Hero and locked views": {
+      "objects": 10,
+      "types": {
+        "LIGHT": 6,
+        "CAMERA": 4
+      },
+      "animated": 1,
+      "modifiers": {},
+      "parents": 0
+    }
+  },
+  "materials": [
+    "Celadon | base",
+    "Cobalt | printed dot",
+    "Crown | planished silver",
+    "Crown | warm brass",
+    "Foil | luminous side",
+    "Foil | yellow",
+    "GAS | colour from simulated dyes",
+    "Gull | back and underside",
+    "Ivory cover stock",
+    "Painted table | duck egg",
+    "Pigment | scarlet",
+    "Rolled seam | inside",
+    "SUNSET 18.42 | wheat paste wrap",
+    "Tinned steel | satin",
+    "Tiny sun | enamel"
+  ],
+  "actions": 112,
+  "domain": {
+    "grid": [
+      120,
+      102,
+      118
+    ],
+    "voxel_count": 1444320,
+    "size": [
+      7.4,
+      6.3,
+      7.3
+    ],
+    "inflow_frames": {
+      "01 | Sun core": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "02 | Peel left": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "03 | Pink right": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "04 | Last ember": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    "time_scale": 0.74,
+    "timestep_min_max": [
+      1,
+      5
+    ],
+    "vorticity": 0.694,
+    "dissolve_frames": 26,
+    "cache": "MODULAR",
+    "format": "OPENVDB",
+    "volume_material": "GAS | colour from simulated dyes",
+    "node_count": 15,
+    "connections": 18,
+    "node_types": {
+      "OUTPUT_MATERIAL": 1,
+      "PRINCIPLED_VOLUME": 1,
+      "VOLUME_INFO": 1,
+      "MATH": 3,
+      "TEX_COORD": 1,
+      "TEX_NOISE": 1,
+      "MAP_RANGE": 1,
+      "HUE_SAT": 1,
+      "VECT_MATH": 3,
+      "SEPXYZ": 1,
+      "VALTORGB": 1
+    }
+  },
+  "samples": [
+    {
+      "frame": 1,
+      "lid": [
+        0.0,
+        0.0,
+        1.635
+      ],
+      "ring_x_degrees": 0.0,
+      "gulls": {
+        "Fold 01 | body": [
+          0.0,
+          0.0,
+          1.5
+        ],
+        "Fold 02 | body": [
+          0.04,
+          0.0,
+          1.51
+        ],
+        "Fold 03 | body": [
+          0.0,
+          0.08,
+          1.56
+        ]
+      },
+      "hero_camera": [
+        2.42,
+        -5.58,
+        4.29
+      ],
+      "hero_lens": 65.0,
+      "locked_camera": [
+        0.0,
+        -11.78,
+        4.18
+      ],
+      "point_watt": 0.0
+    },
+    {
+      "frame": 12,
+      "lid": [
+        -0.0068,
+        0.0086,
+        1.6875
+      ],
+      "ring_x_degrees": -61.879,
+      "gulls": {
+        "Fold 01 | body": [
+          0.0,
+          0.0,
+          1.5
+        ],
+        "Fold 02 | body": [
+          0.04,
+          0.0,
+          1.51
+        ],
+        "Fold 03 | body": [
+          0.0,
+          0.08,
+          1.56
+        ]
+      },
+      "hero_camera": [
+        1.4962,
+        -5.6529,
+        3.72
+      ],
+      "hero_lens": 62.694,
+      "locked_camera": [
+        0.0,
+        -11.78,
+        4.18
+      ],
+      "point_watt": 0.0
+    },
+    {
+      "frame": 15,
+      "lid": [
+        -0.335,
+        0.0924,
+        2.2932
+      ],
+      "ring_x_degrees": -54.612,
+      "gulls": {
+        "Fold 01 | body": [
+          0.0,
+          0.0,
+          1.5
+        ],
+        "Fold 02 | body": [
+          0.04,
+          0.0,
+          1.51
+        ],
+        "Fold 03 | body": [
+          0.0,
+          0.08,
+          1.56
+        ]
+      },
+      "hero_camera": [
+        1.0731,
+        -5.8234,
+        3.3662
+      ],
+      "hero_lens": 61.727,
+      "locked_camera": [
+        0.0,
+        -11.78,
+        4.18
+      ],
+      "point_watt": 79.59
+    },
+    {
+      "frame": 18,
+      "lid": [
+        -1.12,
+        0.21,
+        2.99
+      ],
+      "ring_x_degrees": -42.892,
+      "gulls": {
+        "Fold 01 | body": [
+          0.0,
+          0.0,
+          1.5
+        ],
+        "Fold 02 | body": [
+          0.04,
+          0.0,
+          1.51
+        ],
+        "Fold 03 | body": [
+          0.0,
+          0.08,
+          1.56
+        ]
+      },
+      "hero_camera": [
+        0.9419,
+        -6.1631,
+        3.2364
+      ],
+      "hero_lens": 60.603,
+      "locked_camera": [
+        0.0,
+        -11.78,
+        4.18
+      ],
+      "point_watt": 293.16
+    },
+    {
+      "frame": 24,
+      "lid": [
+        -2.2019,
+        0.5856,
+        3.0466
+      ],
+      "ring_x_degrees": -31.024,
+      "gulls": {
+        "Fold 01 | body": [
+          -0.1019,
+          0.0,
+          1.6617
+        ],
+        "Fold 02 | body": [
+          0.4324,
+          -0.0267,
+          1.9636
+        ],
+        "Fold 03 | body": [
+          0.0,
+          0.08,
+          1.56
+        ]
+      },
+      "hero_camera": [
+        0.9208,
+        -7.2444,
+        3.2013
+      ],
+      "hero_lens": 58.405,
+      "locked_camera": [
+        0.0,
+        -11.78,
+        4.18
+      ],
+      "point_watt": 373.84
+    },
+    {
+      "frame": 29,
+      "lid": [
+        -2.698,
+        0.9049,
+        2.0016
+      ],
+      "ring_x_degrees": -24.743,
+      "gulls": {
+        "Fold 01 | body": [
+          -0.79,
+          0.0,
+          2.71
+        ],
+        "Fold 02 | body": [
+          1.0321,
+          -0.3284,
+          2.5693
+        ],
+        "Fold 03 | body": [
+          0.0,
+          0.08,
+          1.56
+        ]
+      },
+      "hero_camera": [
+        0.9263,
+        -8.2288,
+        3.2239
+      ],
+      "hero_lens": 58.0,
+      "locked_camera": [
+        0.0,
+        -11.78,
+        4.18
+      ],
+      "point_watt": 187.2
+    },
+    {
+      "frame": 38,
+      "lid": [
+        -3.18,
+        1.17,
+        0.663
+      ],
+      "ring_x_degrees": -10.189,
+      "gulls": {
+        "Fold 01 | body": [
+          -1.468,
+          -0.6307,
+          3.5723
+        ],
+        "Fold 02 | body": [
+          1.5549,
+          -0.8452,
+          2.8869
+        ],
+        "Fold 03 | body": [
+          0.1308,
+          -0.2104,
+          2.4991
+        ]
+      },
+      "hero_camera": [
+        1.0689,
+        -9.6468,
+        3.7286
+      ],
+      "hero_lens": 58.0,
+      "locked_camera": [
+        0.0,
+        -11.78,
+        4.18
+      ],
+      "point_watt": 60.81
+    },
+    {
+      "frame": 48,
+      "lid": [
+        -3.3149,
+        1.2,
+        0.169
+      ],
+      "ring_x_degrees": -3.438,
+      "gulls": {
+        "Fold 01 | body": [
+          -1.7766,
+          -0.6999,
+          4.5155
+        ],
+        "Fold 02 | body": [
+          1.9919,
+          -0.8856,
+          3.1513
+        ],
+        "Fold 03 | body": [
+          0.233,
+          -1.17,
+          2.892
+        ]
+      },
+      "hero_camera": [
+        1.2915,
+        -10.6463,
+        4.3482
+      ],
+      "hero_lens": 57.945,
+      "locked_camera": [
+        0.0,
+        -11.78,
+        4.18
+      ],
+      "point_watt": 46.94
+    },
+    {
+      "frame": 65,
+      "lid": [
+        -3.33,
+        1.2,
+        0.031
+      ],
+      "ring_x_degrees": -3.438,
+      "gulls": {
+        "Fold 01 | body": [
+          0.0407,
+          -0.0514,
+          5.5358
+        ],
+        "Fold 02 | body": [
+          4.2463,
+          -0.452,
+          3.651
+        ],
+        "Fold 03 | body": [
+          -1.51,
+          -1.82,
+          3.57
+        ]
+      },
+      "hero_camera": [
+        1.5642,
+        -11.4208,
+        4.5839
+      ],
+      "hero_lens": 57.007,
+      "locked_camera": [
+        0.0,
+        -11.78,
+        4.18
+      ],
+      "point_watt": 14.64
+    },
+    {
+      "frame": 90,
+      "lid": [
+        -3.33,
+        1.2,
+        0.031
+      ],
+      "ring_x_degrees": -3.438,
+      "gulls": {
+        "Fold 01 | body": [
+          4.22,
+          0.62,
+          7.4
+        ],
+        "Fold 02 | body": [
+          4.4,
+          -0.4,
+          3.69
+        ],
+        "Fold 03 | body": [
+          -4.88,
+          -1.875,
+          4.21
+        ]
+      },
+      "hero_camera": [
+        1.87,
+        -12.26,
+        4.82
+      ],
+      "hero_lens": 57.0,
+      "locked_camera": [
+        0.0,
+        -11.78,
+        4.18
+      ],
+      "point_watt": 4.0
+    }
+  ]
+}
