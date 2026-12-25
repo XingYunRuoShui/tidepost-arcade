@@ -2,6 +2,12 @@
 
 [打开作品页](https://xingyunruoshui.github.io/tidepost-arcade/)　·　[开电车](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)　·　[看一招四解](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/#113)　·　[送三封信](https://xingyunruoshui.github.io/tidepost-arcade/cape-post/)
 
+## 五点半付印 · 卡牌构筑
+
+[![梧桐里早报](press/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/press/)
+
+留一张套色版，明天能多印多少？[把两张牌交换一下](https://xingyunruoshui.github.io/tidepost-arcade/press/#order)　·　[读一份街坊报纸](press/edition.webp)
+
 ## 双燕报时台 · Blender
 
 [![双燕报时台](swift/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/swift/)
