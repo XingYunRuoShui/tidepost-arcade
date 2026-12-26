@@ -1,0 +1,56 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雾鲸照相馆　·　一帧之差</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}body{--ink:#0c2332;--thin:#93adb7;--gold:#fac36a;--cream:#fff0c9;--aqua:#8ee0d8;background:var(--ink);color:var(--cream);margin:0;font:16px/1.65 "Microsoft YaHei","PingFang SC",sans-serif}
+.wrap{max-width:1184px;padding-inline:clamp(16px,3.1vw,43px);margin:auto}nav,header,main,section{display:block}nav,.line,.receipt,.choices,.counter{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+nav{padding:21px 0;border-bottom:1px solid #47616a;font-size:14px}nav strong{letter-spacing:.15em;font-size:18px}nav span{color:var(--thin);font:15px Consolas,monospace;letter-spacing:.13em}a{color:inherit;text-underline-offset:5px;text-decoration-color:var(--gold)}a:hover{color:var(--gold)}
+header{display:grid;grid-template-columns:.96fr 1.10fr;gap:5%;align-items:center;margin:34px auto 40px}h1,h2,p,figure{margin:0}h1{font:bold clamp(34px,4.35vw,60px)/1.2 "STSong","SimSun",Georgia,serif;letter-spacing:.03em;margin:12px 0 19px}h1 em{color:var(--gold);font-style:normal}
+header p{color:#c9dfdf;max-width:28em}.intro{display:flex;gap:25px;font:14px/1.6 Consolas,monospace;color:var(--aqua);letter-spacing:.09em}
+video{width:100%;display:block;aspect-ratio:16/9;background:#0d202c;outline:1px solid #516873}figcaption{font-size:13px;margin-top:10px;color:#a7c0c7}h2{font-size:26px;line-height:1.4;letter-spacing:.025em}
+main{background:#f7ebcb;color:var(--ink);border-block:5px solid #e6ab5a;padding:28px 0 32px}main>div>.line{align-items:baseline;margin-bottom:18px}main .line span{font-size:15px;color:#4b6060}
+.pair{display:grid;grid-template-columns:1fr 1fr .94fr;gap:19px;align-items:start}
+figure.shot{background:#132d3a;color:#ffefc9}.shot img{width:100%;display:block;aspect-ratio:392/424;object-fit:cover}
+.shot .line{padding:10px 13px;gap:3px;font-size:15px;line-height:1.42}.shot .line span{font:14px Consolas,monospace;color:var(--aqua)}
+.shot:nth-child(2) .line span{color:var(--gold)}
+.counter{gap:3px;padding:9px 13px 11px;font-size:14px;line-height:1.55}.counter b{font-weight:600;color:var(--gold)}
+aside{padding:0 2px 0 9px}aside .number{display:flex;align-items:center;justify-content:space-between;gap:6px;border-bottom:1px solid #c5b690;margin-bottom:12px}
+.number strong{font:700 36px/1.5 Consolas,monospace}.number small{font:14px Consolas,monospace;color:#516568}.choices{flex-wrap:nowrap;gap:6px;margin:14px 0 18px}
+button{font:inherit;color:inherit;background:transparent;border:1.5px solid #7c816e;cursor:pointer;padding:8px 6px;flex:1;min-height:44px;font-variant-numeric:tabular-nums}button[aria-pressed=true]{background:var(--ink);color:var(--cream);border-color:var(--ink)}button:hover{outline:2px solid #c18736}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c64224;outline-offset:4px}
+aside h3{margin:6px 0 9px;font-size:22px;line-height:1.35;color:#a83d27}aside p{font-size:15.5px;line-height:1.63}.measure{margin-block:15px 8px;padding-block:10px;border-block:1px solid #b9ab8b}.measure .line{font-size:14px;padding-block:2px}.measure strong{font:700 16px Consolas,monospace}.measure .line:first-child strong{color:#176d66}
+details{margin-top:12px}summary{cursor:pointer;color:#2a4d52;font-size:14px;font-weight:bold}details p{font-size:14px;margin-top:7px}code{font:14px Consolas,monospace;overflow-wrap:anywhere}section{margin:39px auto 32px}section .line{margin-bottom:17px}
+.twins{display:grid;grid-template-columns:1fr 1fr;gap:18px}section img{width:100%;display:block}section p{font-size:15px;color:#d2e1db;max-width:54em}footer{padding:20px 0 46px;color:var(--thin);font-size:13px;border-top:1px solid #486473}footer nav{border:0;padding:13px 0}
+@media(max-width:910px){header{grid-template-columns:1fr 1fr}.pair{grid-template-columns:1fr 1fr;gap:14px}aside{grid-column:1/-1;padding:0}.choices{max-width:560px}aside h3{font-size:21px}.measure{display:flex;gap:30px;flex-wrap:wrap}.measure .line{gap:20px}header p{font-size:14px}.intro{font-size:12px}h1{font-size:34px;margin:10px 0 14px}}
+@media(max-width:670px){nav span{display:none}header{display:block;margin:23px 0}header figure{margin-top:23px}h1{font-size:33px}h1 br{display:none}h2{font-size:22px}nav{padding:13px 0}.shot .line,.counter{padding:7px 8px;font-size:12px}.shot .line span{font-size:11px}.pair{gap:9px}.counter b{font-size:12px}.choices{margin:9px 0 16px}main{padding:20px 0}.measure{gap:4px;justify-content:space-between}.measure .line{gap:7px;font-size:13px}.measure strong{font-size:14px}.twins{grid-template-columns:1fr}figcaption{font-size:12.5px}.number strong{font-size:27px}aside p{font-size:15px}section{margin-top:25px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="wrap"><nav><strong>雾鲸照相馆</strong><span>THE FOG WHALE DARKROOM</span><a href="#glass">看第 143 帧 ↓</a></nav>
+<header><div><div class="intro">GODOT 4.5.1　 /　平台跳跃　 /　五卷</div>
+<h1>一张底片，<br>能接住<em>自己</em>吗？</h1><p>摄影师在屋脊间奔跑，跳起来按下快门。一张底片悬在脚下，但要等六帧才显影。快门晚响一帧，下一跳就没了落脚点。</p></div>
+<figure><video controls playsinline preload="none" poster="cover.webp" aria-label="Godot 实机片段，第一卷全程、夜景与两次快门对照" src="preview.mp4"></video><figcaption>实机节选　·　第一卷全程、夜航与末卷片段、两次快门　·　30 秒</figcaption></figure></header></div>
+<main id="glass"><div class="wrap"><div class="line"><h2>同一条屋脊，两次按快门</h2><span>左右键切换观察帧。两边的方向和起跳输入相同。</span></div>
+<div class="pair">
+<figure class="shot"><div class="line"><strong>第 137 帧拍</strong><span>ROLL 01 / A</span></div><img id="a" src="137-143.webp" alt="第一条路线的 Godot 现场截帧"><div class="counter"><b id="aa">片龄 6</b><span id="ay">脚底 379.5</span></div></figure>
+<figure class="shot"><div class="line"><strong>第 138 帧拍</strong><span>ROLL 01 / B</span></div><img id="b" src="138-143.webp" alt="第二条路线的 Godot 现场截帧"><div class="counter"><b id="ba">片龄 5</b><span id="by">脚底 382.5</span></div></figure>
+<aside><div class="number"><strong id="clock">F 143</strong><small>60 TICKS / S</small></div>
+<div class="choices" role="group" aria-label="查看哪一个模拟帧"><button data-frame="143" aria-pressed="true">143</button><button data-frame="150">150</button><button data-frame="161">161</button><button data-frame="172">172</button></div>
+<div aria-live="polite"><h3 id="title">踩实，或差一点</h3><p id="description"></p><div class="measure"><div class="line">同一横坐标<strong id="pos"></strong></div><div class="line">脚底高度差<strong id="dy"></strong></div></div></div>
+<details><summary>这些数从哪里来？</summary><p>这是参考工程中同一套移动与碰撞逻辑的两次输入回放，画面来自图形窗口，数值来自逐帧 CSV。屏幕向下为正，单位为逻辑像素。对照页切换实测记录，完整工程可在门口按 B 换快门时机，按回车接手。</p><p>交付版从根目录运行 <code>godot --headless --path reference --script res://verify/record.gd -- 1 137 200</code>。把 137 改成 138，比较同一帧。</p></details>
+</aside></div></div></main>
+<div class="wrap"><section><div class="line"><h2>从器材柜出发</h2><span>起始工程与参考游戏分开</span></div>
+<div class="twins"><figure><img src="starter.webp" alt="起始工程可浏览图层与摄影师动作" loading="lazy"><figcaption>给答题人　/　五组天色、十六格角色动作、码头和相机零件</figcaption></figure><figure><img src="night.webp" alt="夜里与飞蛾相遇，恢复一次空中拍摄" loading="lazy"><figcaption>给评测方　/　飞蛾补片、移动缆车、风带、碎瓦与回放接手</figcaption></figure></div></section>
+<footer><p>这是一道独立的 Godot 平台跳跃开发题。起始工程供观察和取用素材，参考版提供五卷玩法、复核模式、可执行检查和逐帧记录。游戏与图稿由 TidepostLab 以 AI 辅助原创制作。</p><nav><a href="preview.mp4">直接看实机节选</a><a href="#glass">回到两次快门 ↑</a></nav></footer></div>
+<script>
+const data={"143":[{"x":877.75,"y":379.5,"floor":-2.0,"age":6.0,"plate_y":379.5},{"x":877.75,"y":382.5,"floor":-1.0,"age":5.0,"plate_y":381.0}],"150":[{"x":916.25,"y":324.5,"floor":-1.0,"age":-1.0,"plate_y":0.0},{"x":916.25,"y":428.0,"floor":-1.0,"age":12.0,"plate_y":381.0}],"161":[{"x":976.75,"y":247.5,"floor":-1.0,"age":-1.0,"plate_y":0.0},{"x":976.75,"y":549.0,"floor":-1.0,"age":23.0,"plate_y":381.0}],"172":[{"x":1037.25,"y":231.0,"floor":-1.0,"age":-1.0,"plate_y":0.0},{"x":1037.25,"y":723.0,"floor":-1.0,"age":34.0,"plate_y":381.0}]};
+const copy={
+143:['踩实，或差一点','左边的脚恰好踩在 379.5。右边的片面在 381，脚已到 382.5。底片还差一帧才实，下一帧也不能把人从下方提回来。'],
+150:['同一次起跳，两种结果','两边都在第 146 帧按跳。左边从底片起跳，右边已在底片下方。现在横坐标仍然一样，竖直方向已差一百多个像素。'],
+161:['上升与下落','左边正在越过宽沟，右边继续下坠。看远处屋檐的位置，摄影师的水平速度并没有改变。'],
+172:['谁能踏上下一栋屋顶？','左边已越过海湾的低处，右边落出了取景框。没有第二次有效起跳，同样的水平位移也够不到屋檐。']
+};const list=[143,150,161,172],get=s=>document.getElementById(s),buttons=Array.from(document.querySelectorAll('[data-frame]'));
+let idx=0;
+function choose(n){idx=list.indexOf(n);const [a,b]=data[n];buttons.forEach(x=>x.setAttribute('aria-pressed',String(Number(x.dataset.frame)===n)));get('clock').textContent='F '+n;
+for(const [id,row,shot] of [['a',a,137],['b',b,138]]){get(id).src=shot+'-'+n+'.webp';get(id+'a').textContent=row.age<0?'底片已离场':'片龄 '+row.age+' 帧';get(id+'y').textContent='脚底 '+row.y.toFixed(1)}
+get('pos').textContent=a.x.toFixed(2)+' px';get('dy').textContent=Math.abs(a.y-b.y).toFixed(1)+' px';get('title').textContent=copy[n][0];get('description').textContent=copy[n][1]}
+buttons.forEach(x=>x.onclick=()=>choose(Number(x.dataset.frame)));document.addEventListener('keydown',e=>{if(e.altKey||e.metaKey||e.ctrlKey||e.target.closest('video,a,summary'))return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();choose(list[(idx+(e.key==='ArrowLeft'?3:1))%4]);buttons[idx].focus({preventScroll:true})}});choose(143)
+</script></body></html>
