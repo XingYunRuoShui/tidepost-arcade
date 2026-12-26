@@ -7,7 +7,7 @@ const spot=(x,y)=>[24+(x+16)*.465,65+(y-350)*.55]
 const firstX=spot(...track.pin)[0]
 function paint(k,t){
  const g=$('map'+k).getContext('2d')
- let row=current(k,t),[hp,x,y,kills,cash,fabric,state]=row
+ let row=current(k,t),[hp,x,y,kills,cash,fabric,state,remaining]=row
  const gone=state!=='alive',passed=state==='leak'
  const trail=track.seam.map(p=>spot(...p))
  const [u,v]=gone?passed?trail.at(-1):spot(...current(k,1153).slice(1,3)):spot(x,y)
@@ -46,7 +46,7 @@ function paint(k,t){
   oval(0,0,17,5,'#432733');oval(11,0,6,6,'#ffe085')
   g.restore()
  }
- label(gone?(passed?'带着 163 点体力钻进洞。':'第 1154 步被顶针拦下。'):'离洞口还剩 '+row[3].toFixed(1)+' 像素',265,208,'#f9ebc9',16,'center')
+ label(gone?(passed?'带着 163 点体力钻进洞。':'第 1154 步被顶针拦下。'):'离洞口还剩 '+remaining.toFixed(1)+' 像素',265,208,'#f9ebc9',16,'center')
  $('a'+k).textContent=gone?(passed?'漏过':'拦下'):'体力 '+hp
  $('cash'+k).innerHTML='<span>布面 <strong>'+fabric+'/8</strong></span> <span>已挡 <strong>'+kills+'</strong></span> <span>余扣 <strong>'+cash+'</strong></span>'
 }
