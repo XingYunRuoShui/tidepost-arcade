@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>海岬九号　｜　鲤鱼旗的横风实验</title>
+<style>
+:root{--bg:#fbf5e5;--ink:#0b3b46;--red:#b3331b;--blue:#106777;--turq:#23889b;--gold:#efa633;--dim:#516861;--l:#b4c6b8}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.81 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+body:before{content:"";display:block;height:7px;background:repeating-linear-gradient(-55deg,#236976 0 20px,transparent 20px 43px,#df592d 43px 63px,transparent 63px 86px)}
+header,footer,main{width:min(1250px,91%);margin:auto}header,nav,.row,.mark,footer,.ticks,.tools{display:flex;align-items:center;justify-content:space-between;gap:16px}header{height:77px;border-bottom:1px solid var(--l)}
+a{color:inherit;text-decoration:none}a:hover{color:var(--red)}nav{gap:34px;font-size:15px}.mark{font-weight:bold;gap:11px}.mark svg{width:44px;height:44px}b{font-weight:600}
+button{color:inherit;cursor:pointer;font:inherit;line-height:1.45;border:0;background:none;padding:0}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px dashed var(--red);outline-offset:5px}
+h1,h2,h3,p,figure{margin:0}h1,h2{font-family:"STKaiti","KaiTi","Songti SC",serif;line-height:1.2}h1{font-size:clamp(48px,6.3vw,89px);letter-spacing:.047em;margin:16px 0 22px}h2{font-size:clamp(33px,3.8vw,51px);font-weight:700;margin:13px 0 15px;letter-spacing:.025em}h3{font-size:23px;color:var(--red);margin-bottom:12px}p{color:var(--dim)}img,video{display:block;width:100%;height:auto;aspect-ratio:8/5}
+small,figcaption,.small{font-size:14px;color:var(--dim)}figcaption{margin-top:11px}
+.num,.tag,.measure strong,.result dd,.flag,.scale,.coordinates{font-family:Consolas,Menlo,monospace;font-variant-numeric:tabular-nums}
+.tag{letter-spacing:.14em;color:var(--red);font-size:14px;font-weight:bold}.num{color:var(--red)}
+.hero{display:grid;grid-template-columns:63fr 33fr;gap:4%;align-items:center;padding:46px 0 56px}
+.hero img{outline:1px solid #8d9b8e;outline-offset:5px}.lead{font-size:19px;max-width:20em}.invite{display:inline-block;background:var(--ink);color:white;padding:11px 22px;margin-top:25px;font-size:16px}
+.invite:hover{color:white;background:var(--red)}.post{border-top:1px solid var(--l);margin-top:33px;padding-top:12px}
+section{scroll-margin-top:21px}.test{padding:43px 0 55px;border-block:2px solid var(--ink)}.row{gap:14px;flex-wrap:wrap}
+.tabs{display:flex;gap:9px;margin:25px 0;flex-wrap:wrap}.tabs button{padding:11px 20px;border:1px solid var(--l);transition:background .12s}
+.tabs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}.tabs button:hover{border-color:var(--red)}
+.grid{display:grid;grid-template-columns:minmax(0,1.94fr) minmax(320px,1fr);gap:4%;align-items:start}
+#compare{aspect-ratio:8/5;position:relative;isolation:isolate;background:#b7d5d4}
+#compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#base{clip-path:inset(0 50% 0 0)}
+#line{position:absolute;pointer-events:none;left:50%;width:2px;top:0;bottom:0;background:var(--bg);box-shadow:0 0 7px #1528299c}
+#line:before{content:'↔';position:absolute;top:51%;left:1px;transform:translate(-50%,-50%);width:41px;height:41px;border-radius:50%;display:grid;place-content:center;background:var(--bg);color:var(--ink);font-size:23px;box-shadow:0 2px 12px #1528297a}
+#board[hidden]{display:none}
+#split{position:absolute;inset:0;cursor:ew-resize;height:100%;width:100%;margin:0;opacity:0}
+#compare:focus-within{outline:3px dashed #cb411c;outline-offset:4px}
+#board b{position:absolute;top:15px;color:white;background:#0a3b46e8;left:15px;font-size:14px;padding:4px 11px;font-weight:500;pointer-events:none}
+#board b:last-child{left:auto;right:15px}.light{color:var(--red);font-size:14px;white-space:nowrap;text-decoration:underline;text-underline-offset:5px}
+.result{display:flex;gap:10%;border-block:1px solid var(--l);padding:16px 0;margin:20px 0;line-height:1.5}
+.result dt{font-size:14px}.result dd{font-size:clamp(23px,2.7vw,36px);font-weight:bold;line-height:1.32;margin:6px 0 0}.red{color:var(--red)}.blue{color:var(--blue)}.calc{font-size:14px;color:var(--dim)}.temp{margin:44px 0 2px}
+#trace{display:block;width:100%;height:auto;aspect-ratio:1100/241;margin:15px auto 0}
+#trace text{font:15px Consolas,monospace;fill:var(--dim)}.keys{display:flex;gap:22px;flex-wrap:wrap;font-size:15px}
+.keys span:before{display:inline-block;content:'';width:26px;border-bottom:3px solid;margin-right:8px;vertical-align:middle}
+.keys .wind:before{border-bottom:2px dashed var(--dim)}
+input[type=range]{accent-color:var(--red)}#time{width:91.5%;margin:3px 3% 0 5.5%;cursor:pointer}
+.readback{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;margin-top:19px;border-block:1px solid var(--l)}
+.measure{padding:16px 12px 16px 0;font-size:15px}.measure strong{font-size:clamp(21px,2.6vw,32px);font-weight:500;display:block}
+.ticks{font-size:14px;margin-top:10px;flex-wrap:wrap;justify-content:flex-start;gap:5px 22px}.ticks button{text-decoration:underline;text-underline-offset:5px}
+#lab{padding:50px 0 48px;display:grid;grid-template-columns:34fr 62fr;gap:4%;align-items:center;border-bottom:1px solid var(--l)}#lab p{margin-bottom:18px}
+.tools{margin:12px 0;gap:10px;flex-wrap:wrap}.tools button{font-size:15px;color:var(--red);padding:4px 12px;border:1px solid var(--l)}#lab video{background:var(--ink)}
+#tour{padding:47px 0 56px}.plates{display:grid;grid-template-columns:1fr 1fr;gap:28px 24px;margin-top:26px}.photo{text-align:left;display:block;width:100%}.photo p{font-size:15px;margin-top:11px}.photo b{font-size:20px;color:var(--ink);margin-right:15px}.photo:hover b{color:var(--red)}
+details{margin-top:30px;border-block:1px solid var(--l);padding:18px 0}summary{font-weight:bold;cursor:pointer}details p{max-width:52em;margin:16px 0;color:var(--dim)}code{color:var(--red);font:15px/1.6 Consolas,monospace;overflow-wrap:anywhere}footer{padding:24px 0 42px;border-top:2px solid var(--ink);font-size:14px}
+dialog{background:var(--bg);color:var(--ink);border:0;max-width:min(1520px,97%);padding:16px 23px 18px}dialog .row{margin:0 0 13px}dialog img{max-height:78vh;object-fit:contain}dialog::backdrop{background:#0e2835d9}
+@media(max-width:960px){.hero{grid-template-columns:56fr 40fr}nav{gap:21px}.lead{font-size:16px}.post{margin-top:20px}.grid{grid-template-columns:1.4fr 1fr;gap:3%}.result{gap:14%;padding:11px 0}.tag{font-size:13px}}
+@media(max-width:730px){header{height:66px}.mark{font-size:14px;gap:5px}.mark svg{width:33px;height:33px}nav{font-size:14px;gap:13px}nav a:first-child{display:none}
+.hero,.grid,#lab{display:flex;flex-direction:column;gap:24px;align-items:stretch}.hero{flex-direction:column-reverse;padding:28px 0}.hero h1{margin:11px 0 15px}.hero p{max-width:unset}.post{display:none}.hero img{outline-offset:3px}
+.lead{font-size:17px}.tabs{gap:7px;margin:19px 0}.tabs button{font-size:14px;padding:9px 10px}.grid h3{margin-bottom:6px}.result{justify-content:space-around;gap:10px}.result dd{font-size:30px}.keys{font-size:13px;gap:9px}.keys span:before{width:16px;margin-right:4px}.readback{grid-template-columns:1fr 1fr}.measure{padding:9px 0}.measure strong{font-size:24px}
+#trace{margin:11px 0 3px}.ticks{justify-content:space-between;gap:11px}.ticks button{font-size:13px}.plates{grid-template-columns:1fr}.test,#tour,#lab{padding:31px 0}.row{gap:8px}.tag{letter-spacing:.07em}.small,small,figcaption{font-size:13px}.tools{font-size:13px}.temp{margin-top:24px}footer{font-size:12px}footer a{white-space:nowrap}
+}
+</style></head>
+<body>
+<header id="top"><div class="mark"><svg viewBox="0 0 50 50" aria-hidden="true" stroke="#145766" fill="none" stroke-width="2"><circle cx="25" cy="25" r="22"/><path d="M7 33Q11 30 15 33T23 33T31 33T39 33M11 38Q15 35 19 38T27 38T35 38M18 32L21 19H29L32 32M19 19V12L25 7L31 12V19M15 19H35M21 12H30"/><path d="M19 25H31" stroke="#cf4723" stroke-width="5"/></svg>海岬信号站</div>
+<nav><a href="#test">看横风</a><a href="#graph">逐帧读数</a><a href="#lab">影片</a><a href="#tour">近看</a></nav></header>
+<main>
+<section class="hero">
+<figure><img src="view1.webp" alt="灯塔对面的木码头，铜圈系住一红一蓝两条绸鲤"></figure>
+<div><div class="tag">CAPE NINE　/　09</div><h1>海岬九号</h1>
+<p class="lead">两条鲤鱼旗，共用同一阵海风。侧面再来一阵风，能让红鲤转身，又让蓝鲤照旧向前吗？</p>
+<a class="invite" href="#test">去看第 78 帧　↓</a>
+<p class="post small">Blender 5.2.4 LTS　/　原生布料<br>两张原创印花　·　两组受力范围　·　168 帧</p></div>
+</section>
+<section class="test" id="test"><div class="tag">01　/　俯看防波堤</div>
+<h2>风吹到了哪一条？</h2>
+<p>同一架相机、同一时刻，两只表的读数也相同。只改动布料能接收到的力场。</p>
+<div class="tabs" id="modes"><button data-v="stored">只吹红鲤</button><button data-v="leak">两条都吹</button><button data-v="still">两条都不吹</button></div>
+<div class="grid"><div>
+<div id="compare"><img id="other" src="both.webp" alt="两条鱼旗都接收到横风"><div id="board"><img id="base" src="view3.webp" alt="原件只有红鲤接收横风"><div id="line"></div><input type="range" id="split" aria-label="拖动分隔线比较原件与当前设置" min="0" max="100" value="58"><b>原件</b><b id="rightTag">两条都吹</b></div></div>
+<figcaption class="row"><span id="tip">左右拖动分隔线　·　相机 03</span><button class="light" id="zoom">查看整张对照图</button></figcaption></div>
+<div aria-live="polite"><h3 id="story"></h3><p id="body"></p><dl class="result"><div class="red"><dt>红尾横移 · m</dt><dd id="red"></dd></div><div class="blue"><dt>蓝尾横移 · m</dt><dd id="blue"></dd></div></dl>
+<p class="calc">量鱼尾开口一整圈的中心，取第 72–83 帧平均 Y 坐标，减去第 39–44 帧平均值。旗子持续在飘，用两段均值能减少单帧皱褶的干扰。</p></div></div>
+<div class="temp" id="graph"><div class="row"><div class="tag">02　/　每秒二十四次记录</div><div class="keys"><span class="red">红尾 Y</span><span class="blue">蓝尾 Y</span><span class="wind">横风强度 ÷ 837</span></div></div>
+<svg id="trace" viewBox="0 0 1100 241" role="img" aria-label="尾口 Y 坐标和归一化横风强度的 168 帧变化"></svg>
+<input type="range" min="1" max="168" value="78" id="time" aria-label="逐帧查看布料与风场">
+<div class="ticks"><button data-f="1">开场</button><button data-f="44">横风前</button><button data-f="63">首个风峰</button><button data-f="78">俯视对照</button><button data-f="117">第二阵风</button><button data-f="168">终帧</button></div>
+<div class="readback"><div class="measure">当前帧<strong id="frame"></strong></div><div class="measure red">红尾 Y · m<strong id="yr"></strong></div><div class="measure blue">蓝尾 Y · m<strong id="yb"></strong></div><div class="measure">横风强度<strong id="gust"></strong></div></div>
+<figcaption class="row"><span id="method">浅色带为计算横移的两段区间。风强采用 Blender 参数值。</span><button id="fresh" class="light">对照一次独立重算</button></figcaption>
+</div></section>
+<section id="lab"><div><div class="tag">03　/　从海面看过去</div><h2>追风七秒。</h2>
+<p>先看蓝鲤低头，再看红鲤的尾巴被推开。第 63 帧，横风达到峰值。红鲤还在往外走，到第 85 帧尾口才摆到最远。</p>
+<p>这段影片使用原件内置的两份布料缓存。相机绕杆移动，曲线图使用固定的世界坐标。</p></div>
+<div><video id="film" preload="metadata" controls playsinline poster="view2.webp" src="preview.mp4" aria-label="红鲤接收横风与蓝鲤对照的七秒无声动画"></video>
+<div class="tools"><button id="play">从头播放</button><span id="stamp" class="scale">F001 / 168</span><button id="max">停在最远处</button></div></div></section>
+<section id="tour"><div class="tag">04　/　站里站外</div><h2>从铜圈到码头。</h2><div class="plates" id="photos"></div>
+<details><summary>拿到工程后，怎样把它改成一道练习？</summary>
+<p>在 Blender 5.2.4 LTS 里打开 CapeNine.blend。红鲤在 B 组，同时接收正风和侧风。蓝鲤在 A 组，只接收正风。要出题，用随件脚本生成一份把蓝鲤也接到 B 组的练习。给答题人练习工程和 TASK.md，请他在不改动红鲤、仪表或风场的前提下修好蓝鲤。</p>
+<code>blender -b --factory-startup --disable-autoexec CapeNine.blend --python-exit-code 1 -P Inspect.py -- exercise Input.blend</code>
+<p>原件中两路风场、52 种在用材质、2,085 个对象和 9 台相机可编辑。布旗由 984、660 个控制顶点构成。原生布料之后保留细分和薄边。首轮试验只改受力范围。两张印花和各自 168 帧的缓存打包在工程里。</p>
+<p>重新求解时，蓝旗的窄尾可能沿另一条弯折轨迹运动。评测会看挂点、风场归属、两段均值和完整运动。示例为动画布料实验，风强没有换算成气象风速。</p>
+</details></section>
+</main>
+<footer><span>TidepostLab　·　AI 辅助原创场景与布料实验</span><a href="#top">回到桅杆 ↑</a></footer>
+<dialog id="dialog"><div class="row"><span id="note"></span><button id="close" class="light">关闭 ×</button></div><img id="large" alt=""></dialog>
+<script src="wind.js"></script>
+<script>
+const assets=null;
+const get=k=>document.getElementById(k),pic=n=>assets?assets[n]:n+'.webp';
+const modes={stored:['view3','只有红鲤感到横风。','正确设置。两条都能向前飘动，蓝鲤只接收从鱼嘴方向吹过来的正风。','原件'],leak:['both','蓝鲤也被推到了海面上。','蓝鲤误接入了红鲤的受力集合。看上面的红尾，位置几乎没变。再看下面的蓝尾，它偏过了木板接缝。','两条都吹'],still:['neither','这次连红鲤也没有转身。','两条都被隔绝在横风之外，正风还在。仪表仍然会动，光看表针发现不了这个错误。','两条都不吹']};
+let mode='leak',probe='leak';
+const split=()=>{get('base').style.clipPath='inset(0 '+(100-get('split').value)+'% 0 0)';get('line').style.left=get('split').value+'%'};
+function shift(k){const rows=curves[mode],avg=(a,b)=>rows.slice(a-1,b).reduce((x,z)=>x+z[k],0)/(1+b-a);return avg(72,83)-avg(39,44)}
+const x=f=>60+1007*(f-1)/167,y=v=>200-v*169;
+function plot(){
+ let svg='',rows=curves[probe],wind='#516861';
+ for(let r of [[39,44],[72,83]])svg+='<rect x="'+x(r[0])+'" y="10" width="'+(x(r[1])-x(r[0]))+'" height="224" fill="#eadfbf"/>'
+ for(let n of [0,.25,.50,.75,1])svg+='<path d="M60 '+y(n)+' H1067" stroke="#b4c6b8"/><text y="'+(y(n)+5)+'" x="2">'+n.toFixed(2)+'</text>'
+ for(let [k,col] of [[1,wind],[3,'#b3331b'],[6,'#106777']]){
+   let terms=rows.map((q,i)=>x(i+1).toFixed(2)+','+y(q[k]/(k===1?837:1)).toFixed(2)).join(' ')
+   svg+='<polyline fill="none" points="'+terms+'" stroke="'+col+'" stroke-linejoin="round" stroke-width="'+(k===1?'1.9':'3.1')+'" '+(k===1?'stroke-dasharray="6 5"':'')+'/>'
+ }
+ svg+='<g id="cursor"><path stroke="#0b3b46" d="M0 4V239" stroke-width="1.5"/><circle r="5.5" id="dot1" fill="#b3331b"/><circle r="5.5" id="dot2" fill="#106777"/></g>';
+ get('trace').innerHTML=svg;read()
+}
+function read(){
+ let f=+get('time').value,r=curves[probe][f-1]
+ get('frame').textContent='F'+String(f).padStart(3,'0')
+ get('yr').textContent=r[3].toFixed(4);get('yb').textContent=r[6].toFixed(4);get('gust').textContent=r[1].toFixed(2)
+ get('cursor').setAttribute('transform','translate('+x(f)+' 0)')
+ get('dot1').setAttribute('cy',y(r[3]));get('dot2').setAttribute('cy',y(r[6]))
+ const reload=probe==='replay'
+ get('fresh').textContent=reload?'回到所选工况':'对照一次独立重算'
+ get('method').textContent=reload?'仅曲线切换到原件解锁后重算的样本。蓝尾横移 +0.0178 m。':'曲线与读数取自「'+modes[mode][3]+'」。浅色带为两段测量区间。'
+}
+function choose(next){
+ mode=next;probe=next;const info=modes[next]
+ document.querySelectorAll('[data-v]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.v===next)))
+ get('other').src=pic(info[0]);get('other').alt=info[1];get('rightTag').textContent=info[3]
+ get('board').hidden=next==='stored';get('tip').textContent=next==='stored'?'原件渲染　·　相机 03　·　F078':'拖动分隔线与原件比较　·　F078'
+ get('zoom').textContent=next==='stored'?'放大原图':'看所选工况全图'
+ get('story').textContent=info[1];get('body').textContent=info[2]
+ get('red').textContent=shift(3).toFixed(4);get('blue').textContent=shift(6).toFixed(4)
+ get('split').value=54;split();plot()
+}
+get('fresh').onclick=()=>{probe=probe==='replay'?mode:'replay';plot()}
+get('split').oninput=split;get('time').oninput=read
+document.querySelectorAll('[data-v]').forEach(el=>el.onclick=()=>choose(el.dataset.v))
+document.querySelectorAll('[data-f]').forEach(el=>el.onclick=()=>{get('time').value=+el.dataset.f;read()})
+choose('leak')
+const film=get('film');
+function sync(){let f=Math.min(168,Math.floor(film.currentTime*24+.0001)+1);get('stamp').textContent='F'+String(f).padStart(3,'0')+' / 168';if(!film.paused&&!film.ended)requestAnimationFrame(sync)}
+film.onplay=sync;film.onseeked=()=>{if(film.paused)sync()};film.onended=sync;
+get('play').onclick=()=>{film.currentTime=0;film.play().catch(()=>{})}
+get('max').onclick=()=>{film.pause();film.currentTime=84.35/24;sync()}
+function enlarge(k,n){get('large').src=pic(k);get('large').alt=n;get('note').textContent=n;get('dialog').showModal()}
+get('zoom').onclick=()=>enlarge(modes[mode][0],'第 78 帧　·　'+modes[mode][3])
+get('close').onclick=()=>get('dialog').close()
+for(const [k,n,d] of [['view4','鱼嘴的铜圈','四根束线固定开口，朝向杆身。'],['view2','第二阵横风','低机位看两尾布料怎样弯折。'],['meter','两只指针','左边读正风，右边读横风。'],['view5','海岬的栈桥','气象站、信号杆、绳盘和浮子。']]){
+ const b=document.createElement('button');b.className='photo'
+ const img=new Image();img.src=pic(k);img.alt=n;b.append(img)
+ const p=document.createElement('p');p.innerHTML='<b>'+n+'</b>'+d;b.append(p);b.onclick=()=>enlarge(k,n);get('photos').append(b)
+}
+</script>
+</body></html>
