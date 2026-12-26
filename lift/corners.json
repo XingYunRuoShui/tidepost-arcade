@@ -1,0 +1,192 @@
+[
+  {
+    "name": "start",
+    "shift": 8,
+    "west": [],
+    "clock": 0,
+    "position": [
+      1,
+      7
+    ],
+    "phase": [
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "stamp": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "doors": [
+      {
+        "kind": "board",
+        "id": 0,
+        "cabin": 1,
+        "f": 7,
+        "transfer": false
+      },
+      {
+        "kind": "board",
+        "id": 1,
+        "cabin": 0,
+        "f": 1,
+        "transfer": false
+      }
+    ],
+    "load": [
+      2,
+      2
+    ],
+    "fastest": 16
+  },
+  {
+    "name": "bridge",
+    "shift": 8,
+    "west": [
+      4
+    ],
+    "clock": 4,
+    "position": [
+      4,
+      4
+    ],
+    "phase": [
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    "stamp": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "doors": [
+      {
+        "kind": "walk",
+        "id": 0,
+        "cabin": 1,
+        "f": 4
+      },
+      {
+        "kind": "wait",
+        "id": 0,
+        "cabin": 0,
+        "f": 4
+      }
+    ],
+    "load": [
+      2,
+      0
+    ],
+    "fastest": 17
+  },
+  {
+    "name": "release",
+    "shift": 8,
+    "west": [
+      6
+    ],
+    "clock": 6,
+    "position": [
+      6,
+      2
+    ],
+    "phase": [
+      1,
+      4,
+      0,
+      1,
+      0
+    ],
+    "stamp": [
+      -1,
+      6,
+      -1,
+      -1,
+      -1
+    ],
+    "doors": [
+      {
+        "kind": "arrive",
+        "id": 1,
+        "cabin": 0,
+        "f": 6
+      },
+      {
+        "kind": "board",
+        "id": 3,
+        "cabin": 1,
+        "f": 2,
+        "transfer": false
+      }
+    ],
+    "load": [
+      0,
+      3
+    ],
+    "fastest": 16
+  },
+  {
+    "name": "full",
+    "shift": 8,
+    "west": [
+      6,
+      4
+    ],
+    "clock": 9,
+    "position": [
+      4,
+      4
+    ],
+    "phase": [
+      3,
+      4,
+      1,
+      1,
+      0
+    ],
+    "stamp": [
+      -1,
+      6,
+      -1,
+      -1,
+      -1
+    ],
+    "doors": [
+      {
+        "kind": "walk",
+        "id": 0,
+        "cabin": 1,
+        "f": 4
+      },
+      {
+        "kind": "board",
+        "id": 0,
+        "cabin": 0,
+        "f": 4,
+        "transfer": true
+      },
+      {
+        "kind": "board",
+        "id": 2,
+        "cabin": 0,
+        "f": 4,
+        "transfer": false
+      }
+    ],
+    "load": [
+      3,
+      1
+    ],
+    "fastest": 16
+  }
+]
