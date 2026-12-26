@@ -1,0 +1,4517 @@
+{
+  "frame": 148,
+  "version": "5.2.4 LTS",
+  "original_cameras": [
+    "CAM 1 | Indigo | courtyard",
+    "CAM 2 | Three clips",
+    "CAM 3 | Sail",
+    "CAM 4 | Back of drying rack",
+    "CAM 5 | Ink side",
+    "CAM 6 | Paper tag"
+  ],
+  "parts": [
+    {
+      "name": "Backstop",
+      "type": "MESH",
+      "location_m": [
+        0.0,
+        0.79,
+        1.46
+      ],
+      "modifiers": [
+        "COLLISION"
+      ],
+      "dimensions_m": [
+        0.128,
+        0.128,
+        5.1
+      ]
+    },
+    {
+      "name": "Bamboo | node",
+      "type": "CURVE",
+      "location_m": [
+        -2.4,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.094,
+        2.094,
+        2.0
+      ]
+    },
+    {
+      "name": "Bamboo | node.001",
+      "type": "CURVE",
+      "location_m": [
+        -1.8,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.094,
+        2.094,
+        2.0
+      ]
+    },
+    {
+      "name": "Bamboo | node.002",
+      "type": "CURVE",
+      "location_m": [
+        -1.23,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.094,
+        2.094,
+        2.0
+      ]
+    },
+    {
+      "name": "Bamboo | node.003",
+      "type": "CURVE",
+      "location_m": [
+        -0.78,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.094,
+        2.094,
+        2.0
+      ]
+    },
+    {
+      "name": "Bamboo | node.004",
+      "type": "CURVE",
+      "location_m": [
+        -0.2,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.094,
+        2.094,
+        2.0
+      ]
+    },
+    {
+      "name": "Bamboo | node.005",
+      "type": "CURVE",
+      "location_m": [
+        0.57,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.094,
+        2.094,
+        2.0
+      ]
+    },
+    {
+      "name": "Bamboo | node.006",
+      "type": "CURVE",
+      "location_m": [
+        1.52,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.094,
+        2.094,
+        2.0
+      ]
+    },
+    {
+      "name": "Bamboo | node.007",
+      "type": "CURVE",
+      "location_m": [
+        2.26,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.094,
+        2.094,
+        2.0
+      ]
+    },
+    {
+      "name": "Bamboo | node.008",
+      "type": "CURVE",
+      "location_m": [
+        2.53,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.094,
+        2.094,
+        2.0
+      ]
+    },
+    {
+      "name": "Bell | X hinge",
+      "type": "EMPTY",
+      "location_m": [
+        2.662,
+        0.0,
+        3.147
+      ],
+      "modifiers": [],
+      "joint": "HINGE",
+      "connects": [
+        "Rack",
+        "Tell-tale"
+      ]
+    },
+    {
+      "name": "Bell | casting",
+      "type": "MESH",
+      "location_m": [
+        2.662,
+        0.0,
+        3.132
+      ],
+      "modifiers": [
+        "SUBSURF"
+      ],
+      "dimensions_m": [
+        0.278,
+        0.278,
+        0.22
+      ]
+    },
+    {
+      "name": "Bell | fillet",
+      "type": "CURVE",
+      "location_m": [
+        2.662,
+        0.0,
+        3.144
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.254,
+        2.254,
+        2.0
+      ]
+    },
+    {
+      "name": "Bell | fillet.001",
+      "type": "CURVE",
+      "location_m": [
+        2.662,
+        0.0,
+        3.177
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.208,
+        2.208,
+        2.0
+      ]
+    },
+    {
+      "name": "Bell | pendant",
+      "type": "MESH",
+      "location_m": [
+        2.662,
+        0.0,
+        3.371
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.026,
+        0.026,
+        0.142
+      ]
+    },
+    {
+      "name": "Bell | sling",
+      "type": "CURVE",
+      "location_m": [
+        2.662,
+        0.0,
+        3.432
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.162,
+        2.162,
+        2.0
+      ]
+    },
+    {
+      "name": "Binding",
+      "type": "CURVE",
+      "location_m": [
+        -2.4,
+        -0.24,
+        0.316
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.18,
+        2.18,
+        2.0
+      ]
+    },
+    {
+      "name": "Binding.001",
+      "type": "CURVE",
+      "location_m": [
+        -2.4,
+        -0.24,
+        0.34
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.18,
+        2.18,
+        2.0
+      ]
+    },
+    {
+      "name": "Binding.002",
+      "type": "CURVE",
+      "location_m": [
+        -2.4,
+        -0.24,
+        0.364
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.18,
+        2.18,
+        2.0
+      ]
+    },
+    {
+      "name": "Binding.003",
+      "type": "CURVE",
+      "location_m": [
+        -2.4,
+        0.83,
+        0.316
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.18,
+        2.18,
+        2.0
+      ]
+    },
+    {
+      "name": "Binding.004",
+      "type": "CURVE",
+      "location_m": [
+        -2.4,
+        0.83,
+        0.34
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.18,
+        2.18,
+        2.0
+      ]
+    },
+    {
+      "name": "Binding.005",
+      "type": "CURVE",
+      "location_m": [
+        -2.4,
+        0.83,
+        0.364
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.18,
+        2.18,
+        2.0
+      ]
+    },
+    {
+      "name": "Binding.006",
+      "type": "CURVE",
+      "location_m": [
+        2.4,
+        -0.24,
+        0.316
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.18,
+        2.18,
+        2.0
+      ]
+    },
+    {
+      "name": "Binding.007",
+      "type": "CURVE",
+      "location_m": [
+        2.4,
+        -0.24,
+        0.34
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.18,
+        2.18,
+        2.0
+      ]
+    },
+    {
+      "name": "Binding.008",
+      "type": "CURVE",
+      "location_m": [
+        2.4,
+        -0.24,
+        0.364
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.18,
+        2.18,
+        2.0
+      ]
+    },
+    {
+      "name": "Binding.009",
+      "type": "CURVE",
+      "location_m": [
+        2.4,
+        0.83,
+        0.316
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.18,
+        2.18,
+        2.0
+      ]
+    },
+    {
+      "name": "Binding.010",
+      "type": "CURVE",
+      "location_m": [
+        2.4,
+        0.83,
+        0.34
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.18,
+        2.18,
+        2.0
+      ]
+    },
+    {
+      "name": "Binding.011",
+      "type": "CURVE",
+      "location_m": [
+        2.4,
+        0.83,
+        0.364
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.18,
+        2.18,
+        2.0
+      ]
+    },
+    {
+      "name": "Cane ridge",
+      "type": "CURVE",
+      "location_m": [
+        -2.26,
+        0.79,
+        1.46
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.128,
+        2.128,
+        2.0
+      ]
+    },
+    {
+      "name": "Cane ridge.001",
+      "type": "CURVE",
+      "location_m": [
+        -1.64,
+        0.79,
+        1.46
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.128,
+        2.128,
+        2.0
+      ]
+    },
+    {
+      "name": "Cane ridge.002",
+      "type": "CURVE",
+      "location_m": [
+        -0.88,
+        0.79,
+        1.46
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.128,
+        2.128,
+        2.0
+      ]
+    },
+    {
+      "name": "Cane ridge.003",
+      "type": "CURVE",
+      "location_m": [
+        -0.21,
+        0.79,
+        1.46
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.128,
+        2.128,
+        2.0
+      ]
+    },
+    {
+      "name": "Cane ridge.004",
+      "type": "CURVE",
+      "location_m": [
+        0.45,
+        0.79,
+        1.46
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.128,
+        2.128,
+        2.0
+      ]
+    },
+    {
+      "name": "Cane ridge.005",
+      "type": "CURVE",
+      "location_m": [
+        1.1,
+        0.79,
+        1.46
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.128,
+        2.128,
+        2.0
+      ]
+    },
+    {
+      "name": "Cane ridge.006",
+      "type": "CURVE",
+      "location_m": [
+        1.72,
+        0.79,
+        1.46
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.128,
+        2.128,
+        2.0
+      ]
+    },
+    {
+      "name": "Cane ridge.007",
+      "type": "CURVE",
+      "location_m": [
+        2.22,
+        0.79,
+        1.46
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.128,
+        2.128,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Left | felt",
+      "type": "MESH",
+      "location_m": [
+        -2.091,
+        -0.016,
+        3.375
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.036,
+        0.077
+      ]
+    },
+    {
+      "name": "Clip.Left | felt.001",
+      "type": "MESH",
+      "location_m": [
+        -2.091,
+        0.016,
+        3.375
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.036,
+        0.077
+      ]
+    },
+    {
+      "name": "Clip.Left | felt.002",
+      "type": "MESH",
+      "location_m": [
+        -0.239,
+        -0.016,
+        3.375
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.036,
+        0.077
+      ]
+    },
+    {
+      "name": "Clip.Left | felt.003",
+      "type": "MESH",
+      "location_m": [
+        -0.239,
+        0.016,
+        3.375
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.036,
+        0.077
+      ]
+    },
+    {
+      "name": "Clip.Left | jaw",
+      "type": "MESH",
+      "location_m": [
+        -2.091,
+        -0.054,
+        3.476
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.037,
+        0.296
+      ]
+    },
+    {
+      "name": "Clip.Left | jaw.001",
+      "type": "MESH",
+      "location_m": [
+        -2.091,
+        0.054,
+        3.476
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.037,
+        0.296
+      ]
+    },
+    {
+      "name": "Clip.Left | jaw.002",
+      "type": "MESH",
+      "location_m": [
+        -0.239,
+        -0.054,
+        3.476
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.037,
+        0.296
+      ]
+    },
+    {
+      "name": "Clip.Left | jaw.003",
+      "type": "MESH",
+      "location_m": [
+        -0.239,
+        0.054,
+        3.476
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.037,
+        0.296
+      ]
+    },
+    {
+      "name": "Clip.Left | spring",
+      "type": "MESH",
+      "location_m": [
+        -2.091,
+        0.0,
+        3.506
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.036,
+        0.03545,
+        0.128
+      ]
+    },
+    {
+      "name": "Clip.Left | spring.001",
+      "type": "MESH",
+      "location_m": [
+        -0.239,
+        0.0,
+        3.506
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.036,
+        0.03545,
+        0.128
+      ]
+    },
+    {
+      "name": "Clip.Left | wire",
+      "type": "CURVE",
+      "location_m": [
+        -2.109,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Left | wire.001",
+      "type": "CURVE",
+      "location_m": [
+        -2.097,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Left | wire.002",
+      "type": "CURVE",
+      "location_m": [
+        -2.085,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Left | wire.003",
+      "type": "CURVE",
+      "location_m": [
+        -2.073,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Left | wire.004",
+      "type": "CURVE",
+      "location_m": [
+        -0.257,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Left | wire.005",
+      "type": "CURVE",
+      "location_m": [
+        -0.245,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Left | wire.006",
+      "type": "CURVE",
+      "location_m": [
+        -0.233,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Left | wire.007",
+      "type": "CURVE",
+      "location_m": [
+        -0.221,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Release | felt",
+      "type": "MESH",
+      "location_m": [
+        1.165,
+        -0.016,
+        3.375
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.036,
+        0.077
+      ]
+    },
+    {
+      "name": "Clip.Release | felt.001",
+      "type": "MESH",
+      "location_m": [
+        1.165,
+        0.016,
+        3.375
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.036,
+        0.077
+      ]
+    },
+    {
+      "name": "Clip.Release | jaw",
+      "type": "MESH",
+      "location_m": [
+        1.165,
+        -0.054,
+        3.476
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.037,
+        0.296
+      ]
+    },
+    {
+      "name": "Clip.Release | jaw.001",
+      "type": "MESH",
+      "location_m": [
+        1.165,
+        0.054,
+        3.476
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.037,
+        0.296
+      ]
+    },
+    {
+      "name": "Clip.Release | spring",
+      "type": "MESH",
+      "location_m": [
+        1.165,
+        0.0,
+        3.506
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.036,
+        0.03545,
+        0.128
+      ]
+    },
+    {
+      "name": "Clip.Release | wire",
+      "type": "CURVE",
+      "location_m": [
+        1.147,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Release | wire.001",
+      "type": "CURVE",
+      "location_m": [
+        1.159,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Release | wire.002",
+      "type": "CURVE",
+      "location_m": [
+        1.171,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Release | wire.003",
+      "type": "CURVE",
+      "location_m": [
+        1.183,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Right | felt",
+      "type": "MESH",
+      "location_m": [
+        0.239,
+        -0.016,
+        3.375
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.036,
+        0.077
+      ]
+    },
+    {
+      "name": "Clip.Right | felt.001",
+      "type": "MESH",
+      "location_m": [
+        0.239,
+        0.016,
+        3.375
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.036,
+        0.077
+      ]
+    },
+    {
+      "name": "Clip.Right | felt.002",
+      "type": "MESH",
+      "location_m": [
+        2.091,
+        -0.016,
+        3.375
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.036,
+        0.077
+      ]
+    },
+    {
+      "name": "Clip.Right | felt.003",
+      "type": "MESH",
+      "location_m": [
+        2.091,
+        0.016,
+        3.375
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.036,
+        0.077
+      ]
+    },
+    {
+      "name": "Clip.Right | jaw",
+      "type": "MESH",
+      "location_m": [
+        0.239,
+        -0.054,
+        3.476
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.037,
+        0.296
+      ]
+    },
+    {
+      "name": "Clip.Right | jaw.001",
+      "type": "MESH",
+      "location_m": [
+        0.239,
+        0.054,
+        3.476
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.037,
+        0.296
+      ]
+    },
+    {
+      "name": "Clip.Right | jaw.002",
+      "type": "MESH",
+      "location_m": [
+        2.091,
+        -0.054,
+        3.476
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.037,
+        0.296
+      ]
+    },
+    {
+      "name": "Clip.Right | jaw.003",
+      "type": "MESH",
+      "location_m": [
+        2.091,
+        0.054,
+        3.476
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.09,
+        0.037,
+        0.296
+      ]
+    },
+    {
+      "name": "Clip.Right | spring",
+      "type": "MESH",
+      "location_m": [
+        0.239,
+        0.0,
+        3.506
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.036,
+        0.03545,
+        0.128
+      ]
+    },
+    {
+      "name": "Clip.Right | spring.001",
+      "type": "MESH",
+      "location_m": [
+        2.091,
+        0.0,
+        3.506
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.036,
+        0.03545,
+        0.128
+      ]
+    },
+    {
+      "name": "Clip.Right | wire",
+      "type": "CURVE",
+      "location_m": [
+        0.221,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Right | wire.001",
+      "type": "CURVE",
+      "location_m": [
+        0.233,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Right | wire.002",
+      "type": "CURVE",
+      "location_m": [
+        0.245,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Right | wire.003",
+      "type": "CURVE",
+      "location_m": [
+        0.257,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Right | wire.004",
+      "type": "CURVE",
+      "location_m": [
+        2.073,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Right | wire.005",
+      "type": "CURVE",
+      "location_m": [
+        2.085,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Right | wire.006",
+      "type": "CURVE",
+      "location_m": [
+        2.097,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Clip.Right | wire.007",
+      "type": "CURVE",
+      "location_m": [
+        2.109,
+        0.0,
+        3.506
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.048,
+        2.048,
+        2.0
+      ]
+    },
+    {
+      "name": "Cross binding",
+      "type": "CURVE",
+      "location_m": [
+        -2.46,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.104,
+        2.104,
+        2.0
+      ]
+    },
+    {
+      "name": "Cross binding.001",
+      "type": "CURVE",
+      "location_m": [
+        -2.483,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.104,
+        2.104,
+        2.0
+      ]
+    },
+    {
+      "name": "Cross binding.002",
+      "type": "CURVE",
+      "location_m": [
+        -2.506,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.104,
+        2.104,
+        2.0
+      ]
+    },
+    {
+      "name": "Cross binding.003",
+      "type": "CURVE",
+      "location_m": [
+        -2.529,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.104,
+        2.104,
+        2.0
+      ]
+    },
+    {
+      "name": "Cross binding.004",
+      "type": "CURVE",
+      "location_m": [
+        -2.552,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.104,
+        2.104,
+        2.0
+      ]
+    },
+    {
+      "name": "Cross binding.005",
+      "type": "CURVE",
+      "location_m": [
+        2.46,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.104,
+        2.104,
+        2.0
+      ]
+    },
+    {
+      "name": "Cross binding.006",
+      "type": "CURVE",
+      "location_m": [
+        2.483,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.104,
+        2.104,
+        2.0
+      ]
+    },
+    {
+      "name": "Cross binding.007",
+      "type": "CURVE",
+      "location_m": [
+        2.506,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.104,
+        2.104,
+        2.0
+      ]
+    },
+    {
+      "name": "Cross binding.008",
+      "type": "CURVE",
+      "location_m": [
+        2.529,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.104,
+        2.104,
+        2.0
+      ]
+    },
+    {
+      "name": "Cross binding.009",
+      "type": "CURVE",
+      "location_m": [
+        2.552,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.104,
+        2.104,
+        2.0
+      ]
+    },
+    {
+      "name": "Diagonal brace",
+      "type": "MESH",
+      "location_m": [
+        -2.4,
+        0.309,
+        1.2825
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.114,
+        0.114,
+        1.05994
+      ]
+    },
+    {
+      "name": "Diagonal brace.001",
+      "type": "MESH",
+      "location_m": [
+        -2.4,
+        0.366,
+        2.1345
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.114,
+        0.114,
+        1.51133
+      ]
+    },
+    {
+      "name": "Diagonal brace.002",
+      "type": "MESH",
+      "location_m": [
+        2.4,
+        0.309,
+        1.2825
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.114,
+        0.114,
+        1.05994
+      ]
+    },
+    {
+      "name": "Diagonal brace.003",
+      "type": "MESH",
+      "location_m": [
+        2.4,
+        0.366,
+        2.1345
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.114,
+        0.114,
+        1.51133
+      ]
+    },
+    {
+      "name": "Floor runner",
+      "type": "MESH",
+      "location_m": [
+        -2.4,
+        0.274,
+        0.067
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.24,
+        1.67,
+        0.128
+      ]
+    },
+    {
+      "name": "Floor runner.001",
+      "type": "MESH",
+      "location_m": [
+        2.4,
+        0.274,
+        0.067
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.24,
+        1.67,
+        0.128
+      ]
+    },
+    {
+      "name": "Hemp wrapping",
+      "type": "CURVE",
+      "location_m": [
+        -2.4,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.218,
+        2.218,
+        2.0
+      ]
+    },
+    {
+      "name": "Hemp wrapping.001",
+      "type": "CURVE",
+      "location_m": [
+        -2.4,
+        0.0,
+        3.466
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.222,
+        2.222,
+        2.0
+      ]
+    },
+    {
+      "name": "Hemp wrapping.002",
+      "type": "CURVE",
+      "location_m": [
+        -2.4,
+        0.0,
+        3.469
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.226,
+        2.226,
+        2.0
+      ]
+    },
+    {
+      "name": "Hemp wrapping.003",
+      "type": "CURVE",
+      "location_m": [
+        -2.4,
+        0.0,
+        3.472
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.23,
+        2.23,
+        2.0
+      ]
+    },
+    {
+      "name": "Hemp wrapping.004",
+      "type": "CURVE",
+      "location_m": [
+        -2.4,
+        0.0,
+        3.475
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.234,
+        2.234,
+        2.0
+      ]
+    },
+    {
+      "name": "Hemp wrapping.005",
+      "type": "CURVE",
+      "location_m": [
+        2.4,
+        0.0,
+        3.463
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.218,
+        2.218,
+        2.0
+      ]
+    },
+    {
+      "name": "Hemp wrapping.006",
+      "type": "CURVE",
+      "location_m": [
+        2.4,
+        0.0,
+        3.466
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.222,
+        2.222,
+        2.0
+      ]
+    },
+    {
+      "name": "Hemp wrapping.007",
+      "type": "CURVE",
+      "location_m": [
+        2.4,
+        0.0,
+        3.469
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.226,
+        2.226,
+        2.0
+      ]
+    },
+    {
+      "name": "Hemp wrapping.008",
+      "type": "CURVE",
+      "location_m": [
+        2.4,
+        0.0,
+        3.472
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.23,
+        2.23,
+        2.0
+      ]
+    },
+    {
+      "name": "Hemp wrapping.009",
+      "type": "CURVE",
+      "location_m": [
+        2.4,
+        0.0,
+        3.475
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.234,
+        2.234,
+        2.0
+      ]
+    },
+    {
+      "name": "Loom foot",
+      "type": "MESH",
+      "location_m": [
+        -2.4,
+        -0.24,
+        0.17
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.34,
+        0.36,
+        0.29
+      ]
+    },
+    {
+      "name": "Loom foot.001",
+      "type": "MESH",
+      "location_m": [
+        -2.4,
+        0.83,
+        0.17
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.34,
+        0.36,
+        0.29
+      ]
+    },
+    {
+      "name": "Loom foot.002",
+      "type": "MESH",
+      "location_m": [
+        2.4,
+        -0.24,
+        0.17
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.34,
+        0.36,
+        0.29
+      ]
+    },
+    {
+      "name": "Loom foot.003",
+      "type": "MESH",
+      "location_m": [
+        2.4,
+        0.83,
+        0.17
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.34,
+        0.36,
+        0.29
+      ]
+    },
+    {
+      "name": "Lower binding",
+      "type": "CURVE",
+      "location_m": [
+        -2.446,
+        0.79,
+        1.46
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.17,
+        2.17,
+        2.0
+      ]
+    },
+    {
+      "name": "Lower binding.001",
+      "type": "CURVE",
+      "location_m": [
+        -2.42,
+        0.79,
+        1.46
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.17,
+        2.17,
+        2.0
+      ]
+    },
+    {
+      "name": "Lower binding.002",
+      "type": "CURVE",
+      "location_m": [
+        -2.394,
+        0.79,
+        1.46
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.17,
+        2.17,
+        2.0
+      ]
+    },
+    {
+      "name": "Lower binding.003",
+      "type": "CURVE",
+      "location_m": [
+        -2.368,
+        0.79,
+        1.46
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.17,
+        2.17,
+        2.0
+      ]
+    },
+    {
+      "name": "Lower binding.004",
+      "type": "CURVE",
+      "location_m": [
+        2.354,
+        0.79,
+        1.46
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.17,
+        2.17,
+        2.0
+      ]
+    },
+    {
+      "name": "Lower binding.005",
+      "type": "CURVE",
+      "location_m": [
+        2.38,
+        0.79,
+        1.46
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.17,
+        2.17,
+        2.0
+      ]
+    },
+    {
+      "name": "Lower binding.006",
+      "type": "CURVE",
+      "location_m": [
+        2.406,
+        0.79,
+        1.46
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.17,
+        2.17,
+        2.0
+      ]
+    },
+    {
+      "name": "Lower binding.007",
+      "type": "CURVE",
+      "location_m": [
+        2.432,
+        0.79,
+        1.46
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.17,
+        2.17,
+        2.0
+      ]
+    },
+    {
+      "name": "Peg | capped",
+      "type": "MESH",
+      "location_m": [
+        -2.4,
+        0.0,
+        3.512
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        0.21,
+        0.21,
+        0.064
+      ]
+    },
+    {
+      "name": "Peg | capped.001",
+      "type": "MESH",
+      "location_m": [
+        2.4,
+        0.0,
+        3.512
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        0.21,
+        0.21,
+        0.064
+      ]
+    },
+    {
+      "name": "Rack",
+      "type": "MESH",
+      "location_m": [
+        0.0,
+        0.0,
+        3.463
+      ],
+      "modifiers": [
+        "COLLISION"
+      ],
+      "dimensions_m": [
+        0.094,
+        0.094,
+        5.46
+      ],
+      "body": "PASSIVE"
+    },
+    {
+      "name": "Rack standard",
+      "type": "MESH",
+      "location_m": [
+        -2.4,
+        -0.12,
+        1.885
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.164,
+        0.164,
+        3.25885
+      ]
+    },
+    {
+      "name": "Rack standard.001",
+      "type": "MESH",
+      "location_m": [
+        -2.4,
+        0.81,
+        0.95
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.15,
+        0.15,
+        1.38058
+      ]
+    },
+    {
+      "name": "Rack standard.002",
+      "type": "MESH",
+      "location_m": [
+        2.4,
+        -0.12,
+        1.885
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.164,
+        0.164,
+        3.25885
+      ]
+    },
+    {
+      "name": "Rack standard.003",
+      "type": "MESH",
+      "location_m": [
+        2.4,
+        0.81,
+        0.95
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.15,
+        0.15,
+        1.38058
+      ]
+    },
+    {
+      "name": "Streamer | bead",
+      "type": "MESH",
+      "location_m": [
+        2.662,
+        0.03265,
+        3.06312
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        0.06467,
+        0.068,
+        0.068
+      ]
+    },
+    {
+      "name": "Streamer | cord",
+      "type": "MESH",
+      "location_m": [
+        2.662,
+        0.07727,
+        2.9485
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.012,
+        0.012,
+        0.426
+      ]
+    },
+    {
+      "name": "Streamer | moon",
+      "type": "MESH",
+      "location_m": [
+        2.662,
+        0.2118,
+        2.57807
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        0.04946,
+        0.004,
+        0.052
+      ]
+    },
+    {
+      "name": "Streamer | moon.001",
+      "type": "MESH",
+      "location_m": [
+        2.662,
+        0.22858,
+        2.58459
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        0.04946,
+        0.004,
+        0.052
+      ]
+    },
+    {
+      "name": "Streamer | printed bands",
+      "type": "MESH",
+      "location_m": [
+        2.662,
+        0.17019,
+        2.68635
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        0.15,
+        0.001,
+        0.009
+      ]
+    },
+    {
+      "name": "Streamer | printed bands.001",
+      "type": "MESH",
+      "location_m": [
+        2.662,
+        0.27901,
+        2.40678
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        0.15,
+        0.001,
+        0.009
+      ]
+    },
+    {
+      "name": "Streamer | printed bands.002",
+      "type": "MESH",
+      "location_m": [
+        2.662,
+        0.18603,
+        2.69251
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        0.15,
+        0.001,
+        0.009
+      ]
+    },
+    {
+      "name": "Streamer | printed bands.003",
+      "type": "MESH",
+      "location_m": [
+        2.662,
+        0.29485,
+        2.41295
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        0.15,
+        0.001,
+        0.009
+      ]
+    },
+    {
+      "name": "Streamer | sun",
+      "type": "CURVE",
+      "location_m": [
+        2.662,
+        0.2118,
+        2.57807
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.102,
+        2.102,
+        2.0
+      ]
+    },
+    {
+      "name": "Streamer | sun.001",
+      "type": "CURVE",
+      "location_m": [
+        2.662,
+        0.22858,
+        2.58459
+      ],
+      "modifiers": [],
+      "dimensions_m": [
+        2.102,
+        2.102,
+        2.0
+      ]
+    },
+    {
+      "name": "Tell-tale",
+      "type": "MESH",
+      "location_m": [
+        2.662,
+        0.23252,
+        2.54965
+      ],
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "dimensions_m": [
+        0.186,
+        0.016,
+        0.476
+      ],
+      "body": "ACTIVE"
+    }
+  ],
+  "scene_objects": 2174,
+  "surfaces": 35,
+  "included_collections": [
+    "01 | NATIVE CLOTH",
+    "02 | SUPPORT AND COLLISION",
+    "03 | WIND",
+    "06 | CAMERAS AND LIGHTS"
+  ],
+  "views": [
+    {
+      "film_index": 0,
+      "scene_frame": 148,
+      "angle_deg": 0.0,
+      "eye": [
+        0.07,
+        -10.534,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 1,
+      "scene_frame": 148,
+      "angle_deg": 2.5,
+      "eye": [
+        0.54109,
+        -10.52372,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 2,
+      "scene_frame": 148,
+      "angle_deg": 5.0,
+      "eye": [
+        1.01128,
+        -10.4929,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 3,
+      "scene_frame": 148,
+      "angle_deg": 7.5,
+      "eye": [
+        1.47968,
+        -10.4416,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 4,
+      "scene_frame": 148,
+      "angle_deg": 10.0,
+      "eye": [
+        1.9454,
+        -10.36992,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 5,
+      "scene_frame": 148,
+      "angle_deg": 12.5,
+      "eye": [
+        2.40755,
+        -10.278,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 6,
+      "scene_frame": 148,
+      "angle_deg": 15.0,
+      "eye": [
+        2.86525,
+        -10.166,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 7,
+      "scene_frame": 148,
+      "angle_deg": 17.5,
+      "eye": [
+        3.31762,
+        -10.03414,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 8,
+      "scene_frame": 148,
+      "angle_deg": 20.0,
+      "eye": [
+        3.76382,
+        -9.88268,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 9,
+      "scene_frame": 148,
+      "angle_deg": 22.5,
+      "eye": [
+        4.20298,
+        -9.7119,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 10,
+      "scene_frame": 148,
+      "angle_deg": 25.0,
+      "eye": [
+        4.63428,
+        -9.52212,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 11,
+      "scene_frame": 148,
+      "angle_deg": 27.5,
+      "eye": [
+        5.05689,
+        -9.31372,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 12,
+      "scene_frame": 148,
+      "angle_deg": 30.0,
+      "eye": [
+        5.47,
+        -9.08707,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 13,
+      "scene_frame": 148,
+      "angle_deg": 32.5,
+      "eye": [
+        5.87284,
+        -8.84263,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 14,
+      "scene_frame": 148,
+      "angle_deg": 35.0,
+      "eye": [
+        6.26463,
+        -8.58084,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 15,
+      "scene_frame": 148,
+      "angle_deg": 37.5,
+      "eye": [
+        6.64462,
+        -8.30222,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 16,
+      "scene_frame": 148,
+      "angle_deg": 40.0,
+      "eye": [
+        7.01211,
+        -8.00728,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 17,
+      "scene_frame": 148,
+      "angle_deg": 42.5,
+      "eye": [
+        7.36637,
+        -7.6966,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 18,
+      "scene_frame": 148,
+      "angle_deg": 45.0,
+      "eye": [
+        7.70675,
+        -7.37075,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 19,
+      "scene_frame": 148,
+      "angle_deg": 47.5,
+      "eye": [
+        8.0326,
+        -7.03037,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 20,
+      "scene_frame": 148,
+      "angle_deg": 50.0,
+      "eye": [
+        8.34328,
+        -6.67611,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 21,
+      "scene_frame": 148,
+      "angle_deg": 52.5,
+      "eye": [
+        8.63822,
+        -6.30862,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 22,
+      "scene_frame": 148,
+      "angle_deg": 55.0,
+      "eye": [
+        8.91684,
+        -5.92863,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 23,
+      "scene_frame": 148,
+      "angle_deg": 57.5,
+      "eye": [
+        9.17863,
+        -5.53684,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 24,
+      "scene_frame": 148,
+      "angle_deg": 60.0,
+      "eye": [
+        9.42307,
+        -5.134,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 25,
+      "scene_frame": 148,
+      "angle_deg": 62.5,
+      "eye": [
+        9.64972,
+        -4.72089,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 26,
+      "scene_frame": 148,
+      "angle_deg": 65.0,
+      "eye": [
+        9.85812,
+        -4.29828,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 27,
+      "scene_frame": 148,
+      "angle_deg": 67.5,
+      "eye": [
+        10.0479,
+        -3.86698,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 28,
+      "scene_frame": 148,
+      "angle_deg": 70.0,
+      "eye": [
+        10.21868,
+        -3.42782,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 29,
+      "scene_frame": 148,
+      "angle_deg": 72.5,
+      "eye": [
+        10.37014,
+        -2.98162,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 30,
+      "scene_frame": 148,
+      "angle_deg": 75.0,
+      "eye": [
+        10.502,
+        -2.52925,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 31,
+      "scene_frame": 148,
+      "angle_deg": 77.5,
+      "eye": [
+        10.614,
+        -2.07155,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 32,
+      "scene_frame": 148,
+      "angle_deg": 80.0,
+      "eye": [
+        10.70592,
+        -1.6094,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 33,
+      "scene_frame": 148,
+      "angle_deg": 82.5,
+      "eye": [
+        10.7776,
+        -1.14368,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 34,
+      "scene_frame": 148,
+      "angle_deg": 85.0,
+      "eye": [
+        10.8289,
+        -0.67528,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 35,
+      "scene_frame": 148,
+      "angle_deg": 87.5,
+      "eye": [
+        10.85972,
+        -0.20509,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 36,
+      "scene_frame": 148,
+      "angle_deg": 90.0,
+      "eye": [
+        10.87,
+        0.266,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 37,
+      "scene_frame": 148,
+      "angle_deg": 92.5,
+      "eye": [
+        10.85972,
+        0.73709,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 38,
+      "scene_frame": 148,
+      "angle_deg": 95.0,
+      "eye": [
+        10.8289,
+        1.20728,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 39,
+      "scene_frame": 148,
+      "angle_deg": 97.5,
+      "eye": [
+        10.7776,
+        1.67568,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 40,
+      "scene_frame": 148,
+      "angle_deg": 100.0,
+      "eye": [
+        10.70592,
+        2.1414,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 41,
+      "scene_frame": 148,
+      "angle_deg": 102.5,
+      "eye": [
+        10.614,
+        2.60355,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 42,
+      "scene_frame": 148,
+      "angle_deg": 105.0,
+      "eye": [
+        10.502,
+        3.06125,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 43,
+      "scene_frame": 148,
+      "angle_deg": 107.5,
+      "eye": [
+        10.37014,
+        3.51362,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 44,
+      "scene_frame": 148,
+      "angle_deg": 110.0,
+      "eye": [
+        10.21868,
+        3.95982,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 45,
+      "scene_frame": 148,
+      "angle_deg": 112.5,
+      "eye": [
+        10.0479,
+        4.39898,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 46,
+      "scene_frame": 148,
+      "angle_deg": 115.0,
+      "eye": [
+        9.85812,
+        4.83028,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 47,
+      "scene_frame": 148,
+      "angle_deg": 117.5,
+      "eye": [
+        9.64972,
+        5.25288,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 48,
+      "scene_frame": 148,
+      "angle_deg": 120.0,
+      "eye": [
+        9.42307,
+        5.666,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 49,
+      "scene_frame": 148,
+      "angle_deg": 122.5,
+      "eye": [
+        9.17863,
+        6.06884,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 50,
+      "scene_frame": 148,
+      "angle_deg": 125.0,
+      "eye": [
+        8.91684,
+        6.46063,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 51,
+      "scene_frame": 148,
+      "angle_deg": 127.5,
+      "eye": [
+        8.63822,
+        6.84062,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 52,
+      "scene_frame": 148,
+      "angle_deg": 130.0,
+      "eye": [
+        8.34328,
+        7.20811,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 53,
+      "scene_frame": 148,
+      "angle_deg": 132.5,
+      "eye": [
+        8.0326,
+        7.56237,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 54,
+      "scene_frame": 148,
+      "angle_deg": 135.0,
+      "eye": [
+        7.70675,
+        7.90275,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 55,
+      "scene_frame": 148,
+      "angle_deg": 137.5,
+      "eye": [
+        7.36637,
+        8.2286,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 56,
+      "scene_frame": 148,
+      "angle_deg": 140.0,
+      "eye": [
+        7.01211,
+        8.53928,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 57,
+      "scene_frame": 148,
+      "angle_deg": 142.5,
+      "eye": [
+        6.64462,
+        8.83422,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 58,
+      "scene_frame": 148,
+      "angle_deg": 145.0,
+      "eye": [
+        6.26463,
+        9.11284,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 59,
+      "scene_frame": 148,
+      "angle_deg": 147.5,
+      "eye": [
+        5.87284,
+        9.37463,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 60,
+      "scene_frame": 148,
+      "angle_deg": 150.0,
+      "eye": [
+        5.47,
+        9.61907,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 61,
+      "scene_frame": 148,
+      "angle_deg": 152.5,
+      "eye": [
+        5.05689,
+        9.84572,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 62,
+      "scene_frame": 148,
+      "angle_deg": 155.0,
+      "eye": [
+        4.63428,
+        10.05412,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 63,
+      "scene_frame": 148,
+      "angle_deg": 157.5,
+      "eye": [
+        4.20298,
+        10.2439,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 64,
+      "scene_frame": 148,
+      "angle_deg": 160.0,
+      "eye": [
+        3.76382,
+        10.41468,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 65,
+      "scene_frame": 148,
+      "angle_deg": 162.5,
+      "eye": [
+        3.31762,
+        10.56614,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 66,
+      "scene_frame": 148,
+      "angle_deg": 165.0,
+      "eye": [
+        2.86525,
+        10.698,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 67,
+      "scene_frame": 148,
+      "angle_deg": 167.5,
+      "eye": [
+        2.40755,
+        10.81,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 68,
+      "scene_frame": 148,
+      "angle_deg": 170.0,
+      "eye": [
+        1.9454,
+        10.90192,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 69,
+      "scene_frame": 148,
+      "angle_deg": 172.5,
+      "eye": [
+        1.47968,
+        10.9736,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 70,
+      "scene_frame": 148,
+      "angle_deg": 175.0,
+      "eye": [
+        1.01128,
+        11.0249,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 71,
+      "scene_frame": 148,
+      "angle_deg": 177.5,
+      "eye": [
+        0.54109,
+        11.05572,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 72,
+      "scene_frame": 148,
+      "angle_deg": 180.0,
+      "eye": [
+        0.07,
+        11.066,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 73,
+      "scene_frame": 148,
+      "angle_deg": 182.5,
+      "eye": [
+        -0.40109,
+        11.05572,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 74,
+      "scene_frame": 148,
+      "angle_deg": 185.0,
+      "eye": [
+        -0.87128,
+        11.0249,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 75,
+      "scene_frame": 148,
+      "angle_deg": 187.5,
+      "eye": [
+        -1.33968,
+        10.9736,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 76,
+      "scene_frame": 148,
+      "angle_deg": 190.0,
+      "eye": [
+        -1.8054,
+        10.90192,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 77,
+      "scene_frame": 148,
+      "angle_deg": 192.5,
+      "eye": [
+        -2.26755,
+        10.81,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 78,
+      "scene_frame": 148,
+      "angle_deg": 195.0,
+      "eye": [
+        -2.72525,
+        10.698,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 79,
+      "scene_frame": 148,
+      "angle_deg": 197.5,
+      "eye": [
+        -3.17762,
+        10.56614,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 80,
+      "scene_frame": 148,
+      "angle_deg": 200.0,
+      "eye": [
+        -3.62382,
+        10.41468,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 81,
+      "scene_frame": 148,
+      "angle_deg": 202.5,
+      "eye": [
+        -4.06298,
+        10.2439,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 82,
+      "scene_frame": 148,
+      "angle_deg": 205.0,
+      "eye": [
+        -4.49428,
+        10.05412,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 83,
+      "scene_frame": 148,
+      "angle_deg": 207.5,
+      "eye": [
+        -4.91688,
+        9.84572,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 84,
+      "scene_frame": 148,
+      "angle_deg": 210.0,
+      "eye": [
+        -5.33,
+        9.61907,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 85,
+      "scene_frame": 148,
+      "angle_deg": 212.5,
+      "eye": [
+        -5.73284,
+        9.37463,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 86,
+      "scene_frame": 148,
+      "angle_deg": 215.0,
+      "eye": [
+        -6.12463,
+        9.11284,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 87,
+      "scene_frame": 148,
+      "angle_deg": 217.5,
+      "eye": [
+        -6.50462,
+        8.83422,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 88,
+      "scene_frame": 148,
+      "angle_deg": 220.0,
+      "eye": [
+        -6.87211,
+        8.53928,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 89,
+      "scene_frame": 148,
+      "angle_deg": 222.5,
+      "eye": [
+        -7.22637,
+        8.2286,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 90,
+      "scene_frame": 148,
+      "angle_deg": 225.0,
+      "eye": [
+        -7.56675,
+        7.90275,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 91,
+      "scene_frame": 148,
+      "angle_deg": 227.5,
+      "eye": [
+        -7.8926,
+        7.56237,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 92,
+      "scene_frame": 148,
+      "angle_deg": 230.0,
+      "eye": [
+        -8.20328,
+        7.20811,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 93,
+      "scene_frame": 148,
+      "angle_deg": 232.5,
+      "eye": [
+        -8.49822,
+        6.84062,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 94,
+      "scene_frame": 148,
+      "angle_deg": 235.0,
+      "eye": [
+        -8.77684,
+        6.46063,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 95,
+      "scene_frame": 148,
+      "angle_deg": 237.5,
+      "eye": [
+        -9.03863,
+        6.06884,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 96,
+      "scene_frame": 148,
+      "angle_deg": 240.0,
+      "eye": [
+        -9.28307,
+        5.666,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 97,
+      "scene_frame": 148,
+      "angle_deg": 242.5,
+      "eye": [
+        -9.50972,
+        5.25288,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 98,
+      "scene_frame": 148,
+      "angle_deg": 245.0,
+      "eye": [
+        -9.71812,
+        4.83028,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 99,
+      "scene_frame": 148,
+      "angle_deg": 247.5,
+      "eye": [
+        -9.9079,
+        4.39898,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 100,
+      "scene_frame": 148,
+      "angle_deg": 250.0,
+      "eye": [
+        -10.07868,
+        3.95982,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 101,
+      "scene_frame": 148,
+      "angle_deg": 252.5,
+      "eye": [
+        -10.23014,
+        3.51362,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 102,
+      "scene_frame": 148,
+      "angle_deg": 255.0,
+      "eye": [
+        -10.362,
+        3.06125,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 103,
+      "scene_frame": 148,
+      "angle_deg": 257.5,
+      "eye": [
+        -10.474,
+        2.60355,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 104,
+      "scene_frame": 148,
+      "angle_deg": 260.0,
+      "eye": [
+        -10.56592,
+        2.1414,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 105,
+      "scene_frame": 148,
+      "angle_deg": 262.5,
+      "eye": [
+        -10.6376,
+        1.67568,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 106,
+      "scene_frame": 148,
+      "angle_deg": 265.0,
+      "eye": [
+        -10.6889,
+        1.20728,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 107,
+      "scene_frame": 148,
+      "angle_deg": 267.5,
+      "eye": [
+        -10.71972,
+        0.73709,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 108,
+      "scene_frame": 148,
+      "angle_deg": 270.0,
+      "eye": [
+        -10.73,
+        0.266,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 109,
+      "scene_frame": 148,
+      "angle_deg": 272.5,
+      "eye": [
+        -10.71972,
+        -0.20509,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 110,
+      "scene_frame": 148,
+      "angle_deg": 275.0,
+      "eye": [
+        -10.6889,
+        -0.67528,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 111,
+      "scene_frame": 148,
+      "angle_deg": 277.5,
+      "eye": [
+        -10.6376,
+        -1.14368,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 112,
+      "scene_frame": 148,
+      "angle_deg": 280.0,
+      "eye": [
+        -10.56592,
+        -1.6094,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 113,
+      "scene_frame": 148,
+      "angle_deg": 282.5,
+      "eye": [
+        -10.474,
+        -2.07155,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 114,
+      "scene_frame": 148,
+      "angle_deg": 285.0,
+      "eye": [
+        -10.362,
+        -2.52925,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 115,
+      "scene_frame": 148,
+      "angle_deg": 287.5,
+      "eye": [
+        -10.23014,
+        -2.98162,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 116,
+      "scene_frame": 148,
+      "angle_deg": 290.0,
+      "eye": [
+        -10.07868,
+        -3.42782,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 117,
+      "scene_frame": 148,
+      "angle_deg": 292.5,
+      "eye": [
+        -9.9079,
+        -3.86698,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 118,
+      "scene_frame": 148,
+      "angle_deg": 295.0,
+      "eye": [
+        -9.71812,
+        -4.29828,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 119,
+      "scene_frame": 148,
+      "angle_deg": 297.5,
+      "eye": [
+        -9.50972,
+        -4.72089,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 120,
+      "scene_frame": 148,
+      "angle_deg": 300.0,
+      "eye": [
+        -9.28307,
+        -5.134,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 121,
+      "scene_frame": 148,
+      "angle_deg": 302.5,
+      "eye": [
+        -9.03863,
+        -5.53684,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 122,
+      "scene_frame": 148,
+      "angle_deg": 305.0,
+      "eye": [
+        -8.77684,
+        -5.92863,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 123,
+      "scene_frame": 148,
+      "angle_deg": 307.5,
+      "eye": [
+        -8.49822,
+        -6.30862,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 124,
+      "scene_frame": 148,
+      "angle_deg": 310.0,
+      "eye": [
+        -8.20328,
+        -6.67611,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 125,
+      "scene_frame": 148,
+      "angle_deg": 312.5,
+      "eye": [
+        -7.8926,
+        -7.03037,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 126,
+      "scene_frame": 148,
+      "angle_deg": 315.0,
+      "eye": [
+        -7.56675,
+        -7.37075,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 127,
+      "scene_frame": 148,
+      "angle_deg": 317.5,
+      "eye": [
+        -7.22637,
+        -7.6966,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 128,
+      "scene_frame": 148,
+      "angle_deg": 320.0,
+      "eye": [
+        -6.87211,
+        -8.00728,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 129,
+      "scene_frame": 148,
+      "angle_deg": 322.5,
+      "eye": [
+        -6.50462,
+        -8.30222,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 130,
+      "scene_frame": 148,
+      "angle_deg": 325.0,
+      "eye": [
+        -6.12463,
+        -8.58084,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 131,
+      "scene_frame": 148,
+      "angle_deg": 327.5,
+      "eye": [
+        -5.73284,
+        -8.84263,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 132,
+      "scene_frame": 148,
+      "angle_deg": 330.0,
+      "eye": [
+        -5.33,
+        -9.08707,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 133,
+      "scene_frame": 148,
+      "angle_deg": 332.5,
+      "eye": [
+        -4.91688,
+        -9.31372,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 134,
+      "scene_frame": 148,
+      "angle_deg": 335.0,
+      "eye": [
+        -4.49428,
+        -9.52212,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 135,
+      "scene_frame": 148,
+      "angle_deg": 337.5,
+      "eye": [
+        -4.06298,
+        -9.7119,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 136,
+      "scene_frame": 148,
+      "angle_deg": 340.0,
+      "eye": [
+        -3.62382,
+        -9.88268,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 137,
+      "scene_frame": 148,
+      "angle_deg": 342.5,
+      "eye": [
+        -3.17762,
+        -10.03414,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 138,
+      "scene_frame": 148,
+      "angle_deg": 345.0,
+      "eye": [
+        -2.72525,
+        -10.166,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 139,
+      "scene_frame": 148,
+      "angle_deg": 347.5,
+      "eye": [
+        -2.26755,
+        -10.278,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 140,
+      "scene_frame": 148,
+      "angle_deg": 350.0,
+      "eye": [
+        -1.8054,
+        -10.36992,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 141,
+      "scene_frame": 148,
+      "angle_deg": 352.5,
+      "eye": [
+        -1.33968,
+        -10.4416,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 142,
+      "scene_frame": 148,
+      "angle_deg": 355.0,
+      "eye": [
+        -0.87128,
+        -10.4929,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    },
+    {
+      "film_index": 143,
+      "scene_frame": 148,
+      "angle_deg": 357.5,
+      "eye": [
+        -0.40109,
+        -10.52372,
+        6.11
+      ],
+      "target": [
+        0.07,
+        0.266,
+        1.835
+      ],
+      "ortho_scale": 8.94
+    }
+  ]
+}

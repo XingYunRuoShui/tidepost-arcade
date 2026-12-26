@@ -69,8 +69,27 @@ table{width:100%;border-collapse:collapse;font-size:15px;min-width:0}th,td{paddi
 <p>从后面看，白鹭换到了左边。四根木柱落在四个石脚上，两侧各一对斜撑，低处的竹竿比上面的向后错开 79 厘米。</p>
 <p class="description">这张图在工程副本中隐藏院子，换上素色地面，把相机转向架背。布、杆和支架仍在原位。</p>
 <table><thead><tr><th>碰撞杆</th><th>长度</th><th>轴心高度</th></tr></thead><tbody><tr><td>Rack</td><td>546 cm</td><td>346.3 cm</td></tr><tr><td>Backstop</td><td>510 cm</td><td>146 cm</td></tr></tbody></table>
-<p><a href="supports.json">查看两根杆的端点和固定件</a>　<a href="https://github.com/XingYunRuoShui/tidepost-arcade/blob/main/indigo/SOURCES.md">制作与来源</a></p></article>
+<p><a href="#around">绕到风铃这一头 ↓</a>　<a href="supports.json">查看两根杆的端点和固定件</a>　<a href="https://github.com/XingYunRuoShui/tidepost-arcade/blob/main/indigo/SOURCES.md">制作与来源</a></p></article>
 <figure><a href="rack.jpg"><img src="rack.jpg" loading="lazy" width="1536" height="1056" style="height:auto" alt="四个石脚、斜撑、下方竹杆和被风吹起的布背"></a><figcaption>点击放大　/　后侧高机位</figcaption></figure></section>
+<section id="around">
+<small>第 148 帧　/　原帧环视</small>
+<h2>站在风铃这一头</h2>
+<div class="reading">
+<article>
+ <p>沿着木架走一圈。停在 90°，能看见风铃下的纸牌、前后两根柱子和两根斜撑。再往前看，白鹭转到左侧，布边绕过后面的横杆。</p>
+ <div class="action" aria-label="观察角度">
+  <button data-deg="0">正面</button><button data-deg="90">风铃侧</button><button data-deg="145">看斜撑</button><button data-deg="180">背面</button><button data-deg="270">另一端</button>
+ </div>
+ <p class="description" id="viewpoint">正面，双鱼在左，白鹭在右。右布顶边多了一只红夹。</p>
+ <p>锁定布料和风牌所在的第 148 帧，只转动相机。每 2.5° 实际渲染一次，共 144 个机位。两匹布和支架集合中的 137 个对象留在原处。为看清底部，临时隐去院墙、染缸与植物，加一块素色地面。</p>
+ <p><a href="angles.json">原件中的部件与机位</a>　<a href="https://github.com/XingYunRuoShui/tidepost-arcade/blob/main/indigo/orbit.py">重拍方法</a>　<a href="https://github.com/XingYunRuoShui/indigo-third-clip/tree/ecbfba0202920ab6c5e35d5bbce8432a58a54a74">原生工程</a></p>
+</article>
+<figure>
+ <video id="circle" poster="angle0.webp" preload="metadata" src="around.mp4" playsinline muted controls style="display:block;width:100%;aspect-ratio:1136/780" aria-label="冻结同一帧，围绕整副竹架旋转一周"></video>
+ <figcaption><b id="azimuth">正面　0°</b><a href="around.mp4">环视短片　/　6 秒</a></figcaption>
+</figure>
+</div>
+</section>
 <footer><span>24 帧 / 秒　·　204 帧　·　8.50 秒</span><a href="https://github.com/XingYunRuoShui/tidepost-arcade/tree/main/indigo">查看测量方法</a></footer></main>
 <script src="wind.js"></script><script>
 const $=x=>document.getElementById(x),modes={
@@ -114,4 +133,23 @@ function plot(n){
 }
 for(let b of document.querySelectorAll('[data-mode]'))b.onclick=()=>select(+b.dataset.mode);
 $('cursor').oninput=e=>plot(+e.target.value);$('prev').onclick=()=>plot(+$('cursor').value-1);$('next').onclick=()=>plot(+$('cursor').value+1);select(204)
+const orbit=$('circle'),spot=$('azimuth'),eyes=[...document.querySelectorAll('[data-deg]')]
+const views=[
+['正面','双鱼在左，白鹭在右。右布顶边多了一只红夹。'],
+['风铃侧','最外面是风铃和红色风牌。看看布边往后卷的地方。'],
+['架后斜看','四块石脚都露出来了，下面两条底木连着前柱与后柱。'],
+['正背面','荷花边现在到了左边，低处横杆沿两匹布的背面穿过。'],
+['后侧','沿着横杆找两头的绳结和斜撑。'],
+['另一端','靠近镜头的这一侧是双鱼，风铃在远处。']]
+function reportAngle(){
+ let f=Math.max(0,Math.min(143,Math.floor(orbit.currentTime*24+0.0001))),d=f*2.5
+ let k=d<47||d>=316?0:d<117?1:d<164?2:d<207?3:d<251?4:5
+ spot.textContent=views[k][0]+'　'+d+'°'
+ $('viewpoint').textContent=views[k][1]
+ for(let e of eyes)e.setAttribute('aria-pressed',String(d===Number(e.dataset.deg)))
+}
+for(let e of eyes)e.onclick=()=>{orbit.pause();orbit.currentTime=(Number(e.dataset.deg)/2.5+.25)/24;reportAngle()}
+orbit.addEventListener('timeupdate',reportAngle)
+orbit.addEventListener('seeked',reportAngle)
+reportAngle()
 </script></html>
