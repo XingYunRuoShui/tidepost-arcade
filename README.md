@@ -2,6 +2,12 @@
 
 [打开作品页](https://xingyunruoshui.github.io/tidepost-arcade/)　·　[开电车](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)　·　[看一招四解](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/#113)　·　[送三封信](https://xingyunruoshui.github.io/tidepost-arcade/cape-post/)
 
+## 布防 · 针线塔防
+
+[![枣红呢大衣上绷着红线，虫子从两个方向涌上来](bobbin/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/bobbin/)
+
+改衣店关灯了。衣蛾顺着两道线钻进袖口。针线盒里只剩 23 枚扣子。要不要让 2 号快针换个目标？[追一只蛾后](https://xingyunruoshui.github.io/tidepost-arcade/bobbin/#moth)　·　[看三块布样](bobbin/preview.mp4)
+
 ## 刻度58 · 手压咖啡机
 
 [![一台姜黄色手压咖啡机，金属连杆和玻璃缸体，小白瓷杯在出液口正下方](lever/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/lever/)

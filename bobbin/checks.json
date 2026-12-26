@@ -1,0 +1,75 @@
+{
+  "node": "v24.18.0",
+  "passed": 11,
+  "results": [
+    {
+      "id": "A1 / R1",
+      "note": "three fabrics, five waves per fabric, planned units 96/112/122"
+    },
+    {
+      "id": "A2 / R2",
+      "note": "132 - 40 - 38 + floor(78 x 0.7) = 108, invalid orders leave state unchanged"
+    },
+    {
+      "id": "A3 / R2,R3",
+      "note": "remaining distance, HP and flying priority select distinct IDs 2/4/1"
+    },
+    {
+      "id": "A4 / R2,R3",
+      "note": "yarn holds ground units for 45 ticks, no airborne slowdown, thimble splash breaks armour"
+    },
+    {
+      "id": "A5 / R4",
+      "note": "two real contacts, invalid placement keeps line, corner counted once, selling clears line"
+    },
+    {
+      "id": "A6 / R4",
+      "note": "red coat, seats 1 to 9 cross four times, second mid-wave change blocked"
+    },
+    {
+      "id": "A7 / R5",
+      "note": "tick 216 to 96, exact money, cooldowns, wire, units and input queue restored once"
+    },
+    {
+      "id": "A8 / R3,R5,R6",
+      "note": "empty fabric loses at tick 828 without kill rewards, recoverable to tick 708"
+    },
+    {
+      "id": "A9 / R5,R6,R7",
+      "note": "take-over preserves live board, pause holds still, 3x advances nine ticks in 100 ms, restart clears"
+    },
+    {
+      "id": "A10 / R1,R6,R7",
+      "note": [
+        {
+          "fabric": "蓝布袖口",
+          "kills": 96,
+          "health": 8,
+          "cash": 170,
+          "hits": 58,
+          "total": 3544
+        },
+        {
+          "fabric": "邮差挎包",
+          "kills": 112,
+          "health": 8,
+          "cash": 192,
+          "hits": 66,
+          "total": 2902
+        },
+        {
+          "fabric": "枣红呢大衣",
+          "kills": 122,
+          "health": 8,
+          "cash": 186,
+          "hits": 56,
+          "total": 3627
+        }
+      ]
+    },
+    {
+      "id": "A11 / R2,R3,R6",
+      "note": "same 23 buttons before wave 5, sole change T2. Moth 86 exits at 1195 or is stopped at 1154. Final fabric 5/8 and 8/8."
+    }
+  ]
+}
