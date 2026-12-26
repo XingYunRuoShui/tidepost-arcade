@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark"><title>沉钟局　/　第十五步 · TidepostLab</title>
+<style>
+:root{--deep:#06172b;--petrol:#0d2d40;--ink:#142c38;--cream:#f7edd1;--mint:#78e8d3;--sub:#b7d5d7;--red:#ff938b;--yellow:#ffc65a;--rule:#275269}
+*{box-sizing:border-box}html{scroll-padding-top:20px}body{margin:0;color:var(--cream);background:var(--deep);font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;font-size:16px;line-height:1.8}
+main,header,footer{width:min(1280px,91%);margin:auto}header,nav,footer,.pair,.modes,.brass,.mark,.chips{display:flex;align-items:center}nav,.chips{gap:25px}header,footer,.pair{justify-content:space-between}
+header{height:84px;border-bottom:1px solid var(--rule)}footer{padding:25px 0 44px;color:var(--sub);font-size:14px;gap:18px}
+a{color:inherit;text-decoration:none}a:hover{color:var(--mint)}button{cursor:pointer;border:0;background:none;font:inherit;color:inherit}button:focus-visible,a:focus-visible{outline:3px dashed var(--red);outline-offset:5px}p,h1,h2,h3,figure{margin:0}img,video{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.mono,small,b,.badge{font-family:Consolas,"Courier New",monospace;font-weight:400;letter-spacing:.05em;font-variant-numeric:tabular-nums}.mark{gap:13px;letter-spacing:.12em;color:var(--yellow);font-size:18px;font-weight:bold}.mark svg{width:42px;height:42px}nav{font-size:14px;color:var(--sub)}
+.hero{display:grid;grid-template-columns:37% 60%;gap:3%;align-items:center;padding:60px 0}h1{font-size:clamp(56px,7vw,97px);line-height:1.13;letter-spacing:.04em;margin:20px 0 18px;font-family:KaiTi,"Microsoft YaHei",sans-serif}
+h2{font-size:clamp(28px,3.2vw,46px);line-height:1.4;letter-spacing:.02em}p{color:var(--sub)}.eyebrow{color:var(--mint);font-size:14px;letter-spacing:.18em;line-height:1.5}.lead{font-size:clamp(16px,1.6vw,22px);line-height:1.8;max-width:18em}.chips{margin-top:32px;flex-wrap:wrap;gap:14px 24px}
+.solid{display:inline-flex;align-items:center;gap:17px;color:var(--ink);background:var(--yellow);font-size:16px;padding:10px 21px;font-weight:700;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.solid:hover{background:var(--mint);color:var(--ink)}.cut{position:relative;border:1px solid var(--rule);box-shadow:0 12px 48px #020c1899}.cut video{background:#06172b}
+legend,.caption,figcaption{font-size:14px;color:var(--sub);padding-top:10px}.caption,.caption span{display:flex;align-items:center;justify-content:space-between;gap:10px}.bead{width:9px;height:9px;border-radius:50%;display:inline-block;background:var(--mint)}
+.check{padding:46px 0 52px;border-top:1px solid var(--rule)}.pair{align-items:flex-end;margin-bottom:28px;gap:18px}.pair h2{margin-top:9px}.choice,.modes{gap:10px;display:flex;flex-wrap:wrap}
+.choice button,.modes button{font-size:17px;line-height:1.25;padding:12px 19px;border:1px solid var(--rule);color:var(--sub)}.choice button:hover,.modes button:hover{color:var(--mint);border-color:var(--mint)}.choice [aria-pressed=true],.modes [aria-pressed=true]{background:var(--mint);color:var(--deep)!important;border-color:var(--mint);font-weight:bold}
+.lab{display:grid;grid-template-columns:minmax(0,1fr) 31%;gap:3.6%;align-items:start}.lab #sim{background:var(--petrol);outline:1px solid var(--rule)}.fine{font-size:14px}
+#info{border-top:3px solid var(--yellow);padding-top:15px}h3{font-size:clamp(21px,2vw,27px);color:var(--yellow);line-height:1.43;margin:8px 0 13px}
+figure .open{font-size:15px;color:var(--mint);padding:0;border-bottom:1px solid var(--mint);white-space:nowrap}#outcome{display:flex;justify-content:space-between;line-height:1.6;color:var(--mint);font-size:16px;margin:15px 0}
+.sheet{margin:19px 0 12px;position:relative}#detail{display:block;width:100%;background:#0c263c;aspect-ratio:39/18}.legend{position:absolute;top:11px;left:13px;padding:1px 5px;font-size:13px;color:var(--cream);background:#071832bb}
+.key{display:flex;justify-content:space-between;font-size:15px;align-items:center;color:var(--sub);margin-top:5px}.key b{font-weight:bold;font-size:18px}
+.sw{display:inline-block;width:21px;height:3px;background:var(--mint);vertical-align:middle;margin-right:11px}.sw.dots{background:repeating-linear-gradient(90deg,var(--yellow) 0 4px,transparent 4px 7px)}
+.details{font-size:15px;margin:22px 0 0;border-top:1px solid var(--rule);padding-top:16px}summary{cursor:pointer;color:var(--sub)}.details p{max-width:48em;margin-top:14px}
+#field{background:var(--cream);color:var(--ink);width:100vw;position:relative;margin-left:calc(50% - 50vw);padding:50px max(4.5vw,calc((100vw - 1280px)/2));overflow:hidden}
+#field p{color:#26475b}#field .eyebrow{color:#316572}.inside{display:grid;grid-template-columns:65% 30%;gap:5%;align-items:center}#field .modes{margin:26px 0}#field .modes button{font-size:15px;color:#224253;border-color:#99a898;padding:10px 18px}
+#field .modes [aria-pressed=true]{background:var(--ink);color:var(--cream)!important;border-color:var(--ink)}#field h3{color:var(--ink);font-size:29px}#field img{border:1px solid #b5bca9}.folio{margin-top:16px}.big{font-size:47px;letter-spacing:-.05em}
+#guide{display:grid;grid-template-columns:1fr 1.1fr;gap:5%;border-bottom:1px solid var(--rule);padding:60px 0}#guide p{line-height:1.9;margin-top:15px}#guide .mini{display:flex;gap:10px;margin-top:20px}
+.keyline{padding:9px 0;display:grid;grid-template-columns:33% 64%;gap:3%;border-bottom:1px solid var(--rule);color:var(--sub);font-size:15px}
+.keyline b{color:var(--yellow)}dialog{width:min(1340px,97vw);padding:10px 10px 19px;background:var(--deep);color:var(--cream);border:1px solid var(--rule)}dialog img{max-height:80vh;object-fit:contain}dialog::backdrop{background:#021325dc}dialog .caption{padding:8px 15px 13px}
+@media(max-width:960px){.hero{grid-template-columns:34% 62%;gap:4%}.lab{grid-template-columns:60% 37%;gap:3%}#info{font-size:15px}.pair{flex-wrap:wrap}.chips{margin-top:20px}.inside{grid-template-columns:60% 36%;gap:4%}nav{gap:17px}}
+@media(max-width:740px){.hero,.lab,.inside,#guide{display:flex;flex-direction:column;gap:24px;align-items:stretch}.hero,#guide{padding:35px 0}.hero h1{margin:12px 0}.lead{max-width:29em}.pair{align-items:flex-start;margin-bottom:19px}.check{padding:28px 0}.mark{font-size:15px;gap:6px}.mark svg{width:30px;height:30px}nav a:first-child{display:none}header{height:65px}.eyebrow{font-size:12px}.caption,.fine{font-size:13px}#field{padding:34px 4.5vw}.choice button,#field .modes button{font-size:14px;padding:10px 14px}#field .modes{gap:8px;margin:16px 0}.choice{gap:9px}.chips{font-size:14px}#detail{max-height:225px}.sheet{margin-top:10px}.hero video{max-height:none}footer{font-size:12px;align-items:flex-start}footer a{white-space:nowrap}.keyline{grid-template-columns:36% 61%}}
+</style></head>
+<body>
+<header id="door"><a class="mark" href="#door"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="24" r="21"/><circle cx="24" cy="22" r="6"/><path d="M10 34Q13 30 14 20A10 10 0 0 1 34 20Q35 30 38 34ZM24 4V9M20 38H28M8 18H13M35 18H40"/><circle cx="26" cy="21" r="2" fill="currentColor"/></svg>沉钟局 · 七班</a><nav><a href="#film">实机节选</a><a href="#wire">第十五步</a><a href="#field">舱室</a><a href="#guide">操作</a></nav></header>
+<main>
+<section class="hero">
+<article><div class="eyebrow mono">DIVE 000137　/　GODOT 4.5.1</div><h1>沉钟局</h1>
+<p class="lead">船舱里只剩四盏灯。你是电线的另一端。游过石柱，扫开墨弹，带着四枚钟印回到水面。</p>
+<div class="chips"><a class="solid" href="#wire">试试差一步 <span>↓</span></a><a href="preview.mp4">打开短片 ↗</a></div></article>
+<figure id="film"><div class="cut"><video controls preload="metadata" playsinline src="preview.mp4" poster="crown.webp" aria-label="沉钟局实机片段，接电、选路、钟王和三次对照"></video></div>
+<div class="caption"><span><i class="bead"></i> 无声实机节选 · 约 30 秒</span><span class="mono">04 / 04</span></div></figure>
+</section>
+<section class="check" id="wire">
+<div class="pair"><div><div class="eyebrow mono">TEST 01　/　同一刻的三条航迹</div><h2>灯都亮了，为什么没打中？</h2></div>
+<div class="choice" aria-label="开场向下游几步"><button data-j="0">↓ 3 步</button><button data-j="1">↓ 4 步</button><button data-j="2">↓ 5 步</button></div></div>
+<div class="lab">
+<article><figure><img id="sim" src="test4.webp" alt="四步试验的第十五步实机画面"><div class="caption"><span id="coord"></span><button class="open" id="zoom">看实机原图 +</button></div></figure>
+<details class="details"><summary>怎么在游戏里重现这一幕？</summary>
+<p>在标题画面按 B。用 1、2、3 切换三种向下按键时长。每次都在第 15 个物理步接一次左上角灯。空格继续，左右方向键逐步回看，回车从当前时刻接手。</p><p>石柱中心是 (410, 233)，半径 54。实线连向灯，虚线连向水母中心。图中用两条完整线段与圆心的最短距离减去半径。负数表示穿进圆柱。电线实际只通到第一次碰柱的一点。水母中心被挡住时，即使触须擦过电线也不能得分。</p>
+<p>本页切换的是 Godot 实机截帧和相同输入的测量图。交件另有起始工程、可玩参考版、输入记录和评分单。</p></details></article>
+<article id="info" aria-live="polite">
+<h3 id="verdict"></h3><p id="why"></p>
+<div class="sheet"><svg id="detail" role="img" aria-label="柱沿局部，将灯线和目标视线与柱面叠放比较" viewBox="370 273 39 18"><defs><pattern id="etch" width="1.3" height="1.3" patternUnits="userSpaceOnUse" patternTransform="rotate(23)"><path d="M0 0V1.3" fill="none" stroke="#79939c" stroke-width=".24"/></pattern>
+</defs><circle cx="410" cy="233" r="54" fill="#284356"/><circle cx="410" cy="233" r="54" fill="url(#etch)" stroke="#d1e6df" stroke-width=".17"/><path id="l1" stroke="#78e8d3" stroke-width=".31"/><path id="l2" stroke="#ffc65a" stroke-width=".31" stroke-dasharray=".71 .46"/><circle id="n1" r=".46" fill="#78e8d3"/><circle id="n2" r=".46" fill="#ffc65a"/></svg><span class="legend">放大看柱沿</span></div>
+<div class="key"><span><i class="sw"></i>到灯</span><b id="wireValue"></b></div>
+<div class="key"><span><i class="sw dots"></i>到水母中心</span><b id="sightValue"></b></div>
+<div class="fine" style="color:var(--sub)">数字是离柱面的余量，单位为游戏像素。</div>
+<div id="outcome"></div></article></div></section>
+<section id="field">
+<div class="eyebrow mono">DIVE LOG　/　沉船记事</div><h2>这一趟，路由你选。</h2>
+<div class="modes" aria-label="查看舱室"><button>船坞原型</button><button>岔路</button><button>改装</button><button>墨弹</button><button>气站</button><button>守钟室</button><button>回港</button></div>
+<div class="inside"><figure><img src="archive.webp" alt="三条可选航线" id="slide"></figure>
+<div aria-live="polite"><div class="big mono" id="slideNo"></div><h3 id="slideTitle"></h3><p id="slideText"></p><p class="fine folio mono" id="folio"></p></div></div>
+</section>
+<section id="guide"><article><div class="eyebrow mono">THE SALVAGE MANUAL</div><h2>交给下一班</h2><p>主画面的 F 键会从第一舱重新执行一整局输入。中途按回车，后面的走法就由你决定。第 13 步接手后什么都不按，到第 34 步仍有三只水母。原记录这时已打掉了一只。</p><p>演示局由程序试玩，角色也要遵守碰撞、充能和受伤规则。游戏结算后按 F 可看自己的记录。</p></article>
+<article><div class="keyline"><b>ENTER</b>开始或接手</div><div class="keyline"><b>WASD / ↑↓←→</b>游动</div><div class="keyline"><b>SPACE / 1–4</b>接电或指定角灯</div><div class="keyline"><b>SHIFT / X</b>冲刺避险</div><div class="keyline"><b>1–3</b>选改装和路线</div><div class="keyline"><b>B / F</b>差一步实验或通关记录</div><div class="keyline"><b>P / T / H</b>暂停、半速和操作手册</div></article>
+</section>
+</main>
+<footer><span>TidepostLab　/　AI 辅助原创游戏、绘图和程序试玩</span><a href="#door">回到水面 ↑</a></footer>
+<dialog id="big"><div class="caption"><span id="caption"></span><button class="open" id="exit">关闭 ×</button></div><img id="full" alt="对应的游戏截帧"></dialog>
+<script>
+const data=[
+  {
+    "alive": 3,
+    "at": 15,
+    "down": 3,
+    "end": [
+      3,
+      0
+    ],
+    "interrupted": true,
+    "lamp": [
+      124.0,
+      176.0
+    ],
+    "pillar": [
+      410.0,
+      233.0,
+      54.0
+    ],
+    "pos": [
+      640.0,
+      379.3427734375
+    ],
+    "score": 0,
+    "sight": {
+      "closest": [
+        391.2464599609375,
+        279.92190551757812
+      ],
+      "margin": -3.4692115783691406
+    },
+    "target": [
+      245.515625,
+      221.6767578125
+    ],
+    "tip": [
+      405.10919189453125,
+      286.77813720703125
+    ],
+    "visible": false,
+    "wire": {
+      "closest": [
+        390.9986572265625,
+        281.217529296875
+      ],
+      "margin": -2.1735458374023437
+    }
+  },
+  {
+    "alive": 3,
+    "at": 15,
+    "down": 4,
+    "end": [
+      3,
+      0
+    ],
+    "interrupted": false,
+    "lamp": [
+      124.0,
+      176.0
+    ],
+    "pillar": [
+      410.0,
+      233.0,
+      54.0
+    ],
+    "pos": [
+      640.0,
+      385.7568359375
+    ],
+    "score": 0,
+    "sight": {
+      "closest": [
+        389.75515747070312,
+        281.67477416992187
+      ],
+      "margin": -1.2829513549804687
+    },
+    "target": [
+      245.5087890625,
+      221.6796875
+    ],
+    "tip": [
+      124.0,
+      176.0
+    ],
+    "visible": false,
+    "wire": {
+      "closest": [
+        389.32647705078125,
+        283.856689453125
+      ],
+      "margin": 0.89806365966796875
+    }
+  },
+  {
+    "alive": 2,
+    "at": 15,
+    "down": 5,
+    "end": [
+      2,
+      21
+    ],
+    "interrupted": false,
+    "lamp": [
+      124.0,
+      176.0
+    ],
+    "pillar": [
+      410.0,
+      233.0,
+      54.0
+    ],
+    "pos": [
+      640.0,
+      393.9892578125
+    ],
+    "score": 21,
+    "sight": {
+      "closest": [
+        387.79660034179687,
+        283.8363037109375
+      ],
+      "margin": 1.4736061096191406
+    },
+    "target": [
+      245.5,
+      221.6865234375
+    ],
+    "tip": [
+      124.0,
+      176.0
+    ],
+    "visible": true,
+    "wire": {
+      "closest": [
+        387.1204833984375,
+        287.1578369140625
+      ],
+      "margin": 4.7923774719238281
+    }
+  }
+]
+,inside=null;
+const get=id=>document.getElementById(id),pic=key=>inside?inside[key]:key+'.webp';
+const reasons=[
+ ['只到柱子，差一点','灯在柱子后面。真正通电的那一段停在柱沿，能照亮潜水员身边的海水。'],
+ ['灯线擦过，水母被挡','再多游一步，电线刚好绕过石柱。水母中心仍藏在石柱后面，所以这一轮没有得分。'],
+ ['两条线都越过了柱沿','再往下游一步，终于能从头盔里看到水母的眼睛。它碰到了通电的线，得 21 分。']
+]
+const buttons=Array.from(document.querySelectorAll('.choice button')),views=Array.from(document.querySelectorAll('.modes button'));
+function select(j){
+ const r=data[j]
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===j)))
+ get('sim').src=pic('test'+r.down);get('sim').alt='开场向下 '+r.down+' 步，第 15 步实机画面'
+ get('verdict').textContent=reasons[j][0];get('why').textContent=reasons[j][1]
+ get('coord').textContent='T 15　/　潜水员 Y = '+r.pos[1].toFixed(3)
+ for(const [i,name,key] of [[1,'lamp','wire'],[2,'target','sight']]){
+  const s=r[key],margin=s.margin;
+  get('l'+i).setAttribute('d','M'+r.pos.join(' ')+' L'+r[name].join(' '))
+  get('n'+i).setAttribute('cx',s.closest[0]);get('n'+i).setAttribute('cy',s.closest[1])
+  const v=get(key+'Value');v.textContent=(margin>=0?'+':'−')+Math.abs(margin).toFixed(3);v.style.color=margin>=0?'var(--mint)':'var(--red)'
+ }
+ get('outcome').innerHTML='<span>第 34 步</span><span>剩 '+r.end[0]+' 只　·　'+r.end[1]+' 分</span>'
+}
+buttons.forEach((b,i)=>b.onclick=()=>select(i));select(1)
+const items=[
+ ['dock','先在干船坞试灯','起始工程可以游动、换面具、换灯和水色。这根虚线能直接穿过柱子，留给答题人补上遮挡判定。','STARTER　/　可单独打开'],
+ ['archive','哪一条去得了气站？','两列立柱之间有三道闸。走上面要先打重兵，换来更多垫圈。走中间拆一只柜子再去气站。走下面能绕开柜子，下一站只有战斗。','T 0209　/　翡翠船坞'],
+ ['kit','把线接得更勤','第一件快绕线轴，把两次接电的间隔从 48 步缩短为 41 步。另两件里，名牌加分，陶瓶让线多亮 6 步。','T 0208　/　清舱奖励'],
+ ['sea','一根线还有另一种用法','向右下的角灯接电。线遇见飞来的墨弹，墨弹消失，积分加 1。','T 1139　/　晚潮水厂'],
+ ['air','这里的空气还够用','免费补满护甲，或交出两枚垫圈换一次改装。选了其中一项就得出门。','T 1639　/　硫火海沟'],
+ ['crown','退路只有一根线','第四层守钟室。刺鳐的突进路线已亮，钟王就要放出一圈墨弹。玩家可以边走边拖着电线扫开一条路。','T 2200　/　失落钟楼'],
+ ['home','四枚钟印都带回来了','输入记录经过十四间战斗舱和两处气站，接电 56 轮，击破 49 次。最后一步结算得到 3,436 分。','T 2327　/　回到水面']
+];
+function look(j){
+ let d=items[j];views.forEach((v,i)=>v.setAttribute('aria-pressed',String(i===j)));get('slide').src=pic(d[0]);get('slide').alt=d[1];get('slideNo').textContent='0'+(j+1);get('slideTitle').textContent=d[1];get('slideText').textContent=d[2];get('folio').textContent=d[3]
+}
+views.forEach((b,i)=>b.onclick=()=>look(i));look(1)
+get('zoom').onclick=()=>{get('full').src=get('sim').src;get('caption').textContent=get('sim').alt;get('big').showModal()}
+get('exit').onclick=()=>get('big').close()
+</script></body></html>
