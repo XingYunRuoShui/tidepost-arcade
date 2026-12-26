@@ -2,6 +2,12 @@
 
 [打开作品页](https://xingyunruoshui.github.io/tidepost-arcade/)　·　[开电车](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)　·　[看一招四解](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/#113)　·　[送三封信](https://xingyunruoshui.github.io/tidepost-arcade/cape-post/)
 
+## 板凳侠 · 地宫闯关
+
+[![醒狮扛着红板凳，朝地宫门口冲去](bench/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/bench/)
+
+庙会散了，石狮子扛着红板凳下了地宫。门口弓手冲你拉满了弦。凳头朝哪里摆，才能省下一颗心？[去庙口试六招](https://xingyunruoshui.github.io/tidepost-arcade/bench/#one)　·　[看八十八回合](bench/preview.mp4)
+
 ## 一斗风 · 机械动画
 
 [![田地间一座有红条纹帆布叶片和蓝色小门的木磨坊](mill/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/mill/)

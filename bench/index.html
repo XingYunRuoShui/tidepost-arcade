@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>板凳侠　·　庙口试六招</title>
+<meta name="theme-color" content="#123c37">
+<style>
+:root{--ivory:#fff0c7;--honey:#ffca58;--blood:#b63125;--jade:#18584b;--ink:#1d292b;--shadow:#0f1d20;--kai:KaiTi,"STKaiti","FangSong","STSong","Songti SC",serif;--ui:"Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;font:16px/1.68 var(--ui);color:var(--ivory);background:#103b37 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='66' height='52' viewBox='0 0 66 52'%3E%3Cpath d='M33 11Q37 24 52 26Q37 29 33 41Q29 29 14 26Q29 23 33 11Z' fill='none' stroke='%23194e45' stroke-width='1.6'/%3E%3Ccircle cx='33' cy='26' r='3' fill='%23194e45'/%3E%3C/svg%3E")}button,a{font:inherit;cursor:pointer;color:inherit}button{background:none;border:0;padding:0}a{border-bottom:1px solid;text-decoration:none}a:hover,button:hover{color:var(--honey)}button:focus-visible,a:focus-visible{outline:3px dotted #ff9934;outline-offset:4px}button[disabled]{cursor:default}button[hidden],[hidden]{display:none!important}
+.wrap{width:min(1200px,94vw);margin:0 auto;padding:17px 0 30px}
+header,nav,.top,.row,.next,.summary,.bottom,.ins,.out{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{border-top:4px double var(--honey);border-bottom:1px solid #65846c;padding:14px 3px}
+.brand{display:flex;align-items:center;gap:15px}
+.brand img{width:62px;height:62px;transform:rotate(-6deg)}
+h1{font:900 40px/1 var(--kai);color:var(--ivory);margin:0;text-shadow:2px 3px 0 #c43122;transform:rotate(-2deg)}
+.sub{border-left:1px solid #9e9565;padding-left:15px;letter-spacing:.18em;font:700 18px var(--kai);color:var(--honey)}
+nav{font-size:14px;gap:22px}nav a{border:0}nav button{border-bottom:1px solid var(--honey);color:var(--honey)}
+.grid{display:grid;grid-template-columns:minmax(340px,493px) minmax(0,1fr);gap:clamp(21px,4.2vw,66px);margin:auto;align-items:center;padding:28px 7px 10px}
+.frame{position:relative;background:#112327;border:6px solid #68232e;box-shadow:0 0 0 2px #142223,0 0 0 4px #ca9142,0 0 0 7px #592630,0 9px 0 7px #0c2526;isolation:isolate}
+.frame>img{display:block;width:100%;aspect-ratio:585/660}
+.nail{position:absolute;width:20px;height:20px;background:#a73222;border:3px double var(--honey);transform:rotate(45deg);box-shadow:0 0 0 2px #512731}
+.tl{left:-12px;top:-12px}.tr{right:-12px;top:-12px}.bl{left:-12px;bottom:-12px}.br{right:-12px;bottom:-12px}
+.note{margin:24px 0 0;display:flex;justify-content:space-between;color:#b9cead;font:14px var(--kai);letter-spacing:.04em}
+aside{min-width:0}.paper{position:relative;background:#f1daa3 url("data:image/svg+xml,%3Csvg width='137' height='137' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='t'%3E%3CfeTurbulence baseFrequency='.76' numOctaves='3' type='fractalNoise'/%3E%3C/filter%3E%3Crect width='137' height='137' filter='url(%23t)' opacity='.13'/%3E%3C/svg%3E");color:var(--ink);padding:27px 36px 25px;border:3px solid #af783a;box-shadow:0 6px 0 #0c2422;outline:1px solid #5d3429;outline-offset:-10px;margin-top:23px}
+.paper:before,.paper:after{content:"";position:absolute;left:-13px;right:-13px;height:10px;background:#7e2528;border:2px solid var(--shadow);box-shadow:inset 10px 0 var(--honey),inset -10px 0 var(--honey)}
+.paper:before{top:-6px}.paper:after{bottom:-6px}
+.top strong{color:var(--honey);letter-spacing:.09em;font:800 clamp(20px,2.22vw,32px) var(--kai)}
+.marks{display:flex;gap:9px}.seal{display:grid;place-items:center;width:29px;height:31px;border:1px solid #b5aa76;line-height:1.2;font:700 17px var(--kai);color:#cdcfab;box-shadow:inset 0 0 0 2px #163e35}
+.seal[aria-current=true]{outline:2px solid var(--honey);outline-offset:3px;color:#fff8dd}.seal.ok{background:var(--blood);color:var(--ivory);transform:rotate(-5deg)}.seal.no{background:#547068;color:#f9dc92;transform:rotate(6deg)}
+.ins{color:#743522;font:700 19px var(--kai);border-bottom:1px dashed #9d793f;padding:5px 0 13px}.ins span+span{font:14px Consolas,monospace}
+h2{font:900 clamp(27px,3vw,43px)/1.3 var(--kai);letter-spacing:.01em;margin:18px 0 9px}.story{margin:0;min-height:3.65em;font-size:17px}
+.row{margin:18px 0 20px;gap:16px}
+.choice,.strong{background:var(--blood);border:2px solid #271f26;outline:1px solid #efb357;outline-offset:-6px;box-shadow:1px 4px #362328;color:var(--ivory);font:700 24px/1.05 var(--kai);padding:17px 10px;position:relative}
+.choice{flex:1}.choice+.choice{background:var(--jade)}.choice:hover,.strong:hover{transform:translateY(-2px);color:white}.choice[aria-pressed='true']{background:var(--ink);color:var(--honey)}.choice small{font:14px Consolas,monospace;margin-right:9px;color:#fff3b9}
+.summary{align-items:flex-start;gap:12px;min-height:104px;border-top:1px solid #a8844f;padding-top:14px}.summary p{margin:0;font-size:15.5px}.summary b{color:var(--blood);font-weight:800}
+#seal{flex:0 0 auto;font:700 20px var(--kai);color:var(--blood);border:3px double currentColor;padding:7px 6px;transform:rotate(-5deg);writing-mode:vertical-rl;letter-spacing:.13em}
+.next{margin-top:22px}.next button{font-size:15px;border-bottom:1px solid #ccb77a}.next #forward{font:700 21px var(--kai);color:var(--honey);padding-bottom:3px}.next button:disabled{color:#a4b099!important;border-color:transparent}
+.out{justify-content:flex-start;gap:16px;font:bold 14px var(--ui);color:var(--jade);min-height:1.8em;margin-top:5px;font-variant-numeric:tabular-nums}
+.bottom{margin-top:25px;padding:15px 0 0;border-top:1px solid #61826c;font-size:13px;color:#bbcfb2;align-items:flex-start}.bottom div{max-width:78%}
+dialog{padding:12px;max-width:min(1000px,96vw);border:2px solid var(--honey);color:var(--ivory);background:var(--shadow)}dialog::backdrop{background:#051415db}dialog video{display:block;width:100%;max-height:72dvh;aspect-ratio:16/10;background:#0c2320}dialog .top{padding:6px 10px 12px}dialog button{border-bottom:1px solid}
+@media(max-width:970px){.grid{gap:27px;grid-template-columns:minmax(300px,.89fr) minmax(0,1fr)}.paper{padding:22px 24px 18px}.choice{font-size:20px}.top strong{letter-spacing:0}.seal{width:23px;height:26px;font-size:15px}.marks{gap:6px}.story{font-size:15px}.summary p{font-size:14px}.summary{min-height:93px}.out{font-size:13px;gap:9px}.brand{gap:11px}.note{font-size:12px}}
+@media(max-width:720px){.wrap{padding-top:10px}.sub{display:none}header{padding:7px 3px}.brand img{width:43px;height:43px}h1{font-size:28px}nav{gap:14px;font-size:13px}.grid{display:flex;flex-direction:column;position:relative;gap:13px;padding-top:65px}.top{gap:8px}.grid .top{position:absolute;top:13px;left:4px;right:4px}.note{display:none}.screen{width:min(64vw,280px,34.5vh)}.frame{border-width:3px;box-shadow:0 0 0 2px #b2864b,0 4px 0 #0d2521}.nail{width:13px;height:13px}.tl,.tr{top:-7px}.bl,.br{bottom:-7px}.tl,.bl{left:-7px}.tr,.br{right:-7px}aside{width:100%}.paper{margin:4px 0;padding:19px 20px 16px}.ins{font-size:15px;padding:3px 0 7px}.ins span+span{font-size:12px}h2{margin:10px 0 4px;font-size:26px}.story{font-size:14px;min-height:0}.row{margin:11px 0 14px;gap:10px}.choice{font-size:19px;padding:13px 6px}.choice small{font-size:13px}.summary{min-height:56px;padding-top:9px}.summary p{font-size:14px;line-height:1.5}#seal{font-size:15px;padding:4px}.next{margin-top:12px}.bottom{display:block;margin-top:10px;font-size:12px}.bottom div{max-width:none}.bottom a{display:inline-block;margin-top:8px}.out{font-size:12px;margin-top:4px;flex-wrap:wrap}}
+</style></head>
+<body><div class="wrap">
+<header><div class="brand"><img src="lion.png" alt=""><h1>板凳侠</h1><span class="sub">三折地宫</span></div>
+<nav><button id="watch">看通关实录 ↗</button><a href="../">回目录</a></nav></header>
+<div class="grid">
+<div class="screen">
+<div class="frame"><img id="picture" src="try00.webp" alt="虚构地宫练武场的一个回合"><i class="nail tl"></i><i class="nail tr"></i><i class="nail bl"></i><i class="nail br"></i></div>
+<div class="note"><span id="view">出招前</span><span>Godot 4.5.1　实机画面</span></div>
+</div>
+<aside>
+<div class="top"><strong>庙口试六招</strong><div class="marks" id="marks"></div></div>
+<section class="paper">
+<div class="ins"><span id="name">第一招</span><span id="hp"></span></div>
+<h2 id="q"></h2><p id="body" class="story"></p>
+<div class="row"><button class="choice" id="a"></button><button class="choice" id="b"></button></div>
+<div class="summary" aria-live="polite"><span id="seal" hidden></span><div><p id="answer"></p><div id="out" class="out"></div></div></div>
+</section>
+<div class="next"><button id="reset">重走六招</button><button id="before">出招前</button><button id="forward">下一招 →</button></div>
+</aside></div>
+<div class="bottom"><div>这六处局面是专为试凳摆的。两种走法各从同一局面出发，调用成品里同一套回合规则。画面截自游戏窗口，结果取自当步记录。完整游戏另有三层随机地宫、六样本领和中途接手。<br>TidepostLab 借助 AI 原创制作。网页试招用键盘 1、2 选动作，按回车看下一招。</div><a href="preview.mp4">直接看片　41 秒 ↗</a></div>
+<dialog id="cinema"><div class="top"><span>第 002718 局　·　88 回合</span><button id="close">回到庙口 ×</button></div><video id="film" controls playsinline muted preload="none" poster="cover.webp" src="preview.mp4"></video></dialog>
+</div>
+<script src="marks.js"></script>
+<script>
+const cards=[
+ ['上头有箭','这支箭，怎么接？','石狮子在长凳正中。红格是箭道，下一步箭就到。','等一拍','转凳','让凳头先碰到箭。','横凳左右两头都在箭道外。等一拍，正中石狮子的脑门。','竖起长凳，箭先撞上前头那截木头。体力一颗也没少。'],
+ ['一左一右','两只灰鼠，一下打完。','左上和右上各有一只。两只都剩两点体力。','转凳','往上顶','长凳扫过斜角比直顶更狠。','一扫打中两个斜角，各打两点。两只一起退场。','两只都碰到了，可惜正面顶一次各掉一点。下回合它们还有戏。'],
+ ['从右边来','再转一下，还挡得住吗？','弓手搬到右边去了。想保住全部体力，凳头要对准箭道。','转凳','等一拍','先看看凳头本来朝哪边。','转成竖凳，上下两头都不在箭道上。挨了一箭。','这回不必转。右边的凳头已经替你守着。'],
+ ['正中才算','谁来拿铃？','凳子已经收好。铜铃就在上面一格。只给一步，想把铃装进口袋。','放下长凳','往上走','凳头可以碰到铜铃，可它没有口袋。','前头那截长凳碰到了铃，可狮子还在原地。','狮子亲自走到铃上，把它揣进怀里。'],
+ ['脚下有响','角怪抬脚了。','它还剩三点体力，马上要砸周围一圈。要躲开这一下。','转凳','往下退','它脚下的红色方格就是会震到的地方。','扫到正面，只打掉一点。凳头顶着角怪转不开，它的脚也落下来了。','往下一格就走出了红圈，地面再响也震不到你。'],
+ ['最后一颗心','让它吃回自己的箭。','有了“回马箭”，挡住来箭就会反弹两点伤害。箭瞄的是右边那一格。','转凳','等一拍','留意伸到右边的那一小截。','石狮子没事，弓手也没事。凳头让开了，反弹就没发生。','右边那一截还在箭道上。箭原路回去，正好打掉弓手的两点体力。']
+];
+const $=id=>document.getElementById(id),numerals='一二三四五六',keys=['one','two','three','four','five','six'];
+let at=Math.max(0,keys.indexOf(location.hash.slice(1))),record=Array(6).fill(null),which=-1,complete=false;
+const pass=(n,v)=>[v.damage===0,v.kills===2,v.blocks===1,v.bells===1,v.damage===0,v.kills===1][n];
+const seals=cards.map((_,i)=>{const b=document.createElement('button');b.className='seal';b.onclick=()=>load(i);$('marks').append(b);return b});
+function showSeal(){
+ seals.forEach((b,i)=>{b.className='seal'+(record[i]==null?'':record[i]?' ok':' no');b.textContent=record[i]==null?numerals[i]:record[i]?'中':'偏';b.setAttribute('aria-current',String(at===i));b.title='第'+numerals[i]+'招，'+(record[i]==null?'还没试':record[i]?'首次答中':'可以再试')});
+}
+function photo(index){
+ $('picture').src='try'+at+index+'.webp';
+ $('view').textContent=index===0?'出招前':cards[at][index+2]+'之后';
+ $('picture').alt='第'+numerals[at]+'招 '+$('view').textContent+' · '+cards[at][1];
+}
+function load(i){
+ at=i;which=-1;complete=false;
+ const c=cards[i];showSeal();photo(0);
+ $('name').textContent='第'+numerals[i]+'招　·　'+c[0];$('q').textContent=c[1];$('body').textContent=c[2];
+ $('hp').textContent='HP　'+(i===5?1:7)+' / 7';
+ ['a','b'].forEach((k,j)=>{const b=$(k);b.innerHTML='<small>0'+(j+1)+'</small>'+c[3+j];b.setAttribute('aria-pressed','false');b.disabled=false});
+ $('before').disabled=true;
+ $('answer').innerHTML='<b>场边有人说　</b>'+c[5];$('seal').hidden=true;
+ $('out').textContent='选一种走法，可再点另一种对照。';
+ $('forward').disabled=record[i]==null;$('forward').textContent=record.every(v=>v!=null)?'看成绩 →':'下一招 →';
+ try{history.replaceState(null,'','#'+keys[at])}catch(e){}
+ for(const j of [1,2]){const p=new Image();p.src='try'+at+j+'.webp'}
+}
+function act(k){
+ if(complete)return;
+ const v=verdict[at][k],good=pass(at,v);
+ if(record[at]===null)record[at]=good;
+ which=k;showSeal();photo(k+1);
+ $('seal').hidden=false;$('seal').textContent=good?'得手':'差点';
+ $('answer').textContent=cards[at][6+k];
+ $('out').innerHTML=['体力 '+v.hp,'挡箭 '+v.blocks,'击退 '+v.kills,'拿铃 '+v.bells].map(s=>'<span>'+s+'</span>').join('');
+ $('hp').textContent='HP　'+v.hp+' / 7';
+ $('a').setAttribute('aria-pressed',String(k===0));$('b').setAttribute('aria-pressed',String(k===1));
+ $('before').disabled=false;$('forward').disabled=false;
+ $('forward').textContent=record.every(v=>v!=null)?'看成绩 →':'下一招 →';
+}
+function forward(){
+ if(complete){replay();return}
+ if(record[at]==null)return;
+ for(let j=1;j<7;j++){const n=(at+j)%6;if(record[n]==null){load(n);return}}
+ const score=record.filter(Boolean).length;
+ complete=true;$('name').textContent='收锣　·　按初次选择记';$('hp').textContent=score+' / 6';$('q').textContent=score===6?'给这位看官添张凳！':'六招里面，中了'+(score===0?'零':numerals[score-1])+'招。';$('body').textContent='点上面的印记能回去看每个局面。想清空成绩，可以重走六招。';$('a').textContent='看完整一局';$('b').textContent='再试一次';
+ $('seal').hidden=true;$('answer').textContent='地宫里的石狮子走了八十八回合，挡下六支箭。第三层有一支，正是靠回马箭收场。';$('out').textContent='通关局号　002718';$('before').disabled=true;$('forward').textContent='再来 →';
+}
+function replay(){record.fill(null);load(0)}
+function watch(){$('cinema').showModal();$('film').play().catch(()=>{})}
+$('a').onclick=()=>complete?watch():act(0);$('b').onclick=()=>complete?replay():act(1);
+$('before').onclick=()=>load(at);$('reset').onclick=replay;$('forward').onclick=forward;
+$('watch').onclick=watch;$('close').onclick=()=>$('cinema').close();$('cinema').onclose=()=>$('film').pause();
+document.addEventListener('keydown',e=>{if($('cinema').open||e.altKey||e.ctrlKey||e.repeat)return;
+ if(e.key==='1'||e.key==='2'){e.preventDefault();$(e.key==='1'?'a':'b').click()}
+ if(e.key==='Enter'&&!$('forward').disabled){e.preventDefault();forward()}
+});
+load(at)
+</script></body></html>
