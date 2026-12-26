@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102f30"><title>最后一颗橘子 · 六号货位放映室</title>
+<style>
+:root{--ink:#153638;--light:#f4efdd;--paper:#fffbef;--m:#546e6a;--dim:#bcbfac;--shade:#e4e5d4;--fire:#c64222;--cut:#deac3b;--max:1410px}
+*{box-sizing:border-box}body{margin:0;background:var(--light);color:var(--ink);font:16px/1.65 "Microsoft YaHei UI","PingFang SC","Noto Sans SC",system-ui,sans-serif}body:before{display:block;content:"";height:7px;background:repeating-linear-gradient(-55deg,#e6b75d 0 22px,#163d3b 22px 44px)}
+header,main,footer{width:min(93vw,var(--max));margin:auto}
+header,footer,.bar,.row,nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+header{height:76px;border-bottom:1px solid var(--dim)}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:5px}nav a{text-decoration:none;font-size:14px}nav a:hover{color:var(--fire)}.badge{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.055em}.badge svg{width:34px;height:34px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #328b7f;outline-offset:4px}button:disabled{cursor:default;opacity:.34}
+.opening{display:grid;grid-template-columns:27% 1fr;align-items:center;gap:3.2%;margin:38px 0 32px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(44px,5.5vw,84px);letter-spacing:-.065em;line-height:1.12;font-weight:950;margin:22px 0 17px}
+h1 em{color:var(--fire);font-style:normal}h2{font-size:clamp(26px,3.13vw,42px);line-height:1.26;letter-spacing:-.045em}h3{font-size:20px}
+.mono,time,.eyebrow,.readout b{font-family:Consolas,"SFMono-Regular",monospace;font-variant-numeric:tabular-nums}.eyebrow{display:flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.11em;color:var(--m)}.eyebrow:before{content:"";width:23px;height:9px;border-top:3px solid currentColor;border-bottom:3px solid currentColor}
+.synopsis p{font-size:clamp(15px,1.26vw,19px);line-height:1.92;max-width:17em}.synopsis .tag{font-size:13px;color:var(--m);margin:22px 0 13px;display:block}.play{background:var(--ink);color:var(--light);display:inline-flex;gap:17px;align-items:center;padding:12px 21px;border-radius:3px;font-weight:bold;font-size:16px}.play:hover{background:var(--fire)}.play span{font-size:13px;color:#ffd482}
+.projector{background:#0e282a;padding:8px;box-shadow:0 6px 0 #b8b59e}.projector video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#091c1e}.below{display:flex;align-items:center;gap:8px;padding:7px 5px 0;color:#dbe1d0;font-size:12px}.below i{display:block;width:8px;height:8px;background:#eca947;border-radius:50%}.below span:last-child{margin-left:auto}
+.section{border-top:2px solid var(--ink);margin-top:52px;padding:31px 0 0;scroll-margin-top:18px}.section .bar{align-items:flex-end;margin-bottom:25px}.bar>p{max-width:33em;font-size:15px;color:var(--m)}.bar h2{margin-top:10px}
+.focus{display:grid;grid-template-columns:1.8fr 1fr;gap:0;background:var(--ink);color:var(--light);border-radius:4px;overflow:hidden}.print{position:relative;margin:0;align-self:center}.print img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain}.print figcaption{position:absolute;bottom:11px;left:12px;background:#112829de;border:1px solid #f1ecc047;color:var(--light);font:13px Consolas,monospace;letter-spacing:.07em;padding:6px 10px}
+aside{padding:clamp(18px,2.4vw,38px);display:flex;flex-direction:column;justify-content:center}aside h3{font-size:clamp(22px,2.2vw,35px);line-height:1.35;margin-bottom:10px}aside p{color:#c5d4c9;font-size:15px;min-height:3.3em}.readout{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin:18px 0}.readout div{border-top:1px solid #51706b;padding-top:10px}.readout small{font-size:13px;color:#c7d5ca}.readout b{display:block;color:#ffd082;font-size:clamp(20px,1.86vw,32px);line-height:1.45;font-weight:500}.readout em{font-size:12px;margin-left:3px;font-style:normal}.switch{margin-top:6px;display:flex;gap:8px;align-items:center}.switch button{background:#fff1d412;border:1px solid #749188;padding:7px 14px;font-size:14px;border-radius:2px}.switch button:hover{background:#fff1d42c}.switch output{margin-left:auto;font-size:13px;color:#d5dfd4}
+.strap{display:flex;gap:9px;margin:14px 0 10px;overflow:auto;padding:4px 0 10px;scrollbar-width:thin;scrollbar-color:var(--dim) transparent}.strap button{flex:1 0 97px;background:var(--paper);text-align:left;padding:6px;border-bottom:3px solid var(--dim);font-size:13px;line-height:1.46}.strap img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;margin-bottom:5px}.strap button b{font-size:12px;display:block}.strap button[aria-current=true]{background:var(--ink);color:white;border-color:#eeb744}.strap button:hover{border-color:var(--fire)}
+.graph{background:var(--paper);border:1px solid #cccab6;padding:22px 28px 19px;margin-top:20px}.graph .row{margin-bottom:10px}.graph .row b{font-size:18px}.graph output{font:15px Consolas,monospace;color:var(--fire)}.chart{position:relative;margin:22px 0 0}.chart svg{width:100%;height:117px;display:block;overflow:visible}.chart svg path{fill:none;stroke:var(--fire);stroke-width:2.3;vector-effect:non-scaling-stroke}.ticks{display:flex;justify-content:space-between;color:var(--m);font:12px Consolas;margin:4px 0 0}.chart input{display:block;width:100%;margin:0;accent-color:var(--fire);cursor:ew-resize}.fmark{margin-top:16px;font-size:14px;color:var(--m)}.fmark b{color:var(--ink)}details{padding:16px 0 9px;font-size:14px;color:#435d58;line-height:1.92}summary{cursor:pointer;color:var(--ink);font-weight:800}details p{margin:10px 0}
+#gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:27px 18px}.tile{display:block;text-align:left;position:relative}.tile img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:2px}.tile i{display:block;position:absolute;top:6px;left:6px;background:#0d2725de;color:var(--light);font:12px Consolas;font-style:normal;padding:3px 6px}.tile .row{margin-top:9px;gap:5px}.tile b{font-size:16px}.tile small{font:12px Consolas;color:var(--m)}.tile:hover b{color:var(--fire);text-decoration:underline}.tile:after{position:absolute;content:'▶';background:var(--light);color:var(--ink);font-size:14px;right:12px;top:10px;height:30px;width:30px;text-align:center;padding-top:3px;border-radius:50%;opacity:0}.tile:hover:after{opacity:1}
+.specs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;border-top:1px solid var(--dim);padding-top:26px;margin:40px 0 42px}.specs p{font-size:14px;color:#46635e;margin-top:8px}.specs b{font-size:17px}footer{border-top:1px solid var(--dim);padding:21px 0 34px;font-size:13px;color:#4e6660}
+@media(max-width:970px){.opening{grid-template-columns:1fr;gap:21px}.synopsis{display:grid;grid-template-columns:1fr auto;align-items:end;gap:5px 16px}.synopsis .eyebrow{grid-column:1/-1}.synopsis p{grid-column:1/-1;max-width:39em;font-size:15px}.synopsis .tag{margin:4px 0}.play{grid-column:2;grid-row:2;font-size:14px;margin-bottom:7px}.synopsis h1 br{display:none}.synopsis h1{margin:8px 0 10px;font-size:clamp(36px,6.3vw,65px)}.focus{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr;gap:9px 20px}aside h3{align-self:end}aside p{grid-column:1}.readout{grid-column:2;grid-row:1/4;margin:0;align-self:center}.switch{grid-column:1}.switch output{display:none}#gallery{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){header{height:60px}.badge{font-size:13px;gap:6px}.badge svg{width:26px;height:26px}nav{gap:11px}nav a{font-size:13px}nav a:first-child{display:none}.opening{margin-top:22px}.play{display:none}.synopsis h1{font-size:clamp(36px,9.65vw,51px);margin:7px 0 6px}.synopsis .tag{font-size:12px}.projector{padding:4px}.below{font-size:11px}.section{margin-top:33px;padding-top:22px}.bar{gap:12px}.section .bar{margin-bottom:15px}aside{display:block}.readout{margin:12px 0}.switch output{display:block}.strap button{flex-basis:88px}.graph{padding:14px 15px}.graph .row{gap:6px}.graph output{font-size:12px}.specs{grid-template-columns:1fr;gap:17px}#gallery{grid-template-columns:repeat(2,1fr);gap:19px 11px}.tile b{font-size:14px}.tile small{font-size:11px}.tile .row{flex-direction:column;align-items:flex-start}footer{gap:6px}.tile:after{display:none}.chart svg{height:87px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style></head><body>
+<header><div class="badge"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#20463d" d="M21 12C23 2 33 2 39 4Q32 15 21 12M20 12Q9 12 7 5Q18 3 20 12"/><circle cx="20" cy="25" r="14" fill="#d44b22"/><path d="M10 24Q10 18 16 17" fill="none" stroke="#ffecad" stroke-width="3" stroke-linecap="round"/></svg>六号货位放映室</div><nav><a href="#film">正片</a><a href="#push">推开的瞬间</a><a href="#cuts">十六个镜头</a></nav></header>
+<main>
+<section id="film" class="opening">
+<div class="synopsis"><div class="eyebrow">TIDEPOST LAB　/　06</div>
+<h1>最后一颗<br><em>橘子</em></h1>
+<p>程师傅低头看橘子的时候，另一件东西也从头顶掉了下来。</p>
+<span class="tag">30 秒　·　16 镜　·　Blender 5.2.4 LTS</span>
+<button class="play" id="play"><span>▶</span>从头放映</button></div>
+<div class="projector"><video id="movie" controls playsinline preload="metadata" poster="415.webp" src="preview.mp4" aria-label="最后一颗橘子，三十秒静音样片"></video>
+<div class="below"><i></i><span id="now" aria-live="off">双人推救　/　静音样片</span><span class="mono">24 FPS　·　720 FR</span></div></div>
+</section>
+<section id="push" class="section">
+<div class="bar"><div><div class="eyebrow">01　/　CONTACT</div><h2>什么时候松的手？</h2></div><p>从手套压住背心到两人各自跌开，中间还切回了一次吊索。在同一条时间轴里查两只手，答案留在第 414 和 415 帧之间。</p></div>
+<div class="focus"><figure class="print"><img id="still" alt=""><figcaption id="stamp"></figcaption></figure>
+<aside><h3 id="event"></h3><p id="desc"></p>
+<div class="readout"><div><small id="n1"></small><b id="v1"></b></div><div><small id="n2"></small><b id="v2"></b></div></div>
+<div class="switch"><button id="prev" aria-label="上一张关键帧">← 上一张</button><button id="next" aria-label="下一张关键帧">下一张 →</button><output id="num"></output></div>
+</aside></div><div id="strip" class="strap" aria-label="选一张原帧"></div>
+<div class="graph"><div class="row"><b>木箱底部离地高度</b><output id="height"></output></div>
+<div class="chart"><svg viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true"><g stroke="#d9ddcb" stroke-width="1"><line x1="0" y1="9" x2="1000" y2="9"/><line x1="0" y1="60" x2="1000" y2="60"/><line x1="0" y1="111" x2="1000" y2="111"/></g><path id="plot"/><line id="needle" y1="0" y2="120" stroke="#184744" stroke-width="1.8" stroke-dasharray="5 3"/></svg>
+<input type="range" id="scrub" min="356" max="501" value="415" aria-label="逐帧核对木箱底面高度"><div class="ticks"><span>356</span><span>405</span><span>453</span><span>501</span></div></div>
+<p class="fmark" id="mark"></p>
+</div>
+<details><summary>三组读数在工程里怎么量？</summary><p>重新打开 .blend，在集合 40 取小罗两只手腕上的 PALM 空物体和程师傅背心上的 VEST 空物体，分别计算同侧两点的世界坐标距离。第 388–414 帧连续 27 帧对位，最大误差约 0.0011 毫米。这个量用来核对动作同步，手指有没有贴好还要看图。</p><p>高度读 LOAD | pivot 的世界 Z 坐标。第 407 帧最后一股钢丝断开，木箱按匀加速高度曲线下落，慢动作拉到第 475 帧触地。对第 407–492 帧，把人物各分件的包围盒换到木箱坐标系，分别求与货箱及吊具外包盒的间隔下界。钢丝断端单独动画。只检查整数帧，未测连续碰撞。</p><p>片中插图取自原尺寸 EXR 转出的同帧图。下方滑尺可单独逐帧查看数字，上方胶片条按选定的原帧换图。</p></details>
+</section>
+<section id="cuts" class="section"><div class="bar"><div><div class="eyebrow">02　/　SHOT LIST</div><h2>从地面到吊索，再回到地面。</h2></div><p>选任意一格，回到放映机从该镜开始播放。每格下方标有本镜在工程里的首尾帧。</p></div><div id="gallery"></div></section>
+<div class="specs"><div><b>两个角色</b><p>小罗和程师傅各有 25 根分件骨。手腕、五指、眼神、嘴角和帽后的发髻可以分别调整。</p></div><div><b>一条时间轴</b><p>16 个起镜标记分别绑定相机。吊索、回弹、碎木与闪点写入原生动画通道，可以直接跳到任意一帧。</p></div><div><b>交付规格</b><p>1600 × 900，24 fps。按镜号分目录的 720 张半精度 EXR，另有同帧核对图、联系表、逐镜短片和权利清单。</p></div></div>
+</main>
+<footer><span>潮汐邮局　/　TidepostLab　·　AI 辅助原创动画</span><a href="#film">回放映机 ↑</a></footer>
+<script src="data.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const source=n=>typeof inlineImages==='undefined'?n+'.webp':inlineImages[n+'.webp'];
+const clip=$('movie');
+function roll(f,scroll=true){clip.currentTime=(f-1)/24;if(scroll)$('film').scrollIntoView({block:'start'});clip.play().catch(()=>{});}
+$('play').onclick=()=>roll(1,false);
+clip.addEventListener('timeupdate',()=>{let f=Math.min(720,1+Math.floor(clip.currentTime*24+0.0001));const s=shots.find(s=>f>=s[1]&&f<=s[2]);if(s)$('now').textContent=s[0]+'　'+s[3]+'　/　第 '+f+' 帧'});
+const beats=[
+[376,'靠近','一步跨过去','小罗在移动，双手和背心之间还留有一段距离。'],
+[387,'将触','最后两毫米','手腕随肩膀前送。下一帧，两只手的对位标记一起到达背心。'],
+[388,'贴住','两掌就位','从这一帧开始，两只手随程师傅的背一起向前移动。'],
+[391,'推','贴住，再推','黄色手套压在反光条上。转到背后，两个着力点一眼就能看清。'],
+[408,'断索','最后一股崩开','镜头切去钢丝。画面外，两只手仍然在跟随背心。'],
+[414,'末次贴合','还跟得上','最后一次同时对位。比较下一格，右手和左手已经分别离开。'],
+[415,'分开','手掌离开背心','程师傅向前冲，小罗开始收回手臂。两只手都已离开两厘米以上。'],
+[426,'踉跄','两个人分开了','左手和右手离开背心的距离变得不同。小罗向镜头方向躲，程师傅向右跌开。'],
+[449,'小罗','小罗离货箱最近','分件外包盒和货箱外包盒之间仍留有间隔。下面取两人各自的间隔下界。'],
+[460,'程师傅','程师傅离货箱最近','脚还没有站稳，木箱继续往下落。下一格可以看到箱底贴地。'],
+[475,'触地','第一次着地','木箱触地，碎片滑向前景。两个人都在落点之外。'],
+[480,'回弹','震起来一点','箱底短暂抬起。再看下一格，货箱和橘子都快停稳了。'],
+[492,'落稳','两边都躲开了','木箱不再起跳。橘子还在滚，下一镜把视线交还给它。']
+].filter(b=>frames.includes(b[0]));
+const view=$('strip'),scale=$('scrub');let at=0;
+function graph(f){const r=record[f-356],x=1000*(f-356)/145;scale.value=f;$('needle').setAttribute('x1',x);$('needle').setAttribute('x2',x);$('height').textContent='F'+f+'   /   '+(r[3]/1000).toFixed(3)+' m';$('mark').textContent='第 '+f+' 帧，'+(f<388?'手掌正在接近。':f<415?'两只手腕标记和背心标记同步。':f<475?'两手松开，木箱正在下落。':f===475?'木箱第一次触地。':'第一次触地后 '+(f-475)+' 帧。')+'右手标记间距 '+r[1].toFixed(2)+' mm，左手 '+r[2].toFixed(2)+' mm。';}
+scale.oninput=()=>graph(+scale.value);
+$('plot').setAttribute('d',record.map((a,i)=>(i?'L':'M')+1000*i/145+' '+(111-a[3]*.0357)).join(' '));
+function select(i,move=true){if(i<0||i>=beats.length)return;at=i;const [f,short,title,note]=beats[i],r=record[f-356],gap=f>426;
+$('event').textContent=title;$('desc').textContent=note;$('still').src=source(f);$('still').alt=title+'，第 '+f+' 帧';$('stamp').textContent=shots.find(a=>a[1]<=f&&a[2]>=f)[0]+'   /   F'+f;
+$('num').textContent=(i+1)+' / '+beats.length;$('n1').textContent=gap?'小罗 · 间隔下界':'右手 · 标记距离';$('n2').textContent=gap?'程师傅 · 间隔下界':'左手 · 标记距离';
+for(let k=1;k<=2;k++){const v=r[gap?k+3:k];$('v'+k).innerHTML=v.toFixed(v<1?4:1)+'<em>mm</em>';}
+$('prev').disabled=i===0;$('next').disabled=i===beats.length-1;Array.from(view.children).forEach((e,j)=>e.setAttribute('aria-current',String(j===i)));graph(f);
+if(move){const el=view.children[i];view.scrollLeft=el.offsetLeft-view.children[0].offsetLeft+el.offsetWidth/2-view.clientWidth/2;}}
+beats.forEach(([n,l],i)=>{const b=document.createElement('button');b.innerHTML='<img alt="" src="'+source(n)+'"><b class="mono">F'+n+'</b>'+l;b.onclick=()=>select(i);view.append(b)});
+$('prev').onclick=()=>select(at-1);$('next').onclick=()=>select(at+1);
+view.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();select(at+(e.key==='ArrowRight'?1:-1));view.children[at].focus({preventScroll:true})}};
+select(beats.findIndex(b=>b[0]===391),false);
+for(const [id,a,b,zh,en,k] of shots){const el=document.createElement('button');el.className='tile';el.innerHTML='<img loading="lazy" alt="" src="'+source(k)+'"><i>'+id+'</i><div class="row"><b>'+zh+'</b><small>'+a+' – '+b+'</small></div>';el.onclick=()=>roll(a);$('gallery').append(el);}
+</script>
+</body></html>
