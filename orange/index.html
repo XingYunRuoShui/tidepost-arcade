@@ -25,6 +25,10 @@ aside{padding:clamp(18px,2.4vw,38px);display:flex;flex-direction:column;justify-
 @media(max-width:970px){.opening{grid-template-columns:1fr;gap:21px}.synopsis{display:grid;grid-template-columns:1fr auto;align-items:end;gap:5px 16px}.synopsis .eyebrow{grid-column:1/-1}.synopsis p{grid-column:1/-1;max-width:39em;font-size:15px}.synopsis .tag{margin:4px 0}.play{grid-column:2;grid-row:2;font-size:14px;margin-bottom:7px}.synopsis h1 br{display:none}.synopsis h1{margin:8px 0 10px;font-size:clamp(36px,6.3vw,65px)}.focus{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr;gap:9px 20px}aside h3{align-self:end}aside p{grid-column:1}.readout{grid-column:2;grid-row:1/4;margin:0;align-self:center}.switch{grid-column:1}.switch output{display:none}#gallery{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:640px){header{height:60px}.badge{font-size:13px;gap:6px}.badge svg{width:26px;height:26px}nav{gap:11px}nav a{font-size:13px}nav a:first-child{display:none}.opening{margin-top:22px}.play{display:none}.synopsis h1{font-size:clamp(36px,9.65vw,51px);margin:7px 0 6px}.synopsis .tag{font-size:12px}.projector{padding:4px}.below{font-size:11px}.section{margin-top:33px;padding-top:22px}.bar{gap:12px}.section .bar{margin-bottom:15px}aside{display:block}.readout{margin:12px 0}.switch output{display:block}.strap button{flex-basis:88px}.graph{padding:14px 15px}.graph .row{gap:6px}.graph output{font-size:12px}.specs{grid-template-columns:1fr;gap:17px}#gallery{grid-template-columns:repeat(2,1fr);gap:19px 11px}.tile b{font-size:14px}.tile small{font-size:11px}.tile .row{flex-direction:column;align-items:flex-start}footer{gap:6px}.tile:after{display:none}.chart svg{height:87px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+#review .dailies{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 24px}
+#review figure{margin:0;min-width:0}#review img{width:100%;height:auto;display:block;aspect-ratio:16/3}#review figcaption{margin-top:8px;font-size:14px;line-height:1.5;color:var(--m)}
+#review .path{padding:18px 0 0;max-width:65em;line-height:1.82;font-size:15px;color:var(--m)}#review code{overflow-wrap:anywhere}
+@media(max-width:800px){#review .dailies{grid-template-columns:1fr}}
 </style></head><body>
 <header><div class="badge"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#20463d" d="M21 12C23 2 33 2 39 4Q32 15 21 12M20 12Q9 12 7 5Q18 3 20 12"/><circle cx="20" cy="25" r="14" fill="#d44b22"/><path d="M10 24Q10 18 16 17" fill="none" stroke="#ffecad" stroke-width="3" stroke-linecap="round"/></svg>六号货位放映室</div><nav><a href="#film">正片</a><a href="#push">推开的瞬间</a><a href="#cuts">十六个镜头</a></nav></header>
 <main>
@@ -53,6 +57,17 @@ aside{padding:clamp(18px,2.4vw,38px);display:flex;flex-direction:column;justify-
 </section>
 <section id="cuts" class="section"><div class="bar"><div><div class="eyebrow">02　/　SHOT LIST</div><h2>从地面到吊索，再回到地面。</h2></div><p>选任意一格，回到放映机从该镜开始播放。每格下方标有本镜在工程里的首尾帧。</p></div><div id="gallery"></div></section>
 <div class="specs"><div><b>两个角色</b><p>小罗和程师傅各有 25 根分件骨。手腕、五指、眼神、嘴角和帽后的发髻可以分别调整。</p></div><div><b>一条时间轴</b><p>16 个起镜标记分别绑定相机。吊索、回弹、碎木与闪点写入原生动画通道，可以直接跳到任意一帧。</p></div><div><b>交付规格</b><p>1600 × 900，24 fps。按镜号分目录的 720 张半精度 EXR，另有同帧核对图、联系表、逐镜短片和权利清单。</p></div></div>
+<section class="section" id="review">
+<div class="bar"><div><div class="eyebrow">03　/　CONTACT SHEETS</div><h2>从手套到箱底。</h2></div><p>四镜紧接在一起，117 帧，4.875 秒。每排为相应镜头的第一张、中间一张和最后一张。落地前后连续 51 帧没有切走。</p></div>
+<div class="dailies">
+<figure><img src="contact090.webp" width="1152" height="216" alt="背后机位，两只手接近，贴住背心并开始推"><figcaption>SH090　·　379 / 388 / 397　　两手抵上背心。</figcaption></figure>
+<figure><img src="contact095.webp" width="1152" height="216" alt="短插入镜头，钢丝的最后几股断开"><figcaption>SH095　·　398 / 404 / 411　　钢丝的最后几股断开。</figcaption></figure>
+<figure><img src="contact100.webp" width="1152" height="216" alt="回到广角，程师傅向前冲，小罗松开手"><figcaption>SH100　·　412 / 428 / 444　　反打，双手离开背心。</figcaption></figure>
+<figure><img src="contact110.webp" width="1152" height="216" alt="在同一张全景中重物下落，两人分别避开"><figcaption>SH110　·　445 / 470 / 495　　第一次着地在 475 帧。</figcaption></figure>
+</div>
+<p class="path">四排来自本片分镜联系表。完整工程用一条 24 fps 时间轴，16 个标记各绑定一台相机。16 份首中尾联系表、16 个分镜短片、16 张核对图和 720 张半精度 EXR 分镜归档。<code>shotlist.csv</code> 可按帧区间查回相机与原图。</p>
+<details><summary>取到工程后如何核验</summary><p>在 Blender 5.2.4 LTS 里关闭脚本自动执行，打开 <code>01_project/TheLastTangerine.blend</code>。核对米制、单位比例 1、1–720 帧。打开相机视图，先试 397 到 398，再试 411 到 412。应看到从手套切到钢丝，再回到两人。</p><p>两个角色各有 25 根控制骨。核对 04_render 下的逐帧图、08_preview 中的同帧图片和成片。线性 EXR 需要经过工程的 AgX 显示变换。工程说明、读回程序和剪辑重建方法随件提供。交付验收以客户审看后的反馈为准。</p></details>
+</section>
 </main>
 <footer><span>潮汐邮局　/　TidepostLab　·　AI 辅助原创动画</span><a href="#film">回放映机 ↑</a></footer>
 <script src="data.js"></script>
