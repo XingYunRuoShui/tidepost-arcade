@@ -2,6 +2,12 @@
 
 [打开作品页](https://xingyunruoshui.github.io/tidepost-arcade/)　·　[开电车](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)　·　[看一招四解](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/#113)　·　[送三封信](https://xingyunruoshui.github.io/tidepost-arcade/cape-post/)
 
+## 这一圈给谁 · 木偶短片
+
+[![日落时分，蛎鹬和绿头鸭各叼着一边救生圈站在木码头上](loop/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/loop/)
+
+两张嘴都不肯松。听见小鸟叫，绿头鸭往海上看了一眼。等蛎鹬也转过头，中间只留了两帧。[把两帧拨开看](https://xingyunruoshui.github.io/tidepost-arcade/loop/#pass)　·　[放映四十秒](loop/preview.mp4)
+
 ## 板凳侠 · 地宫闯关
 
 [![醒狮扛着红板凳，朝地宫门口冲去](bench/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/bench/)

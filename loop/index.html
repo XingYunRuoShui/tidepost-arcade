@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5e6c3">
+<title>这一圈给谁　·　木偶放映场</title>
+<style>
+*{box-sizing:border-box}
+:root{--sand:#f7eaca;--paper:#fcf3dd;--ink:#182e35;--ash:#555547;--sea:#146352;--red:#ab3220;--orange:#db4830;--thin:#988a69;--type:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;--ui:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;--mono:"Cascadia Mono",Consolas,monospace}
+html{color-scheme:light;background:#ebd6a9}
+body{margin:0;color:var(--ink);font:16px/1.55 var(--ui);background-color:var(--sand);background-image:radial-gradient(ellipse at center,#fff5e2a0,transparent 77%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 156 156' width='156' height='156'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.81' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23000' opacity='.105' filter='url(%23n)' d='M0 0h156v156H0z'/%3E%3C/svg%3E");min-height:100dvh}
+a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0}button:hover,a:hover{color:var(--red)}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #cd5018;outline-offset:4px}[hidden]{display:none!important}
+.wrap{width:min(1420px,94%);margin:auto;padding:20px 0 30px}
+header,footer,.line,.steps,.bar,.ends,.status,.credit,.way,.choice{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-top:4px solid;border-bottom:1px solid;padding:.66rem 0;font-family:var(--type);font-weight:700;letter-spacing:.18em}
+.brand{display:inline-flex;gap:11px;align-items:center}.flag{width:57px;vertical-align:middle}.code{font:600 12px/1.5 var(--mono);letter-spacing:.09em}
+header a{font:14px var(--ui);letter-spacing:.04em;border-bottom:0}
+.mast{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:clamp(16px,2.5vw,30px) 0;gap:1rem}
+h1{font:900 clamp(45px,6.05vw,91px)/1.1 var(--type);margin:0;text-align:center;letter-spacing:.026em;white-space:nowrap;color:#182e35;transform:rotate(-1.6deg)}
+h1 b{display:inline-block;color:var(--red);transform:rotate(6.5deg) scale(1.043);padding:0 .03em}
+h1 i{display:inline-block;font-style:normal;transform:translateY(-.09em) rotate(-6deg)}
+.mast>p{margin:0;font:600 16px/1.78 var(--type);letter-spacing:.1em}.mast>p:last-child{text-align:right}
+.mast em{display:block;color:var(--red);font:italic 16px Georgia,serif;letter-spacing:.07em}
+main{display:grid;grid-template-columns:minmax(0,2.66fr) minmax(300px,1fr);gap:clamp(20px,2.3vw,42px);align-items:start}
+.stage{background:#12272e;border:8px solid #12272e;position:relative;box-shadow:0 1px 0 2px #9a8967}
+.screen{display:block;aspect-ratio:16/9;position:relative;isolation:isolate;overflow:hidden}
+video,#plate,.loading{width:100%;height:100%;display:block;object-fit:cover}
+#plate{position:absolute;inset:0;touch-action:pan-y;cursor:ew-resize}
+.bar{min-height:42px;color:var(--sand);padding:7px 5px 0;gap:14px}
+.bar button{display:grid;place-items:center;flex-shrink:0;min-width:36px;height:32px;color:var(--paper);font:700 15px var(--ui)}
+.bar button:hover{color:#ffd15c}.bar .wide{width:auto}
+.bar output{font:13px var(--mono);letter-spacing:.03em;white-space:nowrap}
+#start{display:flex;position:absolute;gap:12px;align-items:center;bottom:6.2%;left:4.7%;padding:12px 22px;background:var(--sand);color:var(--ink);box-shadow:3px 3px 0 var(--ink);font:bold 20px var(--type);letter-spacing:.082em;transition:transform .2s}
+#start:hover{background:var(--paper);transform:translateY(-3px)}.round{border-radius:100%;background:var(--red);color:white;display:inline-grid;place-items:center;font:500 14px var(--ui);width:32px;height:32px;padding-left:2px}
+input[type=range]{cursor:pointer;appearance:none;display:block;width:100%;margin:0;min-width:20px;background:transparent;height:26px;touch-action:pan-y}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:linear-gradient(to right,#f37849 0 var(--at,0%),#798582 var(--at,0%) 100%)}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:15px;height:15px;margin-top:-5.5px;border-radius:50%;background:var(--paper);border:2px solid var(--orange)}
+input[type=range]::-moz-range-track{height:4px;background:#899895}input[type=range]::-moz-range-progress{height:4px;background:#f37849}input[type=range]::-moz-range-thumb{background:var(--paper);border:2px solid var(--orange)}
+#film{cursor:pointer}
+#stage:fullscreen{display:flex;flex-direction:column;align-items:stretch;justify-content:center;background:#12272e;border:none}
+#stage:fullscreen .screen{max-height:calc(100dvh - 50px);width:min(100vw,calc((100dvh - 50px)*16/9));margin:auto}
+#stage:fullscreen .bar{padding:0 1rem 10px}.bar #rate{min-width:43px}
+.loading{position:absolute;inset:0;color:var(--paper);background:var(--ink);display:grid;place-items:center;text-align:center;padding:1em}
+.line{padding:12px 0;color:var(--ash);font-size:13px;border-bottom:1px solid var(--thin)}
+.line strong{color:var(--ink);font-size:15px}.line .faint{font-family:var(--mono)}
+#cuts{display:grid;grid-template-columns:repeat(6,1fr);margin:10px 0 0;gap:2px}
+#cuts button{padding:.52em .17em;position:relative;text-align:left;font:600 14px var(--type);white-space:nowrap}
+#cuts button span{font:12px var(--mono);margin-right:4px;opacity:.73}#cuts [aria-current=true]{color:var(--red)}#cuts [aria-current=true] span{text-decoration:underline;text-decoration-thickness:2px}
+aside{position:relative}aside h2{font:800 clamp(24px,2.14vw,35px)/1.36 var(--type);margin:15px 0 11px}
+aside p{font:16px/1.8 var(--ui);margin:0 0 16px}
+.choice{gap:0;border:1px solid var(--ink);padding:3px}
+.choice button{font:bold 18px/1.5 var(--type);letter-spacing:.05em;flex:1 0 auto;padding:8px 5px}
+.choice [aria-pressed=true]{color:var(--paper);background:var(--ink)}
+.rightnote{font-size:14px;color:var(--ash);line-height:1.75}
+.woodcut{display:block;width:100%;max-height:205px;margin:6px 0 15px;overflow:visible}
+.poster{padding:2px 0 0}
+.poster h2{color:var(--red);letter-spacing:.03em}
+.ticket{position:relative;display:flex;background:var(--red);color:var(--paper);width:100%;align-items:center;gap:12px;text-align:left;justify-content:space-between;font:bold 19px/1 var(--type);padding:19px 20px;box-shadow:3px 3px 0 var(--ink)}
+.ticket:hover{color:var(--paper);background:#8f2117}.ticket span{font-size:26px}.ticket:after{content:"";height:100%;border-right:2px dashed #ffffff7d;position:absolute;right:58px}
+.tells{margin-top:15px;display:grid;grid-template-columns:1fr 1fr;gap:17px}
+.tells figure{margin:0;text-align:center}.tells canvas{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;border:1px solid var(--ink);background:#ddc89f}
+.tells figcaption{display:flex;justify-content:space-between;align-items:center;gap:5px;font:700 15px var(--type);margin:8px 0}
+.tells figcaption b{border:1px solid currentColor;font:600 13px var(--ui);color:var(--red);padding:2px 6px;transform:rotate(-3deg)}
+.tells figcaption .on{background:var(--sea);color:#fffdeb;border-color:var(--sea)}
+.numbers{margin:8px 0 0;color:var(--ash);font:12px/1.64 var(--mono);white-space:nowrap}
+.steps{margin:12px 0 10px;padding:11px 0;border-top:1px solid var(--thin);border-bottom:1px solid var(--thin)}
+.steps button{font:700 16px var(--type);min-height:32px}.steps output{font:bold 24px var(--mono);color:var(--red)}
+.way{gap:6px;align-items:stretch}
+.way button{font:600 14px var(--ui);padding:8px 3px;border-bottom:3px solid var(--thin);flex:1}
+.way button[data-current="1"]{color:var(--red);border-color:var(--red)}
+#when{font:700 18px/1.63 var(--type);margin:12px 0 10px;min-height:3.3em}
+.who{margin:15px 1px 8px;display:grid;grid-template-columns:1fr 1fr;gap:9px 10px;align-items:center}.who button{min-height:38px;border:1px solid var(--ink);font:600 15px var(--ui)}
+.who button.chosen{background:var(--sea);border-color:var(--sea);color:white}#answer{min-height:3.7em;color:var(--red);font:600 15px/1.65 var(--ui)}
+#answer button{text-decoration:underline}.credit{font:13px var(--ui);letter-spacing:.08em;padding-top:18px;align-items:baseline}
+footer{margin-top:24px;border-top:3px double;padding-top:17px;color:var(--ash);font:13px/1.7 var(--ui);align-items:flex-start}footer p{margin:0;max-width:70%}footer a{white-space:nowrap}
+@media(max-width:1120px){main{grid-template-columns:minmax(0,1fr) 294px;gap:23px}#cuts{grid-template-columns:repeat(4,1fr)}.woodcut{max-height:156px}.mast>p{font-size:14px}aside p{font-size:15px}.wrap{width:95%}}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr);gap:19px}.wrap{width:92%;padding-top:12px}.mast{grid-template-columns:1fr auto;gap:10px}.mast>p:first-child{display:none}.mast em{font-size:14px}h1{text-align:left}.poster .woodcut{width:40%;float:right;margin:21px 0 0 20px}.ticket{max-width:56%}.stage{border-width:5px}.mast>p{font-size:13px}.tells{margin-top:14px}.tells canvas{max-height:120px}.tells figcaption{font-size:17px}.tells .numbers{font-size:14px}#answer,#when{min-height:auto}#cuts{grid-template-columns:repeat(6,1fr)}#cuts button{font-size:13px}#inspect:not([hidden])+#menu{display:none}aside:has(#inspect:not([hidden])){margin-top:0}header{letter-spacing:.075em}.code{font-size:11px}.line{gap:6px}.steps{margin:7px 0;padding:5px 0}}
+@media(max-width:600px){.mast{grid-template-columns:1fr;padding:18px 0 15px}.mast>p:last-child{display:none}h1{text-align:center;font-size:13vw}header .code{display:none}header a{font-size:13px}.brand{font-size:14px}.flag{width:43px}.bar{gap:6px;padding:5px 0 0;min-height:37px}.bar button{min-width:31px;font-size:14px}.bar output{font-size:11px}.bar #rate{min-width:34px;font-size:13px}#start{padding:8px 12px;font-size:15px;gap:7px}.round{width:23px;height:23px;font-size:11px}.line{font-size:12px}.line .faint{display:none}.line strong{font-size:13px}#cuts{grid-template-columns:repeat(3,1fr);margin-top:5px}#cuts button{font-size:13px;padding:6px 0}#cuts button span{font-size:11px}main{gap:12px}.choice button{font-size:16px;padding:6px 3px}.poster .woodcut{width:39%;margin:20px 0 4px 12px}.poster h2{font-size:23px}.ticket{max-width:100%;font-size:17px;padding:12px 18px}.tells .numbers{font-size:11px}.tells{gap:14px}.tells figcaption{font-size:15px;margin-top:5px}.tells canvas{max-height:92px}.tells figcaption b{font-size:12px}#when{font-size:16px}.rightnote{font-size:13px}.credit{font-size:12px}footer{display:block;font-size:12px}footer p{max-width:none;margin-bottom:8px}}
+</style></head>
+<body><div class="wrap">
+<header>
+<span class="brand"><svg viewBox="0 0 74 29" class="flag" aria-hidden="true"><path d="M0 1H73L52 14L73 27H0Z" fill="#ab3220"/><path d="M3 3H67L49 14.2L67 25H3Z" fill="none" stroke="#f7eaca"/><circle cx="22" cy="14" r="7.3" stroke="#f7eaca" stroke-width="3.5" fill="none"/><path d="m15 7 15 15M15 22 30 7" stroke="#ab3220" stroke-width="2"/></svg>木偶放映场</span>
+<span class="code">T I D E P O S T　 /　 C I N E M A</span>
+<a href="../">返回作品目录 ↗</a></header>
+<div class="mast"><p>独幕海港小戏<em>Where the Ring Goes</em></p><h1>这<i>一</i><b>圈</b>给谁</h1><p>三只鸟　十二个镜头<em>40 s · 24 fps · silent</em></p></div>
+<main>
+<section aria-label="放映画面">
+<div id="stage" class="stage"><div class="screen">
+<video id="film" playsinline preload="metadata" src="preview.mp4" poster="cover.webp" muted aria-label="这是一部四十秒的无声木偶动画"></video>
+<canvas id="plate" width="960" height="540" hidden aria-label="第七镜的原始画格，可左右拖动"></canvas>
+<button id="start"><span class="round">▶</span>开场</button>
+<div id="loading" class="loading" hidden>正在取出第七镜的画格…</div></div>
+<div class="bar">
+<button id="play" aria-label="播放" title="播放或暂停">▶</button>
+<output id="cur">0:00</output>
+<input type="range" id="scrub" min="1" max="960" step="1" value="1" aria-label="拖动到一帧">
+<output id="end">0:40</output>
+<button id="rate" title="切换播放速度">1×</button>
+<button id="full" title="全屏" aria-label="切换全屏"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 9V3H9M15 3H22V9M22 15V21H15M9 21H2V15"/></svg></button>
+</div></div>
+<div class="line"><strong id="current">01　滚来的红圈</strong><span id="counter" class="faint">F0001　/　0960</span><span id="hint">选镜头，或按空格开场</span></div>
+<div id="cuts" aria-label="十二个镜头"></div>
+</section>
+<aside>
+<div class="choice"><button id="show" aria-pressed="true">放映全片</button><button id="detail" aria-pressed="false">两帧交接</button></div>
+<div id="poster" class="poster">
+<svg class="woodcut" viewBox="0 0 356 175" role="img" aria-label="蛎鹬、绿头鸭和浪上的救生圈">
+<defs><pattern id="hatch" width="6" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-22)"><path d="M0 1H6" stroke="#182e35" stroke-width=".9"/></pattern></defs>
+<g fill="#182e35"><path d="M5 120Q64 117 48 69Q43 38 59 33L47 21L66 29L58 16L77 29Q102 30 107 58Q104 76 83 78Q111 118 78 132Q35 143 5 120Z"/><path d="M101 51 174 78 103 61Z" fill="#b3301c"/><path d="M106 65 165 85 102 69Z" fill="#c1452a"/><circle fill="#d54a2b" cx="87" cy="47" r="11"/><circle fill="#f7eaca" cx="87" cy="47" r="7.2"/><circle cx="89" cy="48" r="4.5"/><path d="M12 112Q63 74 73 97Q57 127 12 112Z" fill="#f7eaca"/><path d="M10 108Q43 99 64 77Q64 113 10 108Z" fill="url(#hatch)"/></g>
+<g fill="#146352"><path d="M350 123Q310 92 300 96Q282 88 297 66Q304 34 285 31L287 17L274 29L271 19L264 30Q238 33 238 64Q244 82 264 81Q231 98 249 127Q318 150 350 123Z"/><path fill="#bf4423" d="M242 56Q201 78 186 76Q206 91 243 68Z"/><path fill="#182e35" d="M245 72Q219 88 193 84Q216 95 245 76Z"/><path fill="#f7eaca" d="M256 81 289 76 287 85 251 88Z"/><circle fill="#f7eaca" cx="255" cy="52" r="10"/><circle fill="#182e35" cx="253" cy="53" r="6"/><path fill="url(#hatch)" d="M345 114Q288 76 273 100Q296 139 345 114Z"/></g>
+<ellipse cx="180" cy="111" rx="68" ry="24" fill="none" stroke="#b63521" stroke-width="18"/>
+<path d="M145 91 151 109M218 91 211 110M145 125 140 141M216 125 221 141" stroke="#f7eaca" stroke-width="18"/>
+<path d="M0 139Q20 125 40 139T80 139T120 139T160 139T200 139T240 139T280 139T320 139T360 139M10 150Q30 134 50 150T90 150T130 150T170 150T210 150T250 150T290 150T330 150M68 162Q88 148 108 162T148 162T188 162T228 162T268 162T308 162" stroke="#146352" stroke-width="3" fill="none"/></svg>
+<h2>谁先松的嘴？</h2>
+<p>左边嗓子尖，右边力气大。礁石上传来一声小小的“嘎”。</p>
+<div class="who"><button id="voteLeft">左边 · 蛎鹬</button><button id="voteRight">右边 · 绿头鸭</button></div>
+<div id="answer" role="status">先看一遍再猜。看准了，试试把第七镜拨慢。</div>
+<button id="openPass" class="ticket">翻到交接那两帧<span>→</span></button>
+</div>
+<div id="inspect" hidden>
+<div class="steps"><button id="prev">← 前一帧</button><output id="frame">F0548</output><button id="next">后一帧 →</button></div>
+<div class="tells">
+<figure><canvas id="beak0" width="320" height="160"></canvas><figcaption>蛎鹬 <b id="state0">—</b></figcaption><div class="numbers" id="number0"></div></figure>
+<figure><canvas id="beak1" width="320" height="160"></canvas><figcaption>绿头鸭 <b id="state1">—</b></figcaption><div class="numbers" id="number1"></div></figure>
+</div>
+<div class="way"><button data-f="520">先松嘴</button><button data-f="548">接回来</button><button data-f="562">换左边</button></div>
+<div id="when" aria-live="polite"></div>
+<p class="rightnote">小窗跟着两张嘴走。上下两行是喙到圈面的距离，单位为毫米。两边都贴到 1.5 毫米内，才算叼住。拖画面或按方向键，可以一帧帧看。</p>
+<button id="slow" class="ticket">从这镜开头慢放<span>↻</span></button>
+</div>
+<div class="credit"><span>Blender 5.2.4 LTS</span><span>木偶动画</span></div>
+</aside></main>
+<footer><p>三套骨架，每只鸟二十根骨头。水花和木偶都按帧编排。第七镜取自同一场景的 72 张渲染图，距离按细分后的喙顶点与理想圆环面估算。负数表示轻微进入圈面。<br>短片为静音版，TidepostLab 借助 AI 原创制作。</p><a href="../">再看一件作品 ↗</a></footer></div>
+<script src="beat.js"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),num=(n,k=4)=>String(n).padStart(k,'0'),clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+const film=$('film'),plate=$('plate'),ctx=plate.getContext('2d'),drag=$('scrub'),full=$('stage');
+const sheets=Array.from({length:6},(_,i)=>'reel'+i+'.webp'),pictures=[];
+let inspect=false,frame=548,last=1,near=0,clock=0,roll=0,pending=0,useSpeed=1,zoomSpeed=.25;
+const cuts=shots.map(([tag,a,b,name],i)=>{
+ const button=document.createElement('button');
+ button.innerHTML='<span>'+num(i+1,2)+'</span>'+name;
+ button.onclick=()=>{jump(a);run()};
+ button.title='第 '+a+' 至 '+b+' 帧';$('cuts').append(button);return button
+});
+function fetchSheet(n){
+ if(!pictures[n]){
+  let image=new Image();
+  pictures[n]=new Promise((resolve,reject)=>{image.onload=()=>resolve(image);image.onerror=()=>{pictures[n]=null;reject(new Error('image'))};image.src=sheets[n]})
+ }
+ return pictures[n]
+}
+function icon(playing){
+ $('play').textContent=playing?'Ⅱ':'▶';$('play').ariaLabel=playing?'暂停':'播放';
+ $('rate').textContent=(inspect?zoomSpeed:useSpeed)+'×'
+}
+function count(f){
+ const a=inspect?505:1,b=inspect?576:960;
+ drag.value=f;drag.style.setProperty('--at',((f-a)*100/(b-a))+'%');
+ $('cur').textContent=inspect?'F'+f:'0:'+num(f==960&&film.ended?40:Math.floor((f-1)/24),2);
+ $('end').textContent=inspect?'576':'0:40';
+ $('counter').textContent='F'+num(f)+'　/　0960';
+ const k=shots.findIndex(t=>t[1]<=f&&t[2]>=f);
+ if(k>=0&&near!==k+1){
+  near=k+1;$('current').textContent=num(near,2)+'　'+shots[k][3];
+  cuts.forEach((b,j)=>b.setAttribute('aria-current',String(k===j)))
+ }
+}
+function note(f){
+ if(f<=506)return '两只还在往各自那边拽。绿头鸭先听到了声音。';
+ if(f<545)return '绿头鸭先松了嘴。看左边，蛎鹬一直在替它托着圈。';
+ if(f<=547)return '绿头鸭凑回来了。离咬稳还差'+(548-f)+'帧。';
+ if(f===548)return '第一帧。绿头鸭接住了。蛎鹬还没松嘴。';
+ if(f===549)return '第二帧。再往前拨一格，左边就松了。';
+ if(f<=553)return '蛎鹬松嘴。刚才两只一起叼了 1/12 秒。';
+ return '现在换蛎鹬往海上看。绿头鸭牢牢咬住另一头。'
+}
+async function detail(f){
+ if(!inspect)return;
+ frame=clamp(f|0,505,576);const n=frame-505,index=Math.floor(n/12),k=n%12,expected=++pending;
+ count(frame);$('frame').textContent='F'+num(frame);$('when').textContent=note(frame);
+ const row=takeSeven[n];
+ for(const el of document.querySelectorAll('[data-f]')){
+  el.dataset.current=String(+(Number(el.dataset.f)===(frame<548?520:frame<550?548:562)))
+ }
+ const spinner=setTimeout(()=>{if(expected===pending)$('loading').hidden=false},100);
+ try{
+  const image=await fetchSheet(index);
+  if(!inspect||expected!==pending)return;
+  ctx.drawImage(image,(k%4)*960,Math.floor(k/4)*540,960,540,0,0,960,540);
+  for(let b=0;b<2;b++){
+   const p=b*5+1,grip=row[p]===1;
+   const a=clamp(960*row[p+3]-108,0,744),v=clamp(540*row[p+4]-54,0,432);
+   const box=$('beak'+b).getContext('2d');box.imageSmoothingQuality='high';box.drawImage(plate,a,v,216,108,0,0,320,160);
+   const e=$('state'+b);e.textContent=grip?'叼住':'松开';e.classList.toggle('on',grip);
+   $('number'+b).innerHTML='上喙 '+row[p+1].toFixed(2)+' mm<br>下喙 '+row[p+2].toFixed(2)+' mm'
+  }
+  $('loading').hidden=true;
+  const pre=index+(roll||frame<548?1:-1);
+  if(pre>=0&&pre<6)fetchSheet(pre).catch(()=>{});
+ }catch(error){if(inspect&&expected===pending){stop();$('loading').textContent='画格没有加载成功。请重拨一帧再试。';$('loading').hidden=false}}
+ finally{clearTimeout(spinner)}
+}
+function updateFilm(){
+ if(inspect)return;
+ const f=clamp(Math.floor(film.currentTime*24+.00005)+1,1,960);
+ if(f!==last||film.ended){last=f;count(f)}
+ if(!film.paused&&!film.ended)clock=requestAnimationFrame(updateFilm)
+}
+function jump(n){
+ const i=clamp(n,1,960);last=i;$('start').hidden=true;count(i);
+ const set=()=>{film.currentTime=(i-.78)/24};
+ if(film.readyState>=1)set();else film.addEventListener('loadedmetadata',set,{once:true});
+}
+function stop(){
+ clearInterval(roll);roll=0;cancelAnimationFrame(clock);if(!film.paused)film.pause();icon(false)
+}
+function run(){
+ if(inspect){
+  if(roll)return;
+  if(frame===576)detail(505);
+  roll=setInterval(()=>{if(frame>=576){stop();return}detail(frame+1)},1000/(24*zoomSpeed));icon(true);return
+ }
+ if(film.ended)film.currentTime=0;
+ film.playbackRate=useSpeed;film.play().then(()=>{$('start').hidden=true}).catch(()=>{if(!inspect){$('start').hidden=false;icon(false)}})
+}
+function toggle(){
+ if(inspect?!!roll:!film.paused)stop();else run()
+}
+film.onplay=()=>{if(!inspect){cancelAnimationFrame(clock);icon(true);updateFilm()}};
+film.onpause=()=>{if(!inspect){cancelAnimationFrame(clock);icon(false);updateFilm()}};
+film.onended=()=>{if(!inspect){count(960);$('start').hidden=false;$('start').innerHTML='<span class="round">▶</span>再看一遍'}};
+film.onerror=()=>{$('hint').textContent='影片暂时没载入，可先拨第七镜'};
+function switchView(isDetail,numFrame=548,save=true){
+ stop();pending++;inspect=isDetail;near=0;$('loading').hidden=true;
+ $('loading').textContent='正在取出第七镜的画格…';
+ for(const el of [film,$('poster'),$('cuts')])el.hidden=inspect;
+ for(const el of [plate,$('inspect')])el.hidden=!inspect;
+ $('start').hidden=inspect||last>1;
+ $('show').setAttribute('aria-pressed',String(!inspect));$('detail').setAttribute('aria-pressed',String(inspect));
+ drag.min=inspect?'505':'1';drag.max=inspect?'576':'960';$('hint').textContent=inspect?'左右拖动，或按 ← →':'选镜头，或按空格开场';
+ if(inspect)detail(numFrame);else count(last);
+ icon(false);
+ if(save){try{history.replaceState(null,'',inspect?'#pass':'#film')}catch(_){}}
+}
+function step(n){
+ stop();if(inspect)detail(frame+n);else jump(last+n)
+}
+function choose(duck){
+ $('voteLeft').classList.toggle('chosen',!duck);$('voteRight').classList.toggle('chosen',duck);
+ $('answer').innerHTML=(duck?'猜中了。':'再看右边。')+'绿头鸭先往海上看。<button id="reveal">从松嘴前一帧开始看 ↗</button>';
+ $('reveal').onclick=()=>{switchView(true,506);run()}
+}
+$('voteLeft').onclick=()=>choose(false);$('voteRight').onclick=()=>choose(true);
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+$('show').onclick=()=>{if(inspect)switchView(false);if(film.paused)run()};
+$('detail').onclick=$('openPass').onclick=()=>switchView(true);
+$('slow').onclick=()=>{stop();zoomSpeed=.25;detail(505);run()};
+$('play').onclick=$('start').onclick=film.onclick=toggle;
+$('rate').onclick=()=>{
+ const seq=[.25,.5,1],advance=r=>seq[(seq.indexOf(r)+1)%seq.length];
+ if(inspect){const was=!!roll;stop();zoomSpeed=advance(zoomSpeed);if(was)run()}
+ else{useSpeed=advance(useSpeed);film.playbackRate=useSpeed}
+ icon(inspect?!!roll:!film.paused)
+};
+$('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if(full.requestFullscreen)await full.requestFullscreen();else if(film.webkitEnterFullscreen&&!inspect)film.webkitEnterFullscreen()}catch(_){$('hint').textContent='此处无法全屏，可另开窗口查看'}};
+drag.oninput=()=>{const v=+drag.value;stop();if(inspect)detail(v);else jump(v)};
+for(const el of document.querySelectorAll('[data-f]'))el.onclick=()=>{stop();detail(+el.dataset.f)};
+let start=null;
+plate.onpointerdown=event=>{
+ stop();plate.setPointerCapture(event.pointerId);start={x:event.clientX,at:frame}
+};
+plate.onpointermove=event=>{
+ if(!start)return;
+ const f=clamp(Math.round(start.at+(event.clientX-start.x)*72/plate.getBoundingClientRect().width),505,576);
+ if(frame!==f)detail(f)
+};
+plate.onpointerup=plate.onpointercancel=plate.onlostpointercapture=()=>{start=null};
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step((e.key==='ArrowLeft'?-1:1)*(e.shiftKey?5:1))}
+ if(e.code==='Space'&&!['BUTTON','A'].includes(e.target.tagName)){e.preventDefault();toggle()}
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+function byRoute(){const route=location.hash.slice(1);switchView(/^pass|^5[0-7][0-9]$/.test(route),Number(route)||548,false)}
+window.onhashchange=byRoute;byRoute();
+</script></body></html>
