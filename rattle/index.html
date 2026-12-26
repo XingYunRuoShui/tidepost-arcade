@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双响车站 · 第几块没倒？</title>
+<style>
+:root{--ink:#112f30;--pine:#004b46;--red:#aa411e;--sun:#ffc45c;--cream:#faf2dc;--paper:#f0ebdb;--line:#c5c1a8;--mono:ui-monospace,"Cascadia Code",Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:12px}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.68 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+h1,h2,h3,p,figure{margin:0}button,select{color:inherit;font:inherit;font-size:.95rem;cursor:pointer}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:5px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f3a833;outline-offset:3px}
+header,section,footer{max-width:1230px;padding:0 34px;margin:auto}
+header,nav,.switch,.between,.row,.serial,.pager{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding-block:19px;border-bottom:1px solid var(--line);font-weight:700}nav{gap:24px;font-size:.91rem}.brand{display:flex;gap:12px;align-items:center;font-weight:800;letter-spacing:.14em}.logo{background:var(--pine);width:44px;height:29px;padding:5px;display:inline-flex;gap:6px;transform:skew(-14deg);justify-content:center}.logo i{height:19px;width:9px;display:block;background:var(--sun)}.logo i:last-child{background:#ec825a}
+section{padding-top:68px}.hero{display:grid;grid-template-columns: .77fr 1.23fr;align-items:center;gap:38px;padding-top:44px}.hero .left{padding:8px 0 14px}
+h1,h2,h3{font-family:"Songti SC","Noto Serif SC",STSong,serif;line-height:1.19}h1{font-size:clamp(3.1rem,6.2vw,5.7rem);letter-spacing:.025em;margin:16px 0 18px}h2{font-size:clamp(1.9rem,3.6vw,3.05rem);margin:7px 0 14px}h3{font-size:1.44rem;margin-bottom:8px}
+em,.smallcap{font:600 .8rem/1.6 var(--mono);text-transform:uppercase;letter-spacing:.105em;color:var(--red)}.subtitle{font:700 1.18rem/1.55 "Songti SC",serif;margin-bottom:9px}.hero p{max-width:25em}.ticket{display:inline-block;color:white;background:var(--pine);padding:12px 27px;margin-top:23px;border-radius:2px}.ticket:hover{background:var(--ink)}video,img{width:100%;display:block;aspect-ratio:3/2;object-fit:cover;background:#153e3d}figcaption,.note,.micro{font-size:.86rem;line-height:1.6;color:#4b6159}.serial{padding-top:10px;gap:6px;flex-wrap:wrap}.serial b,output,.digit,td{font-family:var(--mono);font-variant-numeric:tabular-nums}.between{align-items:end;flex-wrap:wrap;margin-bottom:17px}.between p{max-width:31em}
+.board{background:#0d302f;color:var(--cream);padding:18px;border-radius:4px;box-shadow:inset 0 0 0 2px #12453d,0 4px 0 #001b1b}.switch{flex-wrap:wrap;justify-content:flex-start;gap:6px}.switch button,.pager button,.chips button,select{border:1px solid #afa992;background:transparent;padding:7px 14px;border-radius:2px;line-height:1.6}.board button,.board select{background:#143e3b;color:#fff5d9;border:1px solid #5c7d70}.switch button[aria-pressed=true],.board .primary{background:var(--sun);color:#092c2b;border-color:var(--sun);font-weight:700}button:hover{filter:brightness(1.23)}.board .switch{padding-bottom:14px;border-bottom:1px solid #507468}.system{display:grid;grid-template-columns:minmax(0,1fr) 289px;align-items:center;padding-top:12px;gap:18px}.diagram{min-width:0}#layout{display:block;width:100%;background-size:24px 24px;background-image:linear-gradient(#75b6a611 1px,transparent 1px),linear-gradient(90deg,#75b6a611 1px,transparent 1px);touch-action:pan-y}.board .micro{color:#bdd2c4}.mapkey{display:flex;gap:8px;align-items:center;margin-top:7px;flex-wrap:wrap}.mapkey i{height:10px;width:10px;display:inline-block;background:#64837a}.mapkey i:nth-of-type(2){background:#55e5b4}.mapkey i:nth-of-type(3){background:#ff8960}.mapkey i:last-of-type{background:var(--sun);border-radius:50%}
+.panel{padding:14px 16px;background:#061f20;border-radius:2px}.big{font:700 3rem/1.2 var(--mono);color:var(--sun)}.split{display:flex;align-items:center;justify-content:space-between;gap:8px}.pitches{border-block:1px solid #385b54;margin-block:9px;padding-block:10px;display:grid;gap:3px}.panel .digit{font-size:1.09rem;text-align:right}.west{color:#60e7b0}.east{color:#ff9672}.panel select{max-width:128px;padding:5px 12px}.graph{width:100%;display:block;margin-top:12px}.chips{display:flex;gap:6px;flex-wrap:wrap}.chips button{font:600 .84rem/1.35 var(--mono);padding:6px 9px}.board .chips button[aria-pressed=true]{border-color:var(--sun);color:var(--sun)}.pager{padding-top:16px;gap:8px}.pager input,.rub input{width:100%;accent-color:var(--sun);cursor:pointer;margin:0;min-height:29px}.pager button{min-width:42px;white-space:nowrap}.pager output{white-space:nowrap}.bulletin{background:#e5dbc2;border-left:5px solid #c56a36;display:grid;grid-template-columns:115px 1fr;gap:10px;padding:18px 20px;margin-top:15px;align-items:start}.bulletin b{color:#893714}.bulletin p{max-width:68ch}
+.dual{display:grid;grid-template-columns:1.28fr .72fr;gap:28px;align-items:center}.compare{position:relative;overflow:hidden;isolation:isolate}.compare .after,.compare .line,.compare .flag{position:absolute;inset:0}.compare .after{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}.compare .line{width:2px;background:#ffe39a;left:var(--pos);pointer-events:none}.flag{z-index:2;display:flex;justify-content:space-between;padding:10px;pointer-events:none;align-items:start}.flag span,.stamp{background:#0d302f;color:#fff5d9;font-size:.8rem;padding:3px 9px}.flag span:last-child{background:#863b20}.rub{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;margin-top:9px;font-size:.9rem}.rub input{accent-color:var(--pine)}.duoNotes{display:grid;gap:24px}.duoNotes p{font-size:.97rem}#compareTabs button[aria-pressed=true],.photoTabs button[aria-pressed=true]{color:white;background:var(--pine);border-color:var(--pine)}.photoTabs{display:grid;gap:0;margin-top:20px}.photoTabs button{display:flex;gap:14px;align-items:center;text-align:left;border:0;border-top:1px solid var(--line);background:transparent;padding:13px 14px}.photoTabs button span{font:500 .88rem var(--mono)}.photoTabs button:last-child{border-bottom:1px solid var(--line)}
+.book{display:grid;grid-template-columns:.78fr 1.22fr;gap:34px}.book p{max-width:31em}.paper{overflow:auto}table{border-collapse:collapse;width:100%;text-align:right;font-size:.95rem;white-space:nowrap}td,th{border-bottom:1px solid var(--line);padding:11px 12px}th:first-child,td:first-child{text-align:left;font-family:inherit}thead th{background:var(--pine);color:white}.paper .note{margin-top:12px}footer{padding-block:32px;margin-top:60px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:28px;align-items:start}footer p{max-width:56em}
+@media(max-width:900px){.hero{grid-template-columns:1fr 1.15fr;gap:16px}.system{grid-template-columns:1fr}.panel{display:grid;grid-template-columns:1fr 1fr;gap:18px}.book,.dual{grid-template-columns:1fr 1.1fr}.book{grid-template-columns:1fr}.duoNotes{gap:12px}.photoTabs button{padding:8px 12px}.hero .left{padding:0}header,section,footer{padding-inline:21px}}
+@media(max-width:680px){body{font-size:15px}header,section,footer{padding-inline:15px}header{padding-block:12px}nav{gap:14px;font-size:13px}.brand{letter-spacing:.02em;gap:8px}.logo{width:27px;gap:3px;height:22px}.logo i{height:12px;width:5px}nav a:last-child{display:none}section{padding-top:44px}.hero,.dual,.book{grid-template-columns:1fr;gap:20px}.hero{padding-top:30px}.hero p{max-width:none}.ticket{padding:8px 16px;margin-top:12px}h1{font-size:3.46rem;margin-block:9px}.board{padding:9px}.board .switch{gap:5px;padding-bottom:9px}.switch button{font-size:.86rem;padding:6px 9px}.system{gap:10px}.panel{padding:10px 9px;gap:9px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.panel .digit{font-size:.88rem}.big{font-size:2.15rem}.panel .micro{font-size:.73rem}.panel select{padding:3px;max-width:89px;font-size:.88rem}.panel .split{gap:4px}.mapkey{font-size:.72rem}.board .chips{gap:4px}.chips button{padding:5px 6px}.pager{flex-wrap:wrap;gap:6px;padding-top:11px}.pager output{margin-left:auto}.pager input{order:-1;width:100%;flex:0 0 100%}.pager button{padding:6px 12px}.bulletin{grid-template-columns:1fr;gap:3px;padding:12px 14px}.dual .duoNotes{grid-template-columns:1fr 1fr;gap:15px}.dual h3{font-size:1.18rem}.duoNotes p{font-size:.91rem}.between{gap:10px}td,th{font-size:.8rem;padding:8px 6px}footer{display:block;margin-top:35px}.photoTabs{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}.photoTabs button,.photoTabs button:last-child{border:1px solid #afa992;gap:6px;font-size:.83rem;padding:7px}.photoTabs button span{font-size:.79rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header id="top"><a class="brand" href="#top"><span class="logo" aria-hidden="true"><i></i><i></i></span>双响车站</a><nav><a href="#timetable">调度台</a><a href="#compare">看断点</a><a href="#photos">底片</a><a href="#readings">实测表</a></nav></header>
+<main>
+<section class="hero">
+<div class="left"><em>Tidepost Lab　/　87 pieces</em><h1>双响车站</h1><p class="subtitle">末班车开了，两边的信号却没动。</p><p>一列小电车推倒白牌。到了站前，宽牌把力分给两条弯道。西边少了一块，东边一块也没少。到底卡在哪儿？</p><a class="ticket" href="#timetable">去调度台查一查　↓</a></div>
+<figure><video id="film" src="preview.mp4" controls playsinline muted preload="metadata" aria-label="双响车站正常行车的七秒无声动画"></video><figcaption class="serial"><span>原件动画　·　全程无声</span><b>07 SEC　/　24 FPS</b></figcaption></figure>
+</section>
+<section id="timetable">
+<div class="between"><div><em>01　/　Signal desk</em><h2>第几块没倒？</h2></div><p class="note">选一次试车，按播放或拖动下方的时间尺。点轨道上的牌或用下拉框选编号，看它在 168 帧里的倾角。</p></div>
+<div class="board">
+<div class="switch" id="modes" aria-label="试车记录"><button data-id="broken">两路故障</button><button data-id="west">仅西路缺位</button><button data-id="east">仅东路锁定</button><button data-id="repaired">修复后复算</button><button data-id="cache">原件缓存</button></div>
+<div class="system">
+<div class="diagram"><svg id="layout" viewBox="0 0 800 500" role="img" aria-label="从左向右，西路在上、东路在下。点选任意骨牌检查实测倾角"></svg>
+<div class="mapkey micro"><i></i> 未达 35° <i></i> 西路已过 <i></i> 东路已过 <i></i> 所选骨牌　·　按起始中心绘制</div></div>
+<div class="panel">
+<div>
+<div class="split"><span class="micro">已跨过 35°</span><span><b class="big" id="total">47</b> / 87</span></div>
+<div class="pitches">
+<div class="split"><span class="micro">电车推程</span><span class="digit" id="push"></span></div>
+<div class="split"><span class="micro">白牌＋分岔</span><span class="digit" id="trunk"></span></div>
+<div class="split west"><span>西路</span><span class="digit" id="west"></span></div>
+<div class="split east"><span>东路</span><span class="digit" id="east"></span></div>
+</div>
+<div class="micro">摆锤实时偏角</div><div class="split"><span class="digit west" id="westAngle"></span><span class="digit east" id="eastAngle"></span></div>
+</div>
+<div>
+<div class="split"><select id="pick" aria-label="选择骨牌"></select><strong class="digit" id="angle"></strong></div>
+<svg class="graph" viewBox="0 0 260 116" role="img" aria-label="所选牌的逐帧倾角。橙色虚线代表三十五度"><path d="M5 5V106H255" stroke="#57706c" fill="none"/><path d="M5 71H255" stroke="#ef996e" stroke-dasharray="3 4"/><text x="9" y="67" font-size="11" fill="#ef996e">35°</text><polyline stroke="#fdd177" fill="none" stroke-width="2" id="curve"/><path id="cursor" d="" stroke="#a6d0c0"/><circle id="head" r="4.5" fill="#fff"/></svg>
+<div id="reach" class="micro"></div><div id="peak" class="micro"></div>
+<div class="chips" id="quick" style="margin-top:9px"><button>W16</button><button>E22</button><button>E23</button></div>
+</div>
+</div></div>
+<div class="pager"><button id="play" class="primary">▶ 播放</button><button id="prev" aria-label="前一帧">−</button><input id="frame" type="range" min="1" max="168" value="88" step="1" aria-label="试车帧号"><button id="next" aria-label="后一帧">＋</button><output id="time" for="frame">F088 / 168</output><button id="restart">回起点</button></div>
+</div>
+<div class="bulletin"><b id="title"></b><p id="explain"></p></div>
+</section>
+<section id="compare">
+<div class="between"><div><em>02　/　Side by side</em><h2>同一个机位，再走一遍</h2></div><div class="switch" id="compareTabs"><button data-id="near" aria-pressed="true">F088　看弯道</button><button data-id="far" aria-pressed="false">F138　看全局</button></div></div>
+<div class="dual"><div>
+<div class="compare" id="pair" style="--pos:51%"><img id="bad" alt="两路故障的试车画面"><img id="good" class="after" alt="原件同一帧画面"><div class="line"></div><div class="flag"><span>原件</span><span>练习件</span></div></div>
+<label class="rub">看故障<input type="range" id="wipe" min="0" max="100" value="51" aria-label="两张照片的分界线">看原件</label>
+</div>
+<div class="duoNotes"><div><h3>西路空了一格</h3><p>W15 已经倒下。原本应在转弯处的 W16 被挪到了备用线上。它离开了前一块能碰到的地方，后面 22 块也跟着歇了工。</p></div>
+<div><h3>东路还差 0.25°</h3><p>E22 最多倾了 34.7512°。再看下一块，E23 连一点角度都没变。它被锁成了动画控制，挡住了前一块。只看第一张没倒的牌，容易修错地方。</p></div></div>
+</div></section>
+<section id="photos" class="book">
+<div><em>03　/　Contact sheet</em><h2>木箱里的车站</h2><p class="note">切到站房看钟楼，再从低处看两条线路怎样接上。彩色信号臂与钟下的摆锤一起转动。</p><div id="stills" class="photoTabs"></div></div>
+<figure><img id="print" alt="站前分岔"><figcaption class="serial"><span id="caption"></span><b id="cam"></b></figcaption></figure>
+</section>
+<section class="book" id="readings">
+<div><em>04　/　Log book</em><h2>修好后，两端同帧。</h2><p>移回西路的牌，放开东路的锁。另存修复件、重开并顺算，两枚摆锤都在第 106 帧越过 12°。原件则相差一帧。</p><p style="margin-top:13px" class="note">每次都从第 1 帧开始取样。比较每张牌和摆锤的局部竖轴与世界竖直方向。角度会回落，记分用首次过线时间。</p></div>
+<div class="paper"><table><thead><tr><th>试车记录</th><th>倾倒数</th><th>西端 12°</th><th>东端 12°</th></tr></thead><tbody id="log"></tbody></table><p class="note">“—” 表示这次试车未达阈值。七秒影片与照片由原生工程渲染，调度台读取各次试车记录，符号显示起始位置和累计状态。摆锤读数表示偏转角，不测发声。</p></div>
+</section>
+</main>
+<footer><p class="note">TidepostLab　·　Blender 5.2.4 LTS　·　原生刚体与铰链<br>93 个刚体，1 个启动输入，6 个绑定镜头。AI 辅助原创建模、布光和解算记录。此页只展示作品与试验结果。</p><a href="#top">回到车站 ↑</a></footer>
+<script src="events.js"></script>
+<script>
+const inline=null;
+const $=id=>document.getElementById(id),src=key=>inline ? inline[key] : key+'.webp';
+const film=$('film');film.poster=src('Junction');
+const options=Array.from($('modes').children),fmt=n=>n==null?'—':'F'+String(n).padStart(3,'0');
+const reason={
+ broken:['两端都停了','两条路上一共只有 47 张跨过 35°。点 E22 再点 E23，前一张接近阈值，紧邻的一张纹丝不动。'],
+ west:['西路缺位','W16 在图上方的备用线上。它也在读数表里，却没有接到前一张的推力。东路依然能走完。'],
+ east:['东路锁定','E23 停在原地。东侧倒了 21 张，西侧 38 张都倒下，西摆锤在第 106 帧越过 12°。'],
+ repaired:['修复试车','只把缺位的牌复位，解除另一张牌的动画锁。87 张都过线，两枚摆锤在第 106 帧同时达到 12°。'],
+ cache:['原件复开','电车只推一次。第 14 帧白牌过线，第 36 帧宽牌过线。两张末牌在第 107 帧越过 35°。东摆锤比西摆锤早一帧越过 12°。']
+};
+const pos=o=>[78+(o[2]+1485)*.184,267+o[1]*.18],sx=i=>5+i*250/167,sy=t=>106-t;
+let mode='broken',at=88,selected='E22',clock=0,origin=1,start=0,items=[];
+function make(tag,props,parent,text){
+ const e=document.createElementNS('http://www.w3.org/2000/svg',tag);
+ for(const [k,v] of Object.entries(props))e.setAttribute(k,v);
+ if(text)e.textContent=text;parent.appendChild(e);return e
+}
+function tab(group,id){for(const btn of $(group).children)btn.setAttribute('aria-pressed',btn.dataset.id===id)}
+function diagram(){
+ let screen=$('layout');screen.replaceChildren();
+ const label=(x,y,str,size=17,c='#c6d9c6')=>make('text',{x,y,fill:c,'font-size':size,'font-family':'monospace,sans-serif','text-anchor':'middle'},screen,str);
+ const line=(points,c,width,dash='')=>make('polyline',{points,fill:'none',stroke:c,'stroke-width':width,'stroke-linejoin':'round','stroke-dasharray':dash},screen);
+ const source=train.cache.o;
+ for(const side of ['W','E']){
+  const track=source.filter(q=>q[0][0]=='T'||q[0]=='SPLITTER'||q[0][0]==side);
+  const end=pos(track.at(-1)),path=track.map(pos).join(' ')+' 730,'+end[1];line(path,'#43625c',11);line(path,'#102e2c',7);line(path,'#8caaa0',1,'4 4');
+  make('circle',{id:'lamp'+side,cx:740,cy:end[1],r:18,fill:'#173c3a',stroke:'#6d8d82','stroke-width':3},screen);
+  label(742,end[1]+40,side==='W'?'西锤':'东锤',16);label(738,end[1]+6,'◆',15,'#fff1cd');
+ }
+ line('375,25 501,25','#638478',1.8,'5 5');label(328,31,'备用线',16);
+ label(79,228,'白牌',18);label(230,320,'分岔',18);label(307,134,'W · 西路',22,'#60e7b0');label(328,421,'E · 东路',22,'#ff9672');
+ label(488,248,'双 响 车 站',26,'#f5eacf');label(488,281,'D O U B L E   D E P A R T U R E',11);line('416,300 560,300','#7b998c',1.4);
+ make('rect',{id:'tram',x:9,y:253,width:33,height:28,rx:4,fill:'#f6ca73'},screen);
+ items=train[mode].o.map(o=>{
+ const [x,y]=pos(o),w=o[0]=='SPLITTER'?44:19;
+ const g=make('g',{transform:'translate('+x+' '+y+') rotate('+-o[3]+')',style:'cursor:pointer'},screen);
+ const face=make('rect',{x:-4,y:-w/2,width:8,height:w,rx:1.5},g);
+ make('title',{},g,o[0]+'　'+fmt(o[4]));make('rect',{x:-7.5,y:-15,width:15,height:30,fill:'transparent'},g);
+ g.addEventListener('click',()=>choose(o[0]));return {o,face,x,y};
+ });
+ make('circle',{id:'ring',r:15,stroke:'#ffd067','stroke-width':3.2,fill:'none','pointer-events':'none'},screen);
+ make('text',{id:'tag',fill:'#ffe096','text-anchor':'middle','font-size':19,'font-weight':700,'font-family':'monospace','pointer-events':'none'},screen);
+}
+function choose(id){
+ selected=id;$('pick').value=id;
+ const values=train[mode].tilts[id],q=items.find(it=>it.o[0]===id);
+ $('curve').setAttribute('points',values.map((t,i)=>sx(i)+','+sy(t)).join(' '));
+ $('ring').setAttribute('cx',q.x);$('ring').setAttribute('cy',q.y);
+ $('tag').setAttribute('x',q.x);$('tag').setAttribute('y',q.y<250?q.y+42:q.y-28);$('tag').textContent=id;
+ $('reach').textContent='首达 35°　'+fmt(q.o[4]);$('peak').textContent='最高角度　'+Math.max(...values).toFixed(4)+'°';
+ for(const b of $('quick').children)b.setAttribute('aria-pressed',b.textContent===id);draw(at)
+}
+function draw(n){
+ at=Math.max(1,Math.min(168,n));let d=train[mode],v=d.rows[at-1],count=0;
+ for(let item of items){
+ const o=item.o,up=o[4]!=null&&o[4]<=at,c=o[0][0];if(up)count++;
+ item.face.setAttribute('fill',up?(c==='W'?'#60e7b0':c==='E'?'#ff9672':'#fff0ce'):'#64837a')
+ }
+ $('frame').value=at;$('time').value=fmt(at)+' / 168';$('total').textContent=count;
+ $('push').textContent=v[6].toFixed(1)+' mm';$('trunk').textContent=(count-v[2]-v[3])+' / 11';
+ $('west').textContent=v[2]+' / 38';$('east').textContent=v[3]+' / 38';
+ $('westAngle').textContent='西 '+v[4].toFixed(1)+'°';$('eastAngle').textContent='东 '+v[5].toFixed(1)+'°';
+ $('tram').setAttribute('x',9+v[6]*.184);
+ d.strike.forEach((t,i)=>$('lamp'+(i?'E':'W')).setAttribute('fill',t!=null&&t<=at?(i?'#b24422':'#138056'):'#173c3a'));
+ const a=d.tilts[selected][at-1],x=sx(at-1);$('angle').textContent=a.toFixed(2)+'°';
+ $('cursor').setAttribute('d','M'+x+' 5V106');$('head').setAttribute('cx',x);$('head').setAttribute('cy',sy(a));
+}
+function halt(){cancelAnimationFrame(clock);clock=0;$('play').textContent='▶ 播放'}
+function test(k){halt();mode=k;diagram();choose(selected);tab('modes',k);$('title').textContent=reason[k][0];$('explain').textContent=reason[k][1]}
+for(let o of train.cache.o)$('pick').add(new Option(o[0],o[0]));
+for(let btn of options){
+ const k=btn.dataset.id,d=train[k];btn.onclick=()=>test(k);
+ const tr=$('log').insertRow();for(const str of [btn.textContent,d.count+' / 87',...d.strike.map(fmt)])tr.insertCell().textContent=str;
+}
+$('pick').onchange=e=>choose(e.target.value);for(let el of $('quick').children)el.onclick=()=>choose(el.textContent);
+$('frame').oninput=e=>{halt();draw(+e.target.value)};
+$('restart').onclick=()=>{halt();draw(1)};$('prev').onclick=()=>{halt();draw(at-1)};$('next').onclick=()=>{halt();draw(at+1)};
+function tick(t){const f=origin+Math.floor((t-start)*.024);if(f!==at)draw(f);if(f>=168)halt();else clock=requestAnimationFrame(tick)}
+$('play').onclick=()=>{if(clock){halt();return}if(at===168)draw(1);origin=at;start=performance.now();$('play').textContent='Ⅱ 暂停';clock=requestAnimationFrame(tick)};
+test('broken');
+function compare(k){tab('compareTabs',k);$('good').src=src(k==='near'?'Approach':'Clear');$('bad').src=src(k==='near'?'Interrupted':'Halted')}
+$('wipe').oninput=e=>$('pair').style.setProperty('--pos',e.target.value+'%');for(const btn of $('compareTabs').children)btn.onclick=()=>compare(btn.dataset.id);compare('near');
+const cards=[['Departure','全景',1,'00','一列电车，白色中线，两条分开的弯道。'],['Junction','分岔牌',37,'02','跨在两条线上方的一张黄铜宽牌。'],['West','西弯道',62,'03','看白点的朝向，下一张牌就要接到力了。'],['Station','钟楼',48,'10','两条弯道分开，绕过站房两侧的树。'],['Bells','双摆锤',112,'04','门架里的两枚摆锤已经把信号臂带了起来。']];
+function photo(i){const [key,name,f,cam,caption]=cards[i];tab('stills',key);$('print').src=src(key);$('print').alt=name;$('caption').textContent=caption;$('cam').textContent='CAM '+cam+'　'+fmt(f)}
+cards.forEach(([key,name,f],i)=>{let b=document.createElement('button');b.dataset.id=key;b.innerHTML='<span>'+fmt(f)+'</span>'+name;b.onclick=()=>photo(i);$('stills').appendChild(b)});photo(0);
+</script>
+</body></html>
