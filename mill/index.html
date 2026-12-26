@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff1d9">
+<title>一斗风　｜　四十五颗豆子，十二秒</title>
+<style>
+:root{--paper:#fff4de;--ink:#193d3d;--red:#ab391c;--wood:#835b3a;--pale:#ebd9b6;--line:#947b57;--g:#266663;--yellow:#f2b45d;--serif:"Songti SC",SimSun,serif;--face:"Microsoft YaHei","PingFang SC",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#fcf1dc;font:16px/1.78 var(--face);padding:0 max(4vw,20px) 48px}
+header,main,footer{max-width:1410px;margin:auto}
+header,.nav,.strap,.head,.controls,.parts,.ticks,.entry,.case,.bar,footer,.read,.counter,.key{display:flex;justify-content:space-between;align-items:center;gap:16px}
+header{font-size:14px;letter-spacing:.09em;padding:19px 0;border-bottom:1px solid var(--line)}
+a{color:inherit;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+a:hover{color:var(--red)}
+.site{text-decoration:none;font-weight:700}
+h1,h2,h3,p,figure,dl,dt,dd{margin:0}
+h1,h2,h3{font-family:var(--serif)}
+button{appearance:none;cursor:pointer;background:none;border:0;color:inherit;font:inherit;padding:0;touch-action:manipulation}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #db7b27;outline-offset:3px}
+.head{justify-content:flex-start;gap:clamp(20px,4vw,72px);padding:19px 0 22px}
+.crest{display:flex;gap:18px;align-items:center}
+h1{font-size:clamp(58px,6vw,102px);font-weight:900;line-height:1.17;letter-spacing:.04em;white-space:nowrap}
+.crest svg{height:clamp(66px,5.4vw,88px);width:auto}
+.subtitle{max-width:38em;font-size:clamp(16px,1.27vw,20px);line-height:1.67;border-left:1px solid var(--line);padding-left:3.5vw}
+.booth{display:grid;grid-template-columns:minmax(0,2.55fr) minmax(283px,1fr);border:2px solid var(--ink);box-shadow:4px 5px 0 #d1b888;background:#173836;color:#ffedcb}
+.booth figure{min-width:0;background:#143236}
+.projection{aspect-ratio:16/9;width:100%;position:relative;isolation:isolate}
+.projection video,.projection img{display:block;width:100%;height:auto;aspect-ratio:16/9;position:absolute;inset:0}
+.projection button{position:absolute;inset:0;display:grid;place-items:center}
+.projection button span{height:74px;width:74px;border-radius:50%;border:2px solid #fff2d0;background:#193837d9;box-shadow:0 6px 18px #1e2e3a42;display:grid;place-items:center;transition:opacity .18s}
+.projection button svg{margin-left:5px}
+.projection button:hover span{background:var(--red)}
+.projection button.on span,.projection button.rest span{opacity:0}
+.projection button:focus-visible span{opacity:1}
+[hidden]{display:none!important}
+.projection .stamp{position:absolute;top:13px;left:14px;color:#fff4d5;background:#193d3de5;font:700 14px/1.5 monospace;letter-spacing:.05em;padding:4px 8px;pointer-events:none}
+.controls{padding:14px 18px 11px;font-size:14px;gap:12px}
+.controls button{font-size:15px;line-height:1.25;white-space:nowrap}
+.controls button:hover{color:#ffbf57}
+.controls strong{font:650 14px/1.5 Consolas,monospace;white-space:nowrap;letter-spacing:.045em}
+input[type=range]{width:100%;margin:0;height:25px;cursor:ew-resize;min-width:45px;accent-color:#ffbd56}
+.panel{border-left:1px solid #a5b09c;padding:clamp(17px,1.8vw,32px);display:flex;flex-direction:column;gap:12px;justify-content:space-between;background:linear-gradient(145deg,#265c56,#214946 87%)}
+.panel p{font-size:clamp(14px,1.17vw,18px)}
+.top{font-size:13px;letter-spacing:.13em;font-weight:600;color:#f7ce88}
+.counter{justify-content:flex-start;align-items:baseline;border-bottom:1px solid #c2ceac74;padding-bottom:9px;gap:9px}
+.counter b{font:600 clamp(58px,5.5vw,91px)/1 Georgia,serif;font-variant-numeric:tabular-nums;color:#ffc965;min-width:1.11em}
+.counter i{font:normal 19px/1.5 Georgia,serif}
+.counter small{font-size:14px;margin-left:auto}
+h2{font-size:clamp(27px,2.5vw,42px);line-height:1.34}
+#caption{min-height:5.34em}
+dl{font-size:clamp(14px,1.04vw,16px)}
+.entry{border-top:1px solid #f6e9bc31;line-height:2.38}
+dd{font:700 17px/1.5 Consolas,monospace;font-variant-numeric:tabular-nums;color:#fff3c8}
+.panel a{color:#ffcc83;font-size:15px;align-self:start}
+.ticks{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:13px;margin-top:22px}
+.ticks button{display:block;text-align:left;position:relative;min-width:0;line-height:1.35}
+.ticks img{display:block;aspect-ratio:16/9;width:100%;height:auto;border-bottom:4px solid transparent}
+.ticks button:hover img,.ticks button[aria-current=true] img{border-bottom-color:var(--red)}
+.ticks span{display:block;font-size:clamp(13px,1.02vw,16px);color:#36534b;margin-top:5px;white-space:nowrap}
+.ticks b{font:700 13px var(--face);color:var(--red);margin-right:.5em}
+#test{scroll-margin-top:32px;margin:84px 0 52px;border-top:4px double var(--line);padding-top:28px}
+.case{align-items:baseline;margin:14px 0 21px}
+.case h2{font-size:clamp(30px,3.75vw,57px)}
+.case p{max-width:37em}
+.strap{align-items:flex-start;font-size:14px;letter-spacing:.1em;color:var(--wood)}
+.duet{display:grid;grid-template-columns:minmax(0,2.55fr) minmax(283px,1fr);gap:clamp(20px,3vw,45px)}
+.compare{position:relative;border:2px solid var(--ink);isolation:isolate;aspect-ratio:16/9;overflow:hidden;background:var(--pale);--p:48%}
+.compare img{width:100%;height:100%;display:block;position:absolute;inset:0;pointer-events:none;user-select:none}
+#blank{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.divider{position:absolute;left:var(--p);transform:translateX(-50%);width:2px;height:100%;background:#fff3cd;pointer-events:none}
+.divider:after{content:"◀ ▶";font-size:15px;line-height:1;background:var(--ink);color:#fff3d2;position:absolute;top:74%;padding:9px;white-space:nowrap;border:2px solid #fff3d2;left:50%;transform:translateX(-50%);border-radius:30px}
+.compare label{position:absolute;top:9px;padding:4px 11px;background:#123736df;color:#fdefcf;font-weight:600;font-size:14px;pointer-events:none}
+.compare .left{left:10px}.compare .right{right:10px;background:#a63d24eb}
+.compare input[type=range]{position:absolute;inset:0;margin:0;opacity:.002;width:100%;height:100%;cursor:ew-resize}
+.compare:focus-within{outline-offset:2px;outline:3px solid var(--red)}
+.key{padding:13px 0;gap:8px}
+.key button{border:1px solid #9b7047;padding:5px 14px;color:var(--wood)}
+.key button[aria-pressed=true],.key button:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.key em{font-style:normal;font-size:14px}
+.ledger{display:flex;flex-direction:column;justify-content:center;gap:18px}
+.ledger h3{font:700 clamp(23px,2vw,30px)/1.32 var(--serif)}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums;align-self:center;text-align:right}
+th,td{padding:7px 0;border-bottom:1px solid #c2a176;white-space:nowrap}
+th{font-size:14px}th:first-child,td:first-child{text-align:left}td:last-child{color:var(--red);font-weight:bold}
+tbody tr:nth-child(3){background:#f7dfaa}
+.ledger p,.notes{font-size:15px;color:#594831}
+.notes{max-width:67em;margin:25px 0 48px;font-size:16px}
+details{border-block:1px solid #bda47a;padding:14px 0 14px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:14px 0 7px;max-width:55em}
+footer{padding:18px 0;border-top:1px solid #b29466;font-size:14px;flex-wrap:wrap}
+@media(max-width:1060px){.booth,.duet{grid-template-columns:minmax(0,2fr) 285px}.panel{gap:6px}.counter b{font-size:43px}.entry{line-height:1.89}.panel h2{font-size:23px}.ticks{gap:8px}.case{display:block}.case p{max-width:56em;margin-top:12px}.ticks b{display:block}.key em{display:none}#caption{min-height:3.4em}}
+@media(max-width:835px){
+ body{padding-inline:4vw}header{padding:10px 0;font-size:13px;gap:6px}.nav{gap:10px}
+ .head,.booth,.duet,.case{display:block}
+ .head{padding:15px 0 16px}.crest{gap:13px}h1{font-size:50px}.crest svg{height:52px}
+ .subtitle{border-left:none;padding:0;margin:10px 0 0;font-size:15px}
+ .controls{padding:10px;gap:9px}.controls strong{font-size:12px}.controls button{font-size:14px}
+ .panel{display:grid;grid-template-columns:1fr 1.2fr;gap:8px 15px;align-items:center;padding:14px 17px}
+ .panel h2{font-size:22px}
+ .panel .top{grid-row:1;grid-column:1;font-size:12px}.panel .counter{grid-column:1;grid-row:2;gap:3px;border:0;margin:0;padding:0;flex-wrap:wrap}
+ .counter b{font-size:39px}.counter small{display:block;margin:0;font-size:13px}
+ .panel dl{grid-column:2;grid-row:1/4}.entry{gap:2px}.entry,.entry dd{font-size:13px}.panel h2{grid-column:1;grid-row:3;font-size:19px}
+ #caption,.panel a{grid-column:1/-1;min-height:0}
+ .ticks{grid-template-columns:repeat(4,1fr);gap:13px 9px;margin-top:20px}
+ #test{margin:51px 0 23px;padding-top:14px}.strap{font-size:12px;gap:8px;letter-spacing:0}
+ .case{margin-top:11px}.case p,.notes{font-size:15px}
+ .compare label{font-size:12px;padding:3px 8px}.key button{font-size:14px;padding:7px 11px}
+ .ledger{margin:15px 0;gap:10px}.projection button span{width:55px;height:55px}
+ footer{font-size:13px}.nav a:first-child{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body>
+<header><a class="site" href="../">↖　TidepostLab</a><nav class="nav"><a href="preview.mp4">单独看原片</a><a href="#test">把闸门关上 ↓</a></nav></header>
+<main>
+<section id="show">
+<div class="head">
+ <div class="crest">
+ <svg viewBox="0 0 100 100" aria-hidden="true">
+ <circle cx="50" cy="50" r="48" fill="none" stroke="#244943" stroke-width="2"/>
+ <g transform="rotate(27 50 50)" id="turn"><g id="leaf"><path d="M50 50V9" fill="none" stroke="#1e514d" stroke-width="4"/><path d="M53 11H66L62 38 53 40Z" fill="#ab391c"/><path d="M54 18H65" stroke="#f7d087" stroke-width="3"/></g>
+ <use href="#leaf" transform="rotate(90 50 50)"/><use href="#leaf" transform="rotate(180 50 50)"/><use href="#leaf" transform="rotate(270 50 50)"/></g>
+ <circle cx="50" cy="50" r="8" stroke="#244943" stroke-width="3" fill="#f8d790"/>
+ </svg>
+ <h1>一斗风</h1></div>
+ <p class="subtitle">镜头绕到磨坊背后，跟一颗黄豆往下走。<br>等齿轮再转两圈，杯里的豆浆也快满了。</p>
+</div>
+<div class="booth">
+ <figure>
+  <div class="projection">
+   <video id="movie" playsinline muted preload="metadata" poster="v1.webp" src="preview.mp4" width="960" height="540" aria-label="风车磨坊十二秒连续长镜头，无声"></video>
+   <img id="still" width="960" height="540" src="v1.webp" alt="开场的风帆">
+   <div class="stamp" id="stamp">F001</div>
+   <button id="screen" aria-label="播放影片"><span><svg width="25" height="29" viewBox="0 0 25 29"><path d="M1 1L24 14.5 1 28Z" fill="#fff3cf"/></svg></span></button>
+  </div>
+  <figcaption class="controls"><button id="run">开磨</button><input id="seek" aria-label="选取原片帧" type="range" min="1" max="288" value="1"><strong id="timer">00.00 / 12 s</strong><button id="before" title="往前一帧" aria-label="上一帧">−1</button><button id="after" title="往后一帧" aria-label="下一帧">＋1</button></figcaption>
+ </figure>
+ <section class="panel">
+  <span class="top">磨坊晨班　/　接料槽</span>
+  <div class="counter"><b id="caught">0</b><i>/ 45</i><small>颗已入槽</small></div>
+  <h2 id="title">起风了</h2><p id="caption">四叶帆带动一根长轴。绕到塔背后，就能看见第一只三十六齿的轮子。</p>
+  <dl>
+    <div class="entry"><dt>主轴转数</dt><dd id="rev">0.000</dd></div>
+    <div class="entry"><dt>闸门净宽</dt><dd id="gap">0 mm</dd></div>
+    <div class="entry"><dt>已越过滚轴</dt><dd id="past">0 颗</dd></div>
+    <div class="entry"><dt>浆面网格点</dt><dd id="milk">—</dd></div>
+  </dl>
+  <a href="#test">闸门不动会怎样？</a>
+ </section>
+</div>
+<div class="ticks" id="ticks" aria-label="查看对应原片静帧"></div>
+</section>
+<section id="test">
+ <div class="strap"><span>机房笔记　/　第 130 帧</span><span>同一台相机　·　同一根轴</span></div>
+ <div class="case"><h2>转得一样，差了二十五颗。</h2><p>左边把闸门固定在起始位置，右边让它照常拉开。两个时刻主轴都转了 0.941845 圈。拖过两只齿轮，先看螺帽的角度，再看上面的豆子。</p></div>
+ <div class="duet">
+  <figure>
+   <div class="compare" id="compare">
+    <img src="v130.webp" width="960" height="540" alt="开闸时两片滑板往左右退开，黄豆掉进滚筒之间">
+    <img src="shut.webp" id="blank" width="960" height="540" alt="锁闸时豆粒留在上方料斗里">
+    <label class="left" id="tagL">锁闸　0 颗</label><label class="right" id="tagR">开闸　25 颗</label><div class="divider"></div>
+    <input type="range" min="0" max="100" value="48" id="split" aria-label="向右拖看锁闸，向左拖看正常开闸">
+   </div>
+   <figcaption class="key"><button data-p="100">只看锁闸</button><button data-p="48">两边比</button><button data-p="0">只看开闸</button><em>两次刚体求解　/　主轴未改</em></figcaption>
+  </figure>
+  <section class="ledger">
+   <h3>黄豆落到哪儿了？</h3>
+   <p>下面数越过滚轴中心水平面的豆子。第 130 帧已有 25 颗越过，其中 22 颗进了接料槽，另外 3 颗还在路上。</p>
+   <table><thead><tr><th>帧号</th><th>主轴圈数</th><th>锁闸</th><th>开闸</th></tr></thead>
+   <tbody><tr><td>115</td><td>0.806652</td><td>0</td><td>3</td></tr><tr><td>119</td><td>0.842704</td><td>0</td><td>8</td></tr><tr><td>130</td><td>0.941845</td><td>0</td><td>25</td></tr><tr><td>143</td><td>1.059013</td><td>0</td><td>41</td></tr><tr><td>154</td><td>1.158154</td><td>0</td><td>45</td></tr><tr><td>156</td><td>1.176180</td><td>0</td><td>45</td></tr></tbody></table>
+   <a href="#show" id="f130">回放映台停在第 130 帧 ↑</a>
+  </section>
+ </div>
+ <div class="notes">锁闸试验到第 156 帧为止。随后杯口的液体由另一个求解器按时流出。工程保留接料腔内的豆子，没去模拟研磨和制浆的物质变化。表针跟着镜头报时。</div>
+ <details><summary>看放映手记与读数口径</summary>
+ <p>一台相机，288 帧，24 帧每秒。风帆主轴带动三段啮合，节圆中心距依次是 1.56、1.04、1.04 米。四根轴到末帧分别转了 2.1、−4.2、4.2、−4.2 圈。塔楼和豆粒是放大的机械模型。</p>
+ <p>「已越过滚轴」数豆心在轴线下方的刚体。「已入槽」另看接料腔的水平边界与高度。闸板净宽只量两片闸板之间的空隙。网格点是当前液体表面的顶点数，不能当作毫升数。</p>
+ <p>上方读数由重新打开的 Blender 5.2.4 LTS 工程导出。实时播放按浏览器返回的画面时间取最近一帧，选定下方的定位图会显示原片对应的静帧。锁闸图使用同一镜头另算刚体，采样数为 16，正常原片为 26。</p>
+ <p>建模、绘制、灯光、动作、仿真与文字由 TidepostLab 借助 AI 制作。片子没有配乐、音轨或外部镜头。片中没有用到采买的模型、贴图或字库。</p>
+ </details>
+</section>
+</main>
+<footer><span>一斗风　·　风车磨坊　·　SH010</span><a href="../">回作品架</a></footer>
+<script src="strip.js"></script>
+<script>
+ const $=id=>document.getElementById(id),m=$('movie'),seek=$('seek'),still=$('still'),screenBtn=$('screen')
+ const pictures=[1,74,95,115,130,144,156,169,184,219,234,243,288]
+ const cuts=[[1,'风起'],[74,'传动'],[115,'第一批'],[130,'落豆'],[156,'收齐'],[184,'注浆'],[243,'盛满']]
+ const notes=[
+  [1,'起风了','四叶帆带动一根长轴。绕到塔背后，就能看见第一只三十六齿的轮子。'],
+  [54,'越转越快','大齿轮推小齿轮。两根滚筒转向相反，在正中间把豆子往下带。'],
+  [90,'拉开两半闸门','先留一道细缝。闸板已经动了，下面的计数还要再等一会儿。'],
+  [115,'第一批过线','黄豆一个个从中间滚下去。越过滚筒中心线以后，还得再落一段才进接料槽。'],
+  [154,'最后一颗','全部越过滚轴。再看两帧，接料槽里就凑齐四十五颗。'],
+  [156,'接满一斗','最后一颗豆子到位。注浆嘴的阀门转开，另一段仿真从这里开始。'],
+  [159,'嘴边一滴','液体从铜嘴流下。第 169 帧，第一股浆流进入杯口范围。'],
+  [169,'落在青釉里','杯壁和杯底各有一层碰撞面，挡住溅起的浆液。小表针跟着这趟作业计时。'],
+  [231,'关上阀门','阀门关上，空中的最后一截浆流还在落。等杯里的波纹缓一缓。'],
+  [250,'一斗风，一杯浆','主轴收在 2.1 圈。黄豆已经全部入槽，杯里还能看见一圈细小的波纹。']]
+ let current=1,started=false,active=false
+ const pad=x=>String(x).padStart(3,'0')
+ function display(f){
+   f=Math.min(288,Math.max(1,Math.round(f)));current=f
+   const [rot,one,two,gap,milk]=readout[f-1]
+   seek.value=f;$('stamp').textContent='F'+pad(f)
+   $('timer').textContent=(m.ended&&f===288?'12.00':((f-1)/24).toFixed(2).padStart(5,'0'))+' / 12 s'
+   $('rev').textContent=rot.toFixed(4);$('gap').textContent=(gap*1000).toFixed(1)+' mm'
+   $('caught').textContent=two;$('past').textContent=one+' 颗';$('milk').textContent=milk?milk.toLocaleString('zh-CN'):'—'
+   $('turn').setAttribute('transform','rotate('+(27+rot*360)+' 50 50)')
+   let t=notes.filter(k=>k[0]<=f).at(-1)
+   $('title').textContent=t[1];$('caption').textContent=t[2]
+   for(let b of $('ticks').children)b.setAttribute('aria-current',String(+b.dataset.frame===f))
+ }
+ function label(){
+   const on=!m.paused&&!m.ended
+   $('run').textContent=on?'暂停':current===288?'再看':'开磨'
+   screenBtn.className=on?'on':started?'rest':''
+   screenBtn.setAttribute('aria-label',on?'暂停影片':'播放影片')
+ }
+ function jump(f){
+   f=Math.max(1,Math.min(288,+f));m.pause();started=true
+   if(pictures.includes(f)){
+     still.src='v'+f+'.webp';still.alt='原片第 '+f+' 帧';still.hidden=false
+   }else still.hidden=true
+   m.currentTime=(f-1+.25)/24;display(f);label()
+ }
+ function toggle(){
+   started=true
+   if(!m.paused){m.pause();return}
+   if(current===288)m.currentTime=0
+   m.play().catch(()=>{label();$('caption').textContent='当前浏览器没有启动播放。仍可点下方原片静帧查看各站。'})
+ }
+ function presented(_,v){
+   if(!m.paused&&!m.ended)display(1+Math.round(v.mediaTime*24))
+   m.requestVideoFrameCallback(presented)
+ }
+ if(m.requestVideoFrameCallback)m.requestVideoFrameCallback(presented)
+ else m.ontimeupdate=()=>{if(!m.paused)display(1+Math.floor(m.currentTime*24))}
+ m.onplaying=()=>{still.hidden=true;label()};m.onplay=label;m.onpause=label
+ m.onended=()=>{display(288);label()}
+ screenBtn.onclick=toggle;$('run').onclick=toggle
+ seek.oninput=()=>jump(seek.value);$('before').onclick=()=>jump(current-1);$('after').onclick=()=>jump(current+1)
+ for(let [f,name]of cuts){
+   const b=document.createElement('button'),img=new Image(),cap=document.createElement('span'),n=document.createElement('b')
+   img.src='v'+f+'.webp';img.alt='';b.dataset.frame=f;b.onclick=()=>jump(f)
+   n.textContent=pad(f);cap.append(n,name);b.append(img,cap);$('ticks').append(b)
+ }
+ $('f130').onclick=()=>jump(130)
+ function slide(v){
+   $('split').value=v;$('compare').style.setProperty('--p',v+'%')
+   $('tagL').hidden=+v<23;$('tagR').hidden=+v>77
+   for(let b of document.querySelectorAll('[data-p]'))b.setAttribute('aria-pressed',String(+b.dataset.p===+v))
+ }
+ document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>slide(+b.dataset.p))
+ $('split').oninput=()=>slide(+$('split').value)
+ display(1);slide(48);label()
+</script>
+</body>
+</html>

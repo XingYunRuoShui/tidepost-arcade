@@ -2,6 +2,12 @@
 
 [打开作品页](https://xingyunruoshui.github.io/tidepost-arcade/)　·　[开电车](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)　·　[看一招四解](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/#113)　·　[送三封信](https://xingyunruoshui.github.io/tidepost-arcade/cape-post/)
 
+## 一斗风 · 机械动画
+
+[![田地间一座有红条纹帆布叶片和蓝色小门的木磨坊](mill/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/mill/)
+
+开磨时，四十五颗黄豆全在斗里。让齿轮照常转，悄悄把两块滑闸卡住。到了第 130 帧，两边差几颗？[试试卡闸](https://xingyunruoshui.github.io/tidepost-arcade/mill/#test)　·　[绕到磨坊背后](mill/preview.mp4)
+
 ## 四楼见 · 独立调度游戏
 
 [![西厢和东厢同时停在四层，扛幕布的和卖凉茶的一起上了车](lift/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/lift/)
