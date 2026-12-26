@@ -49,7 +49,17 @@ dialog{width:min(94vw,1490px);padding:9px;background:var(--deep);border:none;col
 <p>有一种修法只在三号位有效，把红杯扭回去 90°。如果把目的地换到第五格，杯把就会多转 60°。这也是为什么检验时要把行程和朝向分开量。</p>
 <p>在原工程中，主盘牵引十二只托盘，另有独立的回转控制。红杯位置随主盘走，把手方位由真实曲线网格读出。</p>
 <details><summary>查看同帧的五次实测</summary><div class="scroll"><table><thead><tr><th>格数</th><th>回转量</th><th>杯心 X / Y（米）</th><th>把手角</th></tr></thead><tbody id="rows"></tbody></table></div><p>打开 <code>Meridian.blend</code>，在 <code>SERVICE | Control</code> 里把 <code>OrderOffset</code> 从 0 改为 2，切换 <code>Counterturn</code>。表中数值取自第 120 帧。角度按世界坐标 +X 向 +Y 为正。</p></details></article>
-<img id="plan" alt="天体仪下十二套杯碟和甜点的俯视图"></section></main>
+<img id="plan" alt="天体仪下十二套杯碟和甜点的俯视图"></section>
+<section class="space read" id="shelf"><article><div class="eyebrow">CLOSING INVENTORY　/　BLENDER 5.2.4 LTS</div><h2>只带走一个文件。</h2>
+<p>把 <code>Meridian.blend</code> 单独复制进空目录，恢复出厂设置，禁用脚本自动执行，再打开。放映用的 MP4 和静帧留在原处。右侧是从这次复开中实际读到的内容。</p>
+<p>从第 1、43、101、120 帧读取到的台面行程依次为 0、1、3、3 格，活动机位一直是 <code>00 / Follow the order</code>。</p></article>
+<div><div class="eyebrow">INVENTORY.PY　/　原件读数</div>
+<p><b>4,884</b> 个可渲染网格或曲线，空网格、空曲线和未分配材质的对象各 0 个。</p>
+<p><b>4,886</b> 个材质槽，空槽 0 个。60 种在用材质均连接表面输出，其中 19 种使用程序噪声。图像纹理节点 0 个。</p>
+<p><b>12</b> 套托盘，15 条对象驱动，失效 0 条。外部路径 0 条，外链库 0 个。</p>
+<details><summary>拿到工程后如何复核</summary><p>在交件根目录运行下方命令。比对 <code>records/inventory.json</code>，再用 F12 在 11 号机位查看窗框、咖啡机和桌面纹理。</p>
+<code style="overflow-wrap:anywhere">blender -b --factory-startup --disable-autoexec Meridian.blend --python-exit-code 1 -P Inventory.py</code>
+<p>工具只读取结构与行程。颜色、表面效果、遮挡与镜头构图请结合上面五个视角和影片判断。</p></details></div></section></main>
 <footer><span>TidepostLab　·　AI 辅助原创室内场景及控制实验</span><a href="#entrance">回到门口 ↑</a></footer>
 <dialog id="light"><img id="full" alt=""><div class="navrow"><span id="imageTitle"></span><button id="hide">关闭　×</button></div></dialog>
 <script src="take.js"></script>
