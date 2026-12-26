@@ -1,0 +1,93 @@
+{
+  "version": "5.2.4 LTS",
+  "opened": "Station07.blend",
+  "scope": "Fresh unzipped copy in a different folder. No external media, no linked libraries. Generated textures and vertex colors are internal.",
+  "linked_libraries": 0,
+  "external_media": 0,
+  "file_images": 0,
+  "material_slots_not_assigned": 0,
+  "materials": 53,
+  "objects": 759,
+  "armature_bones": 17,
+  "camera_cuts": [
+    [
+      1,
+      "01 | Watch"
+    ],
+    [
+      52,
+      "02 | Glance"
+    ],
+    [
+      106,
+      "03 | Beacon"
+    ]
+  ],
+  "interval": [
+    1,
+    144,
+    24
+  ],
+  "action_count": 6,
+  "return_trip": [
+    {
+      "frame": 10,
+      "speed": 6,
+      "camera": "01 | Watch",
+      "rotor": 202.5,
+      "pointer": 0.0,
+      "scarf_x_mm": 480.42,
+      "blink": 0.0
+    },
+    {
+      "frame": 10,
+      "speed": 3,
+      "camera": "01 | Watch",
+      "rotor": 101.25,
+      "pointer": -60.0,
+      "scarf_x_mm": 410.06,
+      "blink": 0.0
+    },
+    {
+      "frame": 10,
+      "speed": 6,
+      "camera": "01 | Watch",
+      "rotor": 202.5,
+      "pointer": 0.0,
+      "scarf_x_mm": 480.42,
+      "blink": 0.0
+    }
+  ],
+  "playback": [
+    {
+      "frame": 25,
+      "speed": 6,
+      "camera": "01 | Watch",
+      "rotor": 540.0,
+      "pointer": 0.0,
+      "scarf_x_mm": 480.42,
+      "blink": 1.0
+    },
+    {
+      "frame": 85,
+      "speed": 6,
+      "camera": "02 | Glance",
+      "rotor": 1890.0,
+      "pointer": 0.0,
+      "scarf_x_mm": 480.42,
+      "blink": 0.0
+    },
+    {
+      "frame": 130,
+      "speed": 6,
+      "camera": "03 | Beacon",
+      "rotor": 2902.5,
+      "pointer": 0.0,
+      "scarf_x_mm": 480.42,
+      "blink": 0.0
+    }
+  ],
+  "invalid_drivers": [],
+  "image": "F130.webp",
+  "source": "Station07.blend rendered with factory settings and autoexec disabled. MP4 is separate from the scene."
+}
