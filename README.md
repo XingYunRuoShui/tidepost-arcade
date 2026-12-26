@@ -2,6 +2,12 @@
 
 [打开作品页](https://xingyunruoshui.github.io/tidepost-arcade/)　·　[开电车](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)　·　[看一招四解](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/#113)　·　[送三封信](https://xingyunruoshui.github.io/tidepost-arcade/cape-post/)
 
+## 晒书庭 · 现代住宅
+
+[![红枫、水院与带有木百叶的装订工作间](folio/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/folio/)
+
+一个装订师的家。纸上的亮处同样约占三分之一，一种调法光落在两边，另一种把整片东侧留在阴影里。[调一遍百叶](https://xingyunruoshui.github.io/tidepost-arcade/folio/#paper)　·　[看光收拢](folio/preview.mp4)
+
 ## 布防 · 针线塔防
 
 [![枣红呢大衣上绷着红线，虫子从两个方向涌上来](bobbin/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/bobbin/)

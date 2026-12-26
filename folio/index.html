@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3f1eb">
+<title>晒书庭　/　窗前这张纸</title>
+<style>
+*{box-sizing:border-box}html{--ink:#242b2b;--line:#a09d94;--faint:#575a54;--paper:#f3f1eb;--cinnabar:#9b331d;--light:#fbcb69;--face:"Songti SC",SimSun,serif;--mono:Consolas,monospace;background:var(--paper);color:var(--ink);font:16px/1.77 "Microsoft YaHei","PingFang SC",sans-serif}body{margin:0}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:var(--cinnabar)}main{width:min(1360px,94%);margin:auto}
+nav,figcaption,footer,.links,.rail,.choice,.axis,.flex,.sidenote{display:flex;justify-content:space-between;align-items:center;gap:16px}
+nav{border-bottom:1px solid var(--ink);padding:14px 0;font-size:14px}
+nav a:first-child{text-decoration:none;font-weight:650}.links{gap:24px}
+header{display:grid;grid-template-columns:1fr minmax(0,2.14fr);align-items:center;gap:4%;padding:30px 0 35px}
+figure,h1,h2,h3,p{margin:0}
+img,video{width:100%;height:auto;display:block}figcaption{font-size:14px;line-height:1.55;color:var(--faint);padding-top:10px}
+.tag,.num{font:650 14px/1.66 var(--mono);letter-spacing:.08em;color:var(--cinnabar)}
+h1,h2,h3{font-family:var(--face);font-weight:650}
+h1{font-size:clamp(56px,6.1vw,90px);line-height:1.14;letter-spacing:-.045em;margin:19px 0 25px}
+h2{font-size:clamp(31px,3.4vw,50px);line-height:1.35;letter-spacing:-.03em}
+h3{font-size:27px;line-height:1.4}
+header p{max-width:27em;margin:19px 0;line-height:1.91}
+header .dek{font:650 clamp(20px,1.8vw,26px)/1.65 var(--face)}
+button{font:600 16px/1.55 "Microsoft YaHei",sans-serif;background:transparent;border:none;color:var(--faint);min-height:43px;cursor:pointer;padding:7px 0;white-space:nowrap;border-bottom:3px solid transparent;touch-action:manipulation}
+button[aria-pressed=true]{color:var(--cinnabar);border-color:var(--cinnabar)}
+button:hover{color:var(--cinnabar)}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #9b331d;outline-offset:4px}.rail{margin-top:20px;border-top:1px solid var(--line);gap:9px}
+#hero{aspect-ratio:1952/1270;object-fit:contain;background:#ded9cd}.focus{font-weight:700;font-size:15px;color:var(--cinnabar)}
+section{padding:25px 0 36px;border-top:1.5px solid var(--ink);scroll-margin-top:8px}
+.title{display:grid;grid-template-columns:1.07fr 1fr;align-items:end;gap:4%;margin-bottom:23px}
+.title .tag{display:block;margin-bottom:8px}
+.title p{font-size:16px;line-height:1.85;max-width:39em}
+.pair{display:grid;grid-template-columns:minmax(0,1.27fr) minmax(0,1fr);gap:3.7%;align-items:start}
+#sheet{aspect-ratio:1.538;object-fit:cover;background:#d2c4ac}
+.choice{justify-content:start;gap:6px;margin-bottom:16px}
+.choice button{flex:1;background:#e6e3d9;padding:8px 6px;font-size:15px;border-bottom:0}
+.choice button[aria-pressed=true]{background:var(--ink);color:white}
+.plate{padding:13px 16px 14px;background:#272f32;color:#f6f1df}
+.plate .axis{font-size:13px;color:#d7d0b8;margin-bottom:5px}.axis span:last-child{text-align:right}
+canvas{display:block;width:100%;height:auto}
+dl{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:8px;margin:14px 0 9px;padding:11px 0;border-block:1px solid var(--line)}
+dd,dt{margin:0}dt{font-size:13px;color:var(--faint)}
+dd{font:500 clamp(23px,2.4vw,34px)/1.31 var(--mono);letter-spacing:-.06em}dl div:first-child dd{color:var(--cinnabar);font-weight:bold}
+#note{font-size:15px;line-height:1.8;margin:12px 0 0;min-height:3.6em}
+.detail{font-size:14px;color:var(--faint);border-top:1px dotted var(--line);padding-top:14px;margin-top:20px}
+#sweep .pair{align-items:center}.scalehead{margin-bottom:12px}
+.rule{padding:11px 0 17px;border-block:1px solid var(--line)}
+input{appearance:none;display:block;cursor:ew-resize;width:100%;height:24px;margin:3px 0 5px;background:linear-gradient(to right,var(--cinnabar) var(--p,54.4%),#b1b2a8 var(--p,54.4%)) center /100% 4px no-repeat}
+input::-webkit-slider-thumb{appearance:none;height:24px;width:15px;background:var(--cinnabar);box-shadow:0 0 0 2px var(--paper);border-radius:0}
+.rule strong,output{font:700 23px var(--mono);color:var(--cinnabar)}.rule .axis{font:14px var(--mono);color:var(--faint)}
+#plotinfo{font-size:15px;margin:12px 0 0}
+.cutaway{display:grid;grid-template-columns:1fr 1fr;gap:2%;margin-top:25px}
+.cutaway img{aspect-ratio:1.54;object-fit:cover}.cutaway figcaption{align-items:start}
+footer{border-top:1px solid var(--ink);margin-top:6px;padding:13px 0 32px;font-size:14px;color:var(--faint)}
+@media(max-width:950px){header{grid-template-columns:.91fr 1.5fr;gap:3%}header p{margin:12px 0;font-size:15px}h1{font-size:56px;margin:11px 0}header .dek{font-size:19px}button{font-size:14px}.choice button{font-size:14px}.choice{gap:3px}.pair{grid-template-columns:1fr 1fr;gap:3%}.title{gap:3%}.title p{font-size:15px}.plate{padding:8px}.rail{margin-top:10px}dl{gap:4px}.links{gap:13px}nav{font-size:13px}}
+@media(max-width:730px){header,.title,.pair{display:block}header{padding:15px 0 22px}.tag{font-size:13px}nav .num{display:none}nav{padding:9px 0}header p{max-width:none}h1{font-size:54px;margin:9px 0 16px}header .dek{font-size:22px}header .dek br{display:none}.rail{justify-content:start;gap:21px}.rail button{min-height:39px}.title p{margin-top:11px}.title{margin-bottom:15px}section{padding:17px 0 24px}.choice{margin:14px 0 9px}.choice button{font-size:14px}.plate{padding:11px}.rule{margin-top:17px}dd{font-size:25px}.cutaway{display:block;margin-top:15px}.cutaway figure{margin-bottom:20px}footer{display:block}footer .links{justify-content:start;margin:10px 0}figcaption{font-size:13px}.links a{white-space:nowrap}#plotinfo{font-size:14px}.detail{margin-top:14px;font-size:13px}}
+</style></head><body><main>
+<nav><a href="../">← 潮汐邮局</a><span class="num">FOLIO　/　Nº 04</span><div class="links"><a href="#paper">装订台</a><a href="#sweep">日影</a><a href="#rooms">室内</a></div></nav>
+<header>
+ <div>
+  <span class="tag">装订师的家　·　一层住宅</span><h1>晒书庭</h1>
+  <p class="dek">纸张有三米长。<br>要给东半边留一片阴凉。</p>
+  <p>从红门进屋，先到起居室。沿水院绕过餐桌，西边那间高一点的屋子就是装订室。南窗前有十八片雪松木百叶，桌子挨着窗。</p>
+  <a class="focus" href="#paper">试着把光留在西边 ↓</a>
+  <div class="rail" role="group" aria-label="选择住宅视角">
+   <button data-still="cover.webp" data-text="南面全景，工作间在左，红门在右。" aria-pressed="true">门前</button>
+   <button data-still="plan.webp" data-text="拿开屋顶，北在上。卧室、卫浴和厨房在北侧。">揭顶平面</button>
+   <button data-still="entry.webp" data-text="沿汀步进水院。左边是装订室，右边是红门。">水院</button>
+   <button data-still="shelf.webp" data-text="从长桌望向西侧压书机和背墙上的书架。">室内</button>
+  </div>
+ </div>
+ <figure><a id="heroLink" href="cover.webp"><img id="hero" src="cover.webp" alt="一座围绕枫树与水院展开的现代住宅"></a><figcaption><span id="view">南面全景，工作间在左，红门在右。</span><span>点图可放大</span></figcaption></figure>
+</header>
+<section id="paper">
+ <div class="title"><div><span class="tag">01　/　纸上读数</span><h2>同样晒到三分之一，<br>该怎么转这扇窗？</h2></div>
+ <p>先看「一起转」，再点「分两组」。两次能直达太阳的点数只差 33 个。看看东半边，哪一种适合把刚压好的纸先搁在那里？</p></div>
+ <div class="pair">
+  <figure><a id="photoLink" href="part.webp"><img id="sheet" src="part.webp" alt="十八片百叶同时转到 37 度，斜影横过纸面"></a><figcaption><span id="caption">一起转，十八片都是 37°。</span><span>02 号机位</span></figcaption></figure>
+  <div>
+   <div class="choice" role="group" aria-label="转动百叶">
+    <button data-mode="part" data-still="part.webp" aria-pressed="true">一起转</button><button data-mode="split" data-still="split.webp">分两组</button>
+    <button data-mode="open" data-still="open.webp">全开 10°</button><button data-mode="closed" data-still="closed.webp">合拢 66°</button>
+   </div>
+   <div class="plate"><div class="axis"><span>东　/　靠镜头</span><span>朝南看　·　黄色有直射</span><span>西　/　书架侧</span></div>
+    <canvas width="1150" height="310" id="matrix" aria-label="纸面 115 列 31 行位置的逐点遮挡结果"></canvas></div>
+   <dl><div><dt>整张纸的直射占比</dt><dd id="percent">—</dd></div><div><dt>东半边亮点</dt><dd id="east">—</dd></div><div><dt>西半边亮点</dt><dd id="west">—</dd></div></dl>
+   <p id="note" aria-live="polite"></p>
+  </div>
+ </div>
+ <div class="detail">图中每一格是纸面上的一个位置。橙黄表示从这里能连到太阳中心，青灰表示百叶挡住，深色表示窗框等固定构件挡住。俯视图按相机朝向绘制，东在左。整张纸有 3,565 格，正中 31 格只计入总数。这里比较两种遮挡方式，未计入玻璃损耗、天空散射或室内反光。<a href="inspection.json">读原始记录 ↗</a></div>
+</section>
+<section id="sweep">
+ <div class="title"><div><span class="tag">02　/　日影</span><h2>最后一线光</h2></div><p>把十八片百叶一起转动。在这张测量网格上，61° 时还留着十九个亮点。再转一度，亮点就不见了。试试拖动下方角尺，往回找哪一档最亮。</p></div>
+ <div class="pair">
+  <figure><video poster="open.webp" src="preview.mp4" controls muted playsinline loop aria-label="同一台相机记录南窗前百叶从十度到六十六度的日影变化"></video><figcaption><span>太阳和镜头不动　/　96 帧</span><a href="preview.mp4">看 4 秒短片 ↗</a></figcaption></figure>
+  <div>
+   <div class="rule">
+    <div class="flex scalehead"><label for="tilt">共同角度　<output for="tilt" id="angle">37°</output></label><strong id="bar">—</strong></div>
+    <canvas width="1060" height="344" id="graph" aria-label="从 0 到 68 度逐度实测纸面直射比例"></canvas>
+    <input id="tilt" min="0" max="68" value="37" type="range" step="1">
+    <div class="axis"><span>0°</span><span>34°</span><span>68°</span></div>
+   </div>
+   <p id="plotinfo"></p>
+  </div>
+ </div>
+</section>
+<section id="rooms">
+ <div class="title"><div><span class="tag">03　/　进屋</span><h2>过门先见树</h2></div><p>天气好的时候，从装订室能一直看到对面的沙发。小院里铺了五块汀步。压书机靠西墙，木书架的下半部留给没用完的纸。</p></div>
+ <div class="cutaway">
+  <figure><a href="entry.webp"><img src="entry.webp" alt="红枫和院内汀步" loading="lazy"></a><figcaption>04 号机位　/　水院</figcaption></figure>
+  <figure><a href="shelf.webp"><img src="shelf.webp" alt="书架、压书机与装订台" loading="lazy"></a><figcaption>05 号机位　/　从书桌回望墙边</figcaption></figure>
+ </div>
+</section>
+<footer><span>TidepostLab 借助 AI 原创　·　Blender 5.2.4 LTS</span><div class="links"><a href="angles.csv">逐度读数</a><a href="inspection.json">复核记录</a><a href="#paper">回到长桌 ↑</a></div></footer>
+</main><script src="sun.js"></script><script src="window.js"></script></body></html>
