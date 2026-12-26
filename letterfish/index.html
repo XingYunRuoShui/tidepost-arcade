@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#081f2b">
+<title>鱼灯信差　她在看哪儿？</title>
+<style>
+:root{--ink:#0b2330;--navy:#071d29;--cream:#fff3d5;--paper:#f8ecd3;--copper:#f4b86d;--red:#ac402e;--line:#ffdda653;--aqua:#8ee5d3}
+*{box-sizing:border-box}html{background:var(--navy);color:var(--cream);font:16px/1.86 "Microsoft YaHei",system-ui,sans-serif}
+body,h1,h2,h3,p,figure{margin:0}button,input{font:inherit;touch-action:manipulation}button,a{color:inherit;text-underline-offset:5px}button{border:none;cursor:pointer;background:none;padding:0}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #e08042;outline-offset:3px}
+.wrap{width:90%;max-width:1130px;margin:auto}nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:12px}nav a{text-decoration:none;font-size:14px}nav a:hover,.menu a:hover{color:var(--copper)}nav a+a{margin-left:22px}.rubric{font:600 12px/1.5 Consolas,monospace;letter-spacing:.15em;color:var(--copper);display:flex;gap:9px;align-items:center}
+.stamp{display:inline-flex;align-items:center;justify-content:center;text-align:center;width:35px;height:35px;background:#ba4a30;box-shadow:0 0 0 1px #c35d3e,inset 0 0 0 1px #f6bf8a;outline-offset:2px;color:#ffecd0;font:700 14px/1.02 'KaiTi',serif;transform:rotate(-5deg);letter-spacing:1px}
+.serif,h1,h2,h3{font-family:'Noto Serif CJK SC','STSong','SimSun',serif}
+h1{font-size:clamp(49px,5vw,80px);font-weight:700;line-height:1.35;letter-spacing:.03em}h2{font-size:clamp(31px,3.8vw,49px);line-height:1.39;letter-spacing:.012em}h3{font-size:25px;line-height:1.6}
+.hero{position:relative;isolation:isolate;max-width:1480px;margin:auto;min-height:555px;display:grid;align-items:center;height:min(60vw,703px);overflow:hidden;border-block:1px solid var(--line)}
+.hero img{width:73%;object-fit:cover;object-position:center;position:absolute;right:0;top:0;height:100%;z-index:-2}.hero:before{position:absolute;content:'';inset:0;z-index:-1;background:linear-gradient(90deg,#0a202c 0%,#0a202c 23%,#0a202cef 28%,#0a202c00 45%)}.hero .rubric{color:#eac27e}.hero h1{margin:18px 0 23px}
+.hero p{font-size:17px;color:#eedfc3;max-width:355px;margin:0 0 30px}
+.hero a{display:inline-block;text-decoration:none;font-weight:700;background:var(--copper);color:var(--navy);padding:11px 26px;border-radius:26px}.hero a:hover{background:var(--cream)}
+.hero small{position:absolute;right:18px;bottom:13px;font:12px monospace;color:#ffe9cc;letter-spacing:.08em;background:#0a2037d4;padding:5px 11px;border-radius:3px}
+.catalog{display:flex;align-items:center;justify-content:space-between;padding:24px 0;gap:12px;flex-wrap:wrap}.catalog span{color:#b8d2ce;font-size:14px}.catalog b{font:700 18px Consolas,monospace;color:var(--cream);margin-right:7px}
+section{padding:87px 0}.paper{background:var(--paper);color:var(--ink)}
+.paper .rubric{color:var(--red)}.rubric+h2{margin:13px 0 15px}.intro{max-width:760px;font-size:17px}.spread{display:grid;grid-template-columns:1.055fr .92fr;gap:53px;margin-top:35px;align-items:center}
+.eye{display:block;width:100%;border-radius:4px;aspect-ratio:490/218;background-color:#0b3141;object-fit:cover}
+.switch,.jumpframe{display:flex;gap:7px}.switch{border:1px solid #87745b;padding:4px;border-radius:10px;align-items:stretch;margin-top:16px}.switch button{width:50%;padding:8px 5px;border-radius:6px;font-weight:700;font-size:16px}.switch [aria-pressed=true]{background:var(--ink);color:var(--paper)}button[aria-pressed=false]:hover{background:#c1a17047}
+.jumpframe{margin-bottom:10px;justify-content:space-between;gap:12px}.jumpframe button{border-bottom:2px solid transparent;padding:7px 0;flex-grow:1;font-size:14px}.jumpframe button[aria-pressed=true]{color:var(--red);border-color:var(--red);font-weight:bold}
+.read{margin-top:18px;padding:14px 0;border-top:1px solid #98804c64;border-bottom:1px solid #98804c64;display:grid;grid-template-columns:1fr .9fr;gap:18px}.read span{display:block;color:#675947;font-size:14px}.read b{font:700 clamp(23px,2.52vw,34px)/1.45 Consolas,monospace;letter-spacing:-.04em}.read b:first-child{color:var(--red)}
+#bothcount{font-size:16px;font-weight:bold;color:var(--red);margin-top:17px}#guide{font-size:15px;color:#4d4331;margin-top:8px}
+.evidence{background:var(--ink);color:var(--cream);padding:14px 22px 19px;border-radius:7px}.row{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.evidence .row{font-size:14px;color:#d4ccad;padding-top:6px}.evidence b{color:var(--copper);font:700 16px/1.4 Consolas,monospace}svg.plot{display:block;width:100%;height:auto}svg.plot text{font:14px system-ui;fill:var(--cream)}
+.evidence p{font-size:13px;color:#96bdbd;line-height:1.75}.plain{color:#4f452e;font-size:14px;margin-top:17px}details{border-top:1px solid #bfa5746b;margin-top:25px;padding:14px 0}summary{cursor:pointer;font-size:16px;font-weight:700}details p{max-width:870px;margin-top:10px}
+#scene{background:radial-gradient(ellipse at 80% 36%,#143b49,var(--navy) 74%)}.show{display:grid;grid-template-columns:1.6fr .75fr;gap:54px;align-items:center}video{width:100%;display:block;background:var(--ink);aspect-ratio:4/3;border-radius:4px}#scene p{color:#c6dad5;margin:17px 0}#scene .jump{font-size:14px;color:var(--copper)}
+.galleries{display:grid;grid-template-columns:1fr 1fr 1.59fr;gap:16px;align-items:stretch;margin-top:29px}.couple{display:grid;grid-template-rows:1fr 1fr;gap:16px}.card{position:relative;display:block;width:100%;overflow:hidden;cursor:zoom-in;min-height:100%;border-radius:3px}
+.card img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .26s}.card:hover img{transform:scale(1.025)}.card span{position:absolute;bottom:12px;left:12px;color:#fff5df;font-size:13px;background:#071927dc;padding:4px 11px;border-radius:4px}.couple .card{min-height:0}.couple .card img{position:absolute;inset:0}.card .hem{object-position:50% 58%}.about{margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:42px}.about p{font-size:15px;color:#4d4331;margin-top:7px}footer{padding:28px 0;color:#d8d7c7;font-size:14px}dialog{border:1px solid var(--line);padding:12px;color:var(--cream);background:var(--navy);max-width:94vw;max-height:96vh;border-radius:5px}dialog::backdrop{background:#04131de0}dialog img{max-width:88vw;max-height:77vh;display:block;width:auto;margin:auto;height:auto}dialog button{color:var(--copper);padding:7px 13px;border:1px solid #b3875d96;margin:8px 0 0;border-radius:4px}.sr{position:absolute;left:-4000px}
+@media(max-width:940px){.hero img{width:71%;object-position:59% 50%}.hero p{font-size:16px;max-width:265px}.hero{height:58vw;min-height:480px}.hero h1{font-size:48px}.intro{font-size:16px}.spread,.show{gap:23px}.read{gap:7px}.evidence{padding:13px}.show{grid-template-columns:1.25fr 1fr}.catalog{padding:17px 0}.catalog span{font-size:13px}.catalog b{font-size:16px}}
+@media(max-width:740px){
+nav{min-height:62px}nav a{font-size:13px}nav a+a{margin-left:10px}nav .rubric{letter-spacing:.04em;font-size:11px}nav a:first-child{display:none}
+.hero{display:flex;flex-direction:column;align-items:flex-start;height:auto;gap:0;background:#0a202c}.hero:before{display:none}.hero img{width:100%;height:auto;position:relative;object-fit:contain;order:1;z-index:0}.hero .wrap{order:2;padding:26px 0 31px}.hero h1{margin:7px 0 10px;line-height:1.31}.hero p{margin:0 0 17px;max-width:460px}.hero p br{display:none}.hero small{display:none}.catalog{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+section{padding:50px 0}.spread,.show,.about{grid-template-columns:1fr;gap:27px}.show figure{order:2}.spread{margin-top:18px}.jumpframe{gap:5px}.jumpframe button{font-size:13px}.evidence{padding:14px}.galleries{grid-template-columns:1fr 1fr;gap:9px}.couple{grid-row:auto;grid-column:1/-1;grid-template-columns:1fr 1fr;grid-template-rows:1fr;gap:9px}.couple .card{aspect-ratio:1}.couple .card img{position:relative}.card span{bottom:5px;left:5px;padding:3px 6px;font-size:12px}.about{margin-top:26px}footer .row{align-items:start;flex-direction:column}#bothcount{margin-top:12px}
+}
+</style></head>
+<body id="top">
+<nav class="wrap"><span class="rubric"><b class="stamp">水驿<br>来信</b> RIVER POST</span><div><a href="#eyes">看眼神</a><a href="#scene">看表演</a><a href="#detail">看全身</a></div></nav>
+<header class="hero">
+<img alt="阿月摊开手掌，纸鱼提梁上有一粒白珠，鱼腹下挂着一封信。" src="letter0.webp">
+<div class="wrap"><span class="rubric">角色造型与绑定　 /　01</span><h1>鱼灯信差</h1>
+<p>阿月每天送信，自己却很少收信。<br>今夜，纸鱼在她的掌心上方停了下来。</p>
+<a href="#eyes">看她的右眼　↓</a></div>
+<small>BLENDER 5.2.4 LTS　/　CYCLES</small></header>
+<div class="catalog wrap"><span><b>52</b> 根骨骼</span><span><b>103</b> 个非基础形态键</span><span><b>120</b> 帧注视动作</span><span><b>1</b> 件原生角色工程</span></div>
+<main>
+<section class="paper" id="eyes"><div class="wrap">
+<span class="rubric">对照一　 /　眼睛与白珠</span>
+<h2>朝着同一个方向，<br>就能看到同一颗珠子吗？</h2>
+<p class="intro">注意画面左侧，那是阿月的右眼。下面两次表演只改了一件事。一次让右眼跟着左眼转，另一次让它自己去看鱼灯提梁里的白珠。点两种开关，头、眼皮和鱼灯都停在同一帧。</p>
+<div class="spread">
+<div>
+<div id="take" class="jumpframe" aria-label="选择同一帧"><button data-t="1" aria-pressed="false">01 收信</button><button data-t="38" aria-pressed="true">38 靠近</button><button data-t="65" aria-pressed="false">65 游远</button><button data-t="94" aria-pressed="false">94 回望</button></div>
+<img id="sample" class="eye" alt="第 38 帧双眼对照" width="490" height="218" src="Parallel38.webp">
+<div id="switch" class="switch" aria-label="选择注视方式"><button data-mode="0" aria-pressed="true">复制左眼朝向</button><button data-mode="1" aria-pressed="false">双眼各看白珠</button></div>
+<div class="read" aria-live="polite"><div><span>右眼错开多少</span><b id="right">77.60005</b> mm</div><div><span>左眼错开多少</span><b id="left"></b> mm</div></div>
+<p id="bothcount"></p><p id="guide"></p>
+</div>
+<div class="evidence">
+<div class="row"><span>俯视图　·　视线与灯珠</span><b id="frame">F038</b></div>
+<svg viewBox="0 0 450 390" class="plot" role="img" aria-label="从两只眼球中心出发的视线在水平面的投影">
+<defs><pattern id="p" x="0" y="0" width="42" height="42" patternUnits="userSpaceOnUse"><path fill="none" stroke="#b5d1ce21" stroke-width="1" d="M42 0H0V42"/></pattern></defs>
+<rect fill="url(#p)" width="450" height="390" x="0" y="0"/>
+<path d="" id="path" fill="none" stroke="#9fb6b26e" stroke-width="1.5" stroke-dasharray="4 5"/>
+<g stroke-linecap="round" stroke-width="2.5">
+<line id="leftRay" stroke="#87dfce"/><line id="rightRay" stroke="#ff9869"/><line id="gap" stroke="#fac382" stroke-dasharray="3 5"/>
+</g>
+<g id="pearl"><circle r="17" fill="#f9be6844"/><circle r="8" fill="#ffdd95"/><circle cx="-2" cy="-3" r="3" fill="#fffbe0"/><text x="14" y="-14">白珠</text></g>
+<g id="mark"><circle r="5" fill="#ff9769"/><text x="-11" y="-12" text-anchor="end">偏离</text></g>
+<g id="eyeR"><circle r="8" fill="#ff9769"/><text text-anchor="end" x="-16" y="5">右眼</text></g>
+<g id="eyeL"><circle r="8" fill="#87dfce"/><text x="16" y="5">左眼</text></g>
+<path d="M25 360v6h48v-6" stroke="#eed49d" stroke-width="1.4" fill="none"/><text x="24" y="348" style="font:12px monospace">100 mm</text>
+</svg>
+<p>虚线弧是白珠随鱼灯游动的路线。眼睛和白珠的位置来自三维工程。图中将深度与左右位置投在水平面，误差按三维空间计算。</p></div>
+</div>
+<details><summary>从角色工程复算这一帧</summary>
+<p>用 Blender 5.2.4 LTS 打开 RiverPost.blend。Review.py 读出两只眼的旋转中心，分别求实际虹膜最内一圈 72 个顶点的平均位置。由眼心向该点发射射线，再量白珠中心到射线的最短距离。每只眼的偏差都要在 0.50 毫米以内。这里只讨论角色几何。</p>
+<p>在交付根目录运行 <code>blender -b --factory-startup --disable-autoexec RiverPost.blend --python-exit-code 1 -P Review.py -- check</code>。逐帧结果见 records/Gaze.csv 和 Gaze.json。练习件由原件另存，仅换掉右眼的追踪关系。修正后已另存复开，重新测得 120 / 120 帧达标。</p>
+</details></div></section>
+<section id="scene"><div class="wrap show">
+<figure><video src="preview.mp4" poster="letter0.webp" playsinline controls preload="metadata" width="1280" height="960" aria-label="鱼灯信差五秒表演"></video></figure>
+<div><span class="rubric">原件演出　 /　00:05</span><h2>鱼刚游到眼前，<br>她眨了一下眼。</h2><p>先看提环里那点白光。第一次闭眼在第 26 帧，第二次在第 86、87 帧。合眼的时间里，眼皮下的两条视线仍跟着白珠走。</p><p>一段连续表演，按 24 帧每秒输出。相机跟随动作略微绕行。</p><a href="preview.mp4" class="jump">单独看短片 ↗</a></div>
+</div></section>
+<section class="paper" id="detail"><div class="wrap"><span class="rubric">细看　 /　五个机位</span><h2>她把别人的信放在哪里？</h2><p class="intro">从正面看靴带和水纹，转过去看后发和披肩。侧腰的小皮袋装了两管信。点图可放大。</p>
+<div class="galleries">
+<button class="card" data-photo="1"><img src="letter1.webp" loading="lazy" alt="服饰与全身"><span>全身　＋</span></button>
+<button class="card" data-photo="2"><img src="letter2.webp" loading="lazy" alt="发束和披肩背面"><span>背面　＋</span></button>
+<div class="couple"><button data-photo="3" class="card"><img src="letter3.webp" loading="lazy" alt="眼睛与珐琅花钿"><span>花钿　＋</span></button>
+<button data-photo="4" class="card"><img src="letter4.webp" class="hem" loading="lazy" alt="指节和信袋"><span>信袋　＋</span></button></div></div>
+<div class="about"><div><h3>交付件</h3><p>一件原创动漫少女 Blender GT。原生工程保留骨架、顶点权重、驱动、眼睛约束和可调整形态键。随件交五张实渲图、五秒无声 MP4、练习件生成程序、题面、复核说明及逐帧记录。</p></div>
+<div><h3>来源</h3><p>虚构的成年水驿信差。角色、衣装、饰物、鱼灯、河岸、材质、程序和动作均为本次 AI 辅助制作。无外链库与贴图依赖。可授权的原创内容供分析、改编造题、训练与评测。</p></div></div></div></section>
+</main>
+<dialog id="detailView"><img id="large" alt=""><div class="row"><span id="subtitle"></span><button id="close" type="button">收起　×</button></div></dialog>
+<footer><div class="wrap row"><span>《鱼灯信差》　/　竞标用核验页，工程和练习资料随订单交付。</span><a href="#top">回到河岸 ↑</a></div></footer>
+<script src="lines.js"></script><script src="letter.js"></script></body></html>
