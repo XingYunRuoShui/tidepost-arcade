@@ -1,0 +1,234 @@
+{
+  "resources": {
+    "version": "5.2.4 LTS",
+    "collection_detail": [
+      {
+        "group": "00  |  CONTROL  ·  SOUTH SCREEN",
+        "geometry": 0,
+        "distinct_materials": 0
+      },
+      {
+        "group": "01  |  SITE  ·  basalt, water, terraces",
+        "geometry": 123,
+        "distinct_materials": 12
+      },
+      {
+        "group": "02  |  FLOOR  ·  boards, tile and slab",
+        "geometry": 9,
+        "distinct_materials": 3
+      },
+      {
+        "group": "03  |  WALL  ·  masonry and piers",
+        "geometry": 50,
+        "distinct_materials": 5
+      },
+      {
+        "group": "04  |  WINDOW  ·  frames and glass",
+        "geometry": 111,
+        "distinct_materials": 7
+      },
+      {
+        "group": "05  |  SHADE  ·  18 moving fins",
+        "geometry": 60,
+        "distinct_materials": 3
+      },
+      {
+        "group": "06  |  BOOK ROOM  ·  worktable and shelves",
+        "geometry": 650,
+        "distinct_materials": 27
+      },
+      {
+        "group": "07  |  LIVING  ·  bench, kitchen and dining",
+        "geometry": 245,
+        "distinct_materials": 26
+      },
+      {
+        "group": "08  |  PRIVATE  ·  bedroom and wash",
+        "geometry": 70,
+        "distinct_materials": 22
+      },
+      {
+        "group": "09  |  ROOF  ·  lift for an open model",
+        "geometry": 49,
+        "distinct_materials": 7
+      },
+      {
+        "group": "10  |  GARDEN  ·  courtyard maple",
+        "geometry": 10,
+        "distinct_materials": 16
+      },
+      {
+        "group": "11  |  DAYLIGHT  ·  cameras and sun",
+        "geometry": 0,
+        "distinct_materials": 0
+      }
+    ],
+    "material_slot_counts": {
+      "Bluer dark": 37,
+      "Chipped basalt": 55,
+      "Cushion | bottle": 15,
+      "Cushion | pearl": 41,
+      "Cypress | Y": 1,
+      "Dark joints": 14,
+      "Dark metal window frames": 100,
+      "Door | coral oxide": 41,
+      "Enamel | ginger": 27,
+      "Folio | iron gall": 75,
+      "Folio | laid paper": 47,
+      "Folio | vermilion border": 1,
+      "Garden | low sedum": 1,
+      "Graphite coping": 23,
+      "Inside ply | X": 3,
+      "Kitchen | smoked sage": 54,
+      "Low iron glass | window": 26,
+      "Maple trunk": 1,
+      "Maple | 9B2412": 1,
+      "Maple | A32112": 1,
+      "Maple | B64211": 2,
+      "Maple | C13817": 1,
+      "Maple | C92B10": 1,
+      "Maple | D34B1D": 2,
+      "Maple | E05B13": 4,
+      "Maple | E5821E": 3,
+      "Oak in daylight | X": 56,
+      "Pale limewash": 48,
+      "Pale paving": 51,
+      "Paved ochre": 27,
+      "Plant | 414F2A": 29,
+      "Plant | 556434": 28,
+      "Plant | 627D49": 36,
+      "Plant | 64723A": 31,
+      "Plant | 84924D": 33,
+      "Plant | A5A051": 22,
+      "Plant | B4AE5F": 27,
+      "Pool | bottle glass": 1,
+      "Red cedar | long axis Z": 103,
+      "Roofing felt": 10,
+      "Rug | thick loop": 1,
+      "Sanded pale precast concrete": 94,
+      "Satin brass": 159,
+      "Shuttered grey concrete": 23,
+      "Stoneware": 4,
+      "Tampened gravel": 2,
+      "Vessel | porcelain": 25,
+      "Wool | saffron": 3
+    },
+    "materials_in_use": 48,
+    "missing_or_empty_slots": [],
+    "no_connected_surface": [],
+    "image_files": 0,
+    "libraries": 0,
+    "external_inputs": 0,
+    "animation_actions": 0,
+    "cameras": 9
+  },
+  "as_opened": {
+    "west": {
+      "object": "Verandah | boards",
+      "material": "Oak in daylight | X",
+      "boards": 9,
+      "min_y_mm": -4992.4998,
+      "max_y_mm": -3643.4999,
+      "span_mm": 1349.0,
+      "strip_width_mm": [
+        140.9998,
+        141.0003
+      ],
+      "gap_mm": [
+        9.9998,
+        10.0002
+      ],
+      "stack": [
+        "BEVEL",
+        "WEIGHTED_NORMAL",
+        "ARRAY"
+      ]
+    },
+    "east": {
+      "object": "Verandah | boards.001",
+      "material": "Oak in daylight | X",
+      "boards": 9,
+      "min_y_mm": -3746.5,
+      "max_y_mm": -2397.5,
+      "span_mm": 1349.0,
+      "strip_width_mm": [
+        140.9998,
+        141.0
+      ],
+      "gap_mm": [
+        10.0,
+        10.0
+      ],
+      "stack": [
+        "BEVEL",
+        "WEIGHTED_NORMAL",
+        "ARRAY"
+      ]
+    }
+  },
+  "count_only": {
+    "object": "Verandah | boards",
+    "material": "Oak in daylight | X",
+    "boards": 11,
+    "min_y_mm": -4992.4998,
+    "max_y_mm": -3341.4998,
+    "span_mm": 1651.0,
+    "strip_width_mm": [
+      140.9998,
+      141.0003
+    ],
+    "gap_mm": [
+      9.9998,
+      10.0002
+    ],
+    "stack": [
+      "BEVEL",
+      "WEIGHTED_NORMAL",
+      "ARRAY"
+    ]
+  },
+  "refitted": {
+    "west": {
+      "object": "Verandah | boards",
+      "material": "Oak in daylight | X",
+      "boards": 11,
+      "min_y_mm": -4992.4998,
+      "max_y_mm": -3643.4999,
+      "span_mm": 1349.0,
+      "strip_width_mm": [
+        113.5454,
+        113.5454
+      ],
+      "gap_mm": [
+        9.9998,
+        10.0002
+      ],
+      "stack": [
+        "BEVEL",
+        "WEIGHTED_NORMAL",
+        "ARRAY"
+      ]
+    },
+    "east": {
+      "object": "Verandah | boards.001",
+      "material": "Oak in daylight | X",
+      "boards": 9,
+      "min_y_mm": -3746.5,
+      "max_y_mm": -2397.5,
+      "span_mm": 1349.0,
+      "strip_width_mm": [
+        140.9998,
+        141.0
+      ],
+      "gap_mm": [
+        10.0,
+        10.0
+      ],
+      "stack": [
+        "BEVEL",
+        "WEIGHTED_NORMAL",
+        "ARRAY"
+      ]
+    }
+  }
+}
