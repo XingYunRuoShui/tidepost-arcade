@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f4ec"><title>西口先开　·　灯塔下的潮尺</title>
+<style>
+*{box-sizing:border-box}html{background:#f5f4ec;color:#102f35;font-family:"Microsoft YaHei",system-ui,sans-serif;--sea:#005d66;--warn:#b63c1e;--line:#89a09a;--pale:#e5e9df;--num:"Cascadia Mono",Consolas,monospace;--serif:"Songti SC",SimSun,"Noto Serif CJK SC",serif}
+body,figure,h1,h2,p,dl,dd{margin:0}body{font-size:16px;line-height:1.83}
+main{width:min(1376px,93%);margin:0 auto}a{color:inherit;text-underline-offset:4px}a:hover{color:var(--warn)}
+nav,.row,footer,figcaption,.tag,.flag,.gear,.scales{display:flex;justify-content:space-between;align-items:center;gap:16px}
+nav{padding:13px 0 10px;border-bottom:2px solid;font-size:14px}nav a:first-child{text-decoration:none}nav b{font-weight:750;letter-spacing:.14em}nav a{white-space:nowrap}
+.tag,.idx,.scales,dt{font:600 14px/1.7 var(--num);letter-spacing:.045em}.tag{justify-content:flex-start;color:var(--sea)}
+.idx{color:var(--warn)}.paint{display:inline-block;width:54px;height:11px;background:repeating-linear-gradient(90deg,#bd3d1d 0 9px,#fff7d9 9px 18px);border:1px solid #653f30}
+header{display:grid;grid-template-columns:30% 66%;align-items:center;gap:4%;padding:26px 0 33px}
+h1,h2{font-family:var(--serif);font-weight:800;line-height:1.24}h1{font-size:clamp(46px,5.94vw,91px);letter-spacing:-.075em;margin:15px 0 20px}h2{font-size:clamp(30px,3.36vw,48px);letter-spacing:-.055em;margin:6px 0 0}
+.hero{font:600 clamp(21px,1.8vw,29px)/1.63 var(--serif);margin-bottom:18px}
+header p{max-width:24em}header .start{display:inline-block;background:#103e40;color:#fffde9;padding:9px 21px;font-weight:670;margin:24px 0 15px;text-decoration:none}
+.start:hover{background:#a63418}img,svg,video{display:block;width:100%;height:auto}figcaption,footer,.fine{font:14px/1.66 "Microsoft YaHei",sans-serif;color:#455f60}figcaption{padding-top:8px}
+figure{min-width:0}figure img{background:#baccca;aspect-ratio:1.525;object-fit:cover}
+section{padding:30px 0 42px;border-top:2px solid;scroll-margin-top:5px}
+.heading{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:end;margin:0 0 25px}
+.heading p{max-width:38em}.steps{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--sea);border-bottom:1px solid var(--sea);gap:0;margin-bottom:20px}
+button,input{accent-color:var(--sea);cursor:pointer}button{font-family:inherit;font-size:17px;line-height:1.5;font-weight:660;color:inherit;background:none;min-height:47px;padding:8px;border:0;border-right:1px solid var(--line);touch-action:manipulation}
+button:last-child{border-right:0}
+button span{display:block;font:600 13px/1.55 var(--num);color:#506563}button:hover{background:#dbe8df;color:#053e46}button[aria-pressed=true]{background:#0c444b;color:#fffdfa}button[aria-pressed=true] span{color:#ffe187}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #b2431b;outline-offset:3px}
+.trip{display:grid;grid-template-columns:1.95fr 1fr;gap:1.8%}.pair{display:grid;grid-auto-rows:auto;align-content:space-between;gap:9px;min-width:0}
+.bigpic{display:grid;align-content:start;gap:6px}.bigpic img{aspect-ratio:1.56}#story{font:600 clamp(19px,1.62vw,25px)/1.6 var(--serif);margin-top:7px}
+.flag,figcaption .note{font-weight:700}.note{color:var(--warn)}.dry{color:var(--sea)}.flag:before{content:"";width:30px;height:5px;border:1px solid;background:repeating-linear-gradient(90deg,#c53f23 0 6px,#fff9ee 6px 12px);transform-origin:left center;display:block}.flag{gap:10px}.flag.dry:before{transform:rotate(-63deg) translate(-8px,6px);width:21px}
+figcaption strong{font:700 16px/1.58 var(--num);color:#173739}
+.measure{background:#e3ece6;padding:20px clamp(14px,2vw,29px) 18px;margin-top:20px}
+.scales{gap:8px;color:#2d5257}.scales strong{font-size:20px;color:#062b2d}.draw{position:relative;margin-top:7px;background-image:linear-gradient(90deg,#c2d7d3 1px,transparent 1px);background-size:10% 100%;border-bottom:1px solid var(--sea)}
+.draw svg{aspect-ratio:7/1;min-height:122px;max-height:200px;cursor:crosshair;touch-action:pan-y}
+#marker{width:100%;margin:6px 0;display:block;min-height:28px}
+dl{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;border-top:1px solid var(--line);padding:15px 0 10px}
+dt{color:#415955}dd{font:700 clamp(24px,2vw,33px)/1.5 var(--num);letter-spacing:-.02em}.unit{font-size:14px;letter-spacing:0}
+.gear{flex-wrap:wrap;font-size:14px;justify-content:flex-start;gap:12px 22px}
+.gear button{min-height:35px;font-size:14px;border:1px solid #738c85;padding:4px 12px;white-space:nowrap}
+.low{color:var(--warn)}.keys{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;align-items:center}.keys i{display:inline-block;vertical-align:middle;width:25px;height:3px;margin-right:6px;background:#1b3434}.keys i.edge{background:#af3718}.keys i.sea{background:#78c2c3;height:11px}
+.show{display:grid;grid-template-columns:1.5fr 1fr;gap:4%;align-items:center}video{aspect-ratio:1.525;background:#a2c3bc}.show p{margin:14px 0}.show h2{margin:9px 0 15px}
+footer{border-top:3px double #123d41;padding:21px 0 34px}footer div{display:flex;flex-wrap:wrap;gap:14px}footer p{max-width:56em}
+@media(max-width:950px){header{grid-template-columns:35% 62%;gap:3%}h1{font-size:5.88vw}.hero{font-size:21px;margin-bottom:9px}header .start{margin:12px 0}header p,.heading p{font-size:15px}.tag,.idx,dt,.scales{font-size:13px}.trip{grid-template-columns:1.75fr 1fr}section{padding-top:23px}.show{align-items:start}}
+@media(max-width:740px){body{line-height:1.72}main{width:92%}header,.heading,.trip,.show{display:block}header{padding:22px 0}h1{font-size:clamp(50px,14vw,74px);margin:7px 0 12px}header p{max-width:none}.hero{font-size:21px}.hero br{display:none}.tag{gap:10px}header figure{margin-top:10px}nav{gap:4px}nav b{font-size:13px}nav .row{gap:13px}nav .paint{display:none}footer{display:block}footer div{margin-top:15px}.heading p{margin:9px 0 16px}.heading{margin-bottom:15px}.steps button{font-size:14px;padding:9px 1px}.steps button span{font-size:11px;letter-spacing:-.02em}.pair{grid-template-columns:1fr 1fr;gap:11px;margin-top:16px}.pair figcaption{display:block;font-size:13px}.pair figcaption strong{font-size:14px}.flag{gap:5px}.flag:before{display:none}dl{grid-template-columns:1fr 1fr;gap:10px 16px}dt{font-size:12px}dd{font-size:21px}.draw svg{min-height:137px}.scales strong{font-size:16px}.scales{font-size:12px}.gear{gap:9px}.keys{gap:8px;justify-content:space-between;font-size:13px;margin-top:7px}.show article{margin-top:20px}.measure .row{display:block}figcaption{gap:6px;font-size:13px}.hint{display:none}section{padding-bottom:28px}.bigpic{gap:3px}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../"><b>潮汐邮局</b>　<span class="paint" aria-hidden="true"></span></a><div class="row"><a href="#gate">量一厘米</a><a href="#gauge">查桩号</a><a href="#film">看短片</a></div></nav>
+<header>
+<article>
+ <div class="tag">灯塔下的潮尺　/　海堤路</div>
+ <h1>西口先开</h1>
+ <p class="hero">水退到哪儿了？<br>看杆，别光看黄线。</p>
+ <p>一涨潮，去灯塔的两段路就被海水淹了，只剩红白相间的小杆。把西边的路垫高一点，看看值班室什么时候抬杆。</p>
+ <a class="start" href="#gate">从西口走　↓</a>
+ <div class="fine">一根曲线 · 两段低洼 · 60 根示位杆</div>
+</article>
+<figure><img src="cover.webp" alt="红白灯塔前，海堤路的黄线消失在水面，近处停着一只渔船。"><figcaption><span>灯塔西侧　/　15 号机位</span><span>Blender　5.2.4 LTS</span></figcaption></figure>
+</header>
+<section id="gate">
+ <div class="heading"><div><div class="idx">01　/　两头看</div><h2>还差一厘米</h2></div><p>点「抬 48」和「抬 49」，看西口横杆、灯塔前的路和东口各有什么变化。前四档用的是同一水位。最后一档，水退去 35 厘米。</p></div>
+ <div class="steps" role="group" aria-label="选择一次实测">
+  <button aria-pressed="false">原路<span>0 cm</span></button>
+  <button aria-pressed="false">抬 41<span>路心露出</span></button>
+  <button aria-pressed="true">抬 48<span>看两边</span></button>
+  <button aria-pressed="false">抬 49<span>再加 1 cm</span></button>
+  <button aria-pressed="false">退潮<span>保持 49</span></button>
+ </div>
+ <div class="trip">
+  <figure class="bigpic"><img id="west" src="part.webp" alt="西口的红白栏杆"><figcaption><span>13　/　西口</span><span class="flag" id="wstate">横放</span><strong id="wlevel"></strong></figcaption><p id="story" aria-live="polite"></p></figure>
+  <div class="pair">
+   <figure><img id="bend" src="close.webp" alt="灯塔前最深的一段"><figcaption><span>02　/　西弯</span><strong id="count"></strong></figcaption></figure>
+   <figure><img id="east" src="back48.webp" alt="东口同一时刻的状态"><figcaption><span>14　/　东口</span><span class="flag" id="estate">横放</span><strong id="elevel"></strong></figcaption></figure>
+  </div>
+ </div>
+ <div class="measure" id="gauge">
+  <div class="row"><div class="tag">海堤路纵断面　/　高度已放大</div><div class="keys"><span><i></i>路心</span><span><i class="edge"></i>路边</span><span><i class="sea"></i>海水</span></div></div>
+  <div class="draw">
+   <svg id="plot" viewBox="0 0 1200 208" preserveAspectRatio="none" aria-label="实测路心、路边与水面纵断面，可点图选择路段" role="img">
+    <rect id="sea" x="0" width="1200" fill="#8bc8ca"></rect>
+    <path id="middle" stroke="#192f31" stroke-width="2" fill="none" vector-effect="non-scaling-stroke"/>
+    <path id="edge" stroke="#ae3316" stroke-width="2" fill="none" vector-effect="non-scaling-stroke"/>
+    <path d="M600 0V208" stroke="#638282" vector-effect="non-scaling-stroke" stroke-dasharray="5 4"/>
+    <path id="cursor" stroke="#072b2c" stroke-width="1.3" vector-effect="non-scaling-stroke"/>
+    <path id="cross" stroke="white" stroke-width="4.3" vector-effect="non-scaling-stroke"/>
+   </svg>
+  </div>
+  <input type="range" id="marker" value="239" min="0" max="754" aria-label="沿路查看桩位">
+  <div class="scales"><span>西端　0 m</span><strong id="measure"></strong><span>东端　150.75 m</span></div>
+  <dl>
+   <div><dt>距西口起点</dt><dd id="station"></dd></div>
+   <div><dt>此处抬高</dt><dd id="actual"></dd></div>
+   <div><dt>路心比水面高</dt><dd id="crown"></dd></div>
+   <div><dt>路边比水面高</dt><dd id="edgeLevel"></dd></div>
+  </dl>
+  <div class="gear"><button id="westlow">跳到西段最低处</button><button id="eastlow">跳到东段最低处</button><span id="total" class="fine"></span></div>
+ </div>
+ <p class="fine" style="margin-top:12px">沿线 755 个桩位，每处量左边、路心和右边。两边等高，图中合画成一条红线。数值为负代表低于水面。两根栏杆分别读取自己半段的全部样点，贴着水面也算没露出来。这是微缩模型的几何试验，不能用来判断真实路况。</p>
+ <noscript>查看逐点读数需要启用浏览器脚本。可直接打开下方影片或测量记录。</noscript>
+</section>
+<section id="film">
+ <div class="show">
+  <figure><video controls playsinline preload="metadata" poster="shore.webp" src="preview.mp4" aria-label="先垫高西段、再让潮位下降的九秒演示"></video><figcaption><span>西段加高，潮水退下</span><a href="preview.mp4">9 秒 · 无声短片 ↗</a></figcaption></figure>
+  <article><div class="idx">02　/　从另一头看</div><h2>水退，东杆才抬</h2>
+  <p>红白杆起初都拦着路。工人只动了西段，东口的值班室一直没有反应。等潮位从 44 厘米落到 9 厘米，东边那根也起来了。注意后半段的船，它们跟着水面一起落下。</p>
+  <p class="fine">216 帧，24 fps。逐帧调整原生节点输入与海面高度，在同一份工程内切换四个镜头。</p></article>
+ </div>
+</section>
+<section>
+ <div class="show">
+  <figure><img loading="lazy" src="road.webp" alt="从沙洲上空看两段路、养殖浮排、固定接坡和灯塔"><figcaption><span>西侧俯览　/　11 号机位</span><span>原路</span></figcaption></figure>
+  <article><div class="idx">03　/　换一条线</div><h2>把尺子借给别的岛</h2>
+  <p>主路用十三个控制点定形。我们拿同一组几何节点去量另一条五点折线，把路宽从 6.1 米收至 4.4 米，示位杆改成每三米一对。新路只有 46.83 米，排了十五对小杆。这回，起点那头的杆一开始就举着。</p>
+  <p>把抬高中心移到第 35 米，局部再抬 39 厘米，终点那根也举起来。两组数据都在测量记录的 <b>reuse</b> 段。</p>
+  <a href="table.json">读测量记录 ↗</a></article>
+ </div>
+</section>
+<footer><p>潮汐邮局　/　TidepostLab 借助 AI 制作。路线、岛屿、模型、材料与测量程序均为本项目自制。</p><div><a href="../">回到展台</a><a href="#gate">再量一次 ↑</a></div></footer>
+</main>
+<div hidden><i data-key="gate" data-src="gate.webp"></i><i data-key="higher" data-src="higher.webp"></i><i data-key="part" data-src="part.webp"></i><i data-key="fore41" data-src="fore41.webp"></i><i data-key="forelow" data-src="forelow.webp"></i><i data-key="start" data-src="start.webp"></i><i data-key="crest" data-src="crest.webp"></i><i data-key="finished" data-src="finished.webp"></i><i data-key="close" data-src="close.webp"></i><i data-key="westlow" data-src="westlow.webp"></i><i data-key="east" data-src="east.webp"></i><i data-key="backzero" data-src="backzero.webp"></i><i data-key="back41" data-src="back41.webp"></i><i data-key="back48" data-src="back48.webp"></i><i data-key="lower" data-src="lower.webp"></i></div>
+<script src="readings.js"></script><script src="ebb.js"></script></body>
+</html>

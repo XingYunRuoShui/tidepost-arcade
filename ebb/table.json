@@ -1,0 +1,537 @@
+{
+  "scene": {
+    "version": "5.2.4 LTS",
+    "objects": 795,
+    "materials": 24,
+    "camera_count": 17,
+    "curve_controls": 13,
+    "nodes": {
+      "01 / Section at a distance": [
+        28,
+        37
+      ],
+      "02 / Cambered deck and measured centre line": [
+        25,
+        39
+      ],
+      "03 / Fitted paint with optional dashes": [
+        23,
+        36
+      ],
+      "04 / Paired gauge posts": [
+        15,
+        23
+      ],
+      "05 / Two gauge-operated flags": [
+        34,
+        47
+      ],
+      "Last Dry Post | Tidal road": [
+        46,
+        117
+      ]
+    },
+    "linked_libraries": 0,
+    "file_images": 0,
+    "external_inputs": 0,
+    "actions": 0,
+    "initial_report": false
+  },
+  "received": {
+    "total_m": 150.748459,
+    "stations": 755,
+    "datum_m": 0.44,
+    "asphalt_vertices": 2265,
+    "unmatched_points_at_0.1mm": 0,
+    "post_instances": 60,
+    "specified_post_pairs": 30,
+    "flagged_polygons": 96,
+    "width_m": 6.1,
+    "crown_m": 0.075,
+    "max_pitch_m": 0.2,
+    "max_station_interval_m": 0.199951,
+    "inputs": {
+      "Lift centre": 47.75,
+      "Half span": 25.0,
+      "Raise by": 0.0,
+      "Posts every": 5.0,
+      "Dash length": 2.7,
+      "Dash cycle": 6.0,
+      "Show signals": true,
+      "Show markers": true
+    },
+    "largest_width_error_m": 6.16e-06,
+    "largest_crown_error_m": 4e-08,
+    "largest_clearance_error_m": 6e-08,
+    "halves": [
+      {
+        "stations": 378,
+        "centre_at_or_below": 119,
+        "edges_at_or_below": 262,
+        "low_chainage_m": 47.783661,
+        "min_crest_over_water_mm": -409.1601,
+        "min_edge_over_water_mm": -484.1601,
+        "red_vertical_extent_m": 0.2965,
+        "visibly_up": false,
+        "samples_all_dry": false
+      },
+      {
+        "stations": 377,
+        "centre_at_or_below": 91,
+        "edges_at_or_below": 210,
+        "low_chainage_m": 110.762131,
+        "min_crest_over_water_mm": -241.4527,
+        "min_edge_over_water_mm": -316.4527,
+        "red_vertical_extent_m": 0.2965,
+        "visibly_up": false,
+        "samples_all_dry": false
+      }
+    ]
+  },
+  "cases": {
+    "start": {
+      "total_m": 150.748459,
+      "stations": 755,
+      "datum_m": 0.44,
+      "asphalt_vertices": 2265,
+      "unmatched_points_at_0.1mm": 0,
+      "post_instances": 60,
+      "specified_post_pairs": 30,
+      "flagged_polygons": 96,
+      "width_m": 6.1,
+      "crown_m": 0.075,
+      "max_pitch_m": 0.2,
+      "max_station_interval_m": 0.199951,
+      "inputs": {
+        "Lift centre": 47.75,
+        "Half span": 25.0,
+        "Raise by": 0.0,
+        "Posts every": 5.0,
+        "Dash length": 2.7,
+        "Dash cycle": 6.0,
+        "Show signals": true,
+        "Show markers": true
+      },
+      "largest_width_error_m": 6.16e-06,
+      "largest_crown_error_m": 4e-08,
+      "largest_clearance_error_m": 6e-08,
+      "halves": [
+        {
+          "stations": 378,
+          "centre_at_or_below": 119,
+          "edges_at_or_below": 262,
+          "low_chainage_m": 47.783661,
+          "min_crest_over_water_mm": -409.1601,
+          "min_edge_over_water_mm": -484.1601,
+          "red_vertical_extent_m": 0.2965,
+          "visibly_up": false,
+          "samples_all_dry": false
+        },
+        {
+          "stations": 377,
+          "centre_at_or_below": 91,
+          "edges_at_or_below": 210,
+          "low_chainage_m": 110.762131,
+          "min_crest_over_water_mm": -241.4527,
+          "min_edge_over_water_mm": -316.4527,
+          "red_vertical_extent_m": 0.2965,
+          "visibly_up": false,
+          "samples_all_dry": false
+        }
+      ],
+      "max_change_outside_fill_m": 0.0
+    },
+    "crest": {
+      "total_m": 150.748459,
+      "stations": 755,
+      "datum_m": 0.44,
+      "asphalt_vertices": 2265,
+      "unmatched_points_at_0.1mm": 0,
+      "post_instances": 60,
+      "specified_post_pairs": 30,
+      "flagged_polygons": 96,
+      "width_m": 6.1,
+      "crown_m": 0.075,
+      "max_pitch_m": 0.2,
+      "max_station_interval_m": 0.199951,
+      "inputs": {
+        "Lift centre": 47.75,
+        "Half span": 25.0,
+        "Raise by": 0.41,
+        "Posts every": 5.0,
+        "Dash length": 2.7,
+        "Dash cycle": 6.0,
+        "Show signals": true,
+        "Show markers": true
+      },
+      "largest_width_error_m": 6.16e-06,
+      "largest_crown_error_m": 7e-08,
+      "largest_clearance_error_m": 6e-08,
+      "halves": [
+        {
+          "stations": 378,
+          "centre_at_or_below": 0,
+          "edges_at_or_below": 116,
+          "low_chainage_m": 47.783661,
+          "min_crest_over_water_mm": 0.8399,
+          "min_edge_over_water_mm": -74.1601,
+          "red_vertical_extent_m": 0.2965,
+          "visibly_up": false,
+          "samples_all_dry": false
+        },
+        {
+          "stations": 377,
+          "centre_at_or_below": 91,
+          "edges_at_or_below": 210,
+          "low_chainage_m": 110.762131,
+          "min_crest_over_water_mm": -241.4527,
+          "min_edge_over_water_mm": -316.4527,
+          "red_vertical_extent_m": 0.2965,
+          "visibly_up": false,
+          "samples_all_dry": false
+        }
+      ],
+      "max_change_outside_fill_m": 0.0
+    },
+    "minus_one": {
+      "total_m": 150.748459,
+      "stations": 755,
+      "datum_m": 0.44,
+      "asphalt_vertices": 2265,
+      "unmatched_points_at_0.1mm": 0,
+      "post_instances": 60,
+      "specified_post_pairs": 30,
+      "flagged_polygons": 96,
+      "width_m": 6.1,
+      "crown_m": 0.075,
+      "max_pitch_m": 0.2,
+      "max_station_interval_m": 0.199951,
+      "inputs": {
+        "Lift centre": 47.75,
+        "Half span": 25.0,
+        "Raise by": 0.48,
+        "Posts every": 5.0,
+        "Dash length": 2.7,
+        "Dash cycle": 6.0,
+        "Show signals": true,
+        "Show markers": true
+      },
+      "largest_width_error_m": 6.16e-06,
+      "largest_crown_error_m": 7e-08,
+      "largest_clearance_error_m": 6e-08,
+      "halves": [
+        {
+          "stations": 378,
+          "centre_at_or_below": 0,
+          "edges_at_or_below": 24,
+          "low_chainage_m": 47.783661,
+          "min_crest_over_water_mm": 70.8399,
+          "min_edge_over_water_mm": -4.1601,
+          "red_vertical_extent_m": 0.2965,
+          "visibly_up": false,
+          "samples_all_dry": false
+        },
+        {
+          "stations": 377,
+          "centre_at_or_below": 91,
+          "edges_at_or_below": 210,
+          "low_chainage_m": 110.762131,
+          "min_crest_over_water_mm": -241.4527,
+          "min_edge_over_water_mm": -316.4527,
+          "red_vertical_extent_m": 0.2965,
+          "visibly_up": false,
+          "samples_all_dry": false
+        }
+      ],
+      "max_change_outside_fill_m": 0.0
+    },
+    "west": {
+      "total_m": 150.748459,
+      "stations": 755,
+      "datum_m": 0.44,
+      "asphalt_vertices": 2265,
+      "unmatched_points_at_0.1mm": 0,
+      "post_instances": 60,
+      "specified_post_pairs": 30,
+      "flagged_polygons": 96,
+      "width_m": 6.1,
+      "crown_m": 0.075,
+      "max_pitch_m": 0.2,
+      "max_station_interval_m": 0.199951,
+      "inputs": {
+        "Lift centre": 47.75,
+        "Half span": 25.0,
+        "Raise by": 0.49,
+        "Posts every": 5.0,
+        "Dash length": 2.7,
+        "Dash cycle": 6.0,
+        "Show signals": true,
+        "Show markers": true
+      },
+      "largest_width_error_m": 6.16e-06,
+      "largest_crown_error_m": 7e-08,
+      "largest_clearance_error_m": 6e-08,
+      "halves": [
+        {
+          "stations": 378,
+          "centre_at_or_below": 0,
+          "edges_at_or_below": 0,
+          "low_chainage_m": 47.783661,
+          "min_crest_over_water_mm": 80.8399,
+          "min_edge_over_water_mm": 5.8399,
+          "red_vertical_extent_m": 5.468817,
+          "visibly_up": true,
+          "samples_all_dry": true
+        },
+        {
+          "stations": 377,
+          "centre_at_or_below": 91,
+          "edges_at_or_below": 210,
+          "low_chainage_m": 110.762131,
+          "min_crest_over_water_mm": -241.4527,
+          "min_edge_over_water_mm": -316.4527,
+          "red_vertical_extent_m": 0.2965,
+          "visibly_up": false,
+          "samples_all_dry": false
+        }
+      ],
+      "max_change_outside_fill_m": 0.0
+    },
+    "ebb": {
+      "total_m": 150.748459,
+      "stations": 755,
+      "datum_m": 0.09,
+      "asphalt_vertices": 2265,
+      "unmatched_points_at_0.1mm": 0,
+      "post_instances": 60,
+      "specified_post_pairs": 30,
+      "flagged_polygons": 96,
+      "width_m": 6.1,
+      "crown_m": 0.075,
+      "max_pitch_m": 0.2,
+      "max_station_interval_m": 0.199951,
+      "inputs": {
+        "Lift centre": 47.75,
+        "Half span": 25.0,
+        "Raise by": 0.49,
+        "Posts every": 5.0,
+        "Dash length": 2.7,
+        "Dash cycle": 6.0,
+        "Show signals": true,
+        "Show markers": true
+      },
+      "largest_width_error_m": 6.16e-06,
+      "largest_crown_error_m": 7e-08,
+      "largest_clearance_error_m": 3e-08,
+      "halves": [
+        {
+          "stations": 378,
+          "centre_at_or_below": 0,
+          "edges_at_or_below": 0,
+          "low_chainage_m": 47.783661,
+          "min_crest_over_water_mm": 430.8399,
+          "min_edge_over_water_mm": 355.8399,
+          "red_vertical_extent_m": 5.468817,
+          "visibly_up": true,
+          "samples_all_dry": true
+        },
+        {
+          "stations": 377,
+          "centre_at_or_below": 0,
+          "edges_at_or_below": 0,
+          "low_chainage_m": 110.762131,
+          "min_crest_over_water_mm": 108.5473,
+          "min_edge_over_water_mm": 33.5473,
+          "red_vertical_extent_m": 5.468817,
+          "visibly_up": true,
+          "samples_all_dry": true
+        }
+      ]
+    },
+    "reset": {
+      "total_m": 150.748459,
+      "stations": 755,
+      "datum_m": 0.44,
+      "asphalt_vertices": 2265,
+      "unmatched_points_at_0.1mm": 0,
+      "post_instances": 60,
+      "specified_post_pairs": 30,
+      "flagged_polygons": 96,
+      "width_m": 6.1,
+      "crown_m": 0.075,
+      "max_pitch_m": 0.2,
+      "max_station_interval_m": 0.199951,
+      "inputs": {
+        "Lift centre": 47.75,
+        "Half span": 25.0,
+        "Raise by": 0.0,
+        "Posts every": 5.0,
+        "Dash length": 2.7,
+        "Dash cycle": 6.0,
+        "Show signals": true,
+        "Show markers": true
+      },
+      "largest_width_error_m": 6.16e-06,
+      "largest_crown_error_m": 4e-08,
+      "largest_clearance_error_m": 6e-08,
+      "halves": [
+        {
+          "stations": 378,
+          "centre_at_or_below": 119,
+          "edges_at_or_below": 262,
+          "low_chainage_m": 47.783661,
+          "min_crest_over_water_mm": -409.1601,
+          "min_edge_over_water_mm": -484.1601,
+          "red_vertical_extent_m": 0.2965,
+          "visibly_up": false,
+          "samples_all_dry": false
+        },
+        {
+          "stations": 377,
+          "centre_at_or_below": 91,
+          "edges_at_or_below": 210,
+          "low_chainage_m": 110.762131,
+          "min_crest_over_water_mm": -241.4527,
+          "min_edge_over_water_mm": -316.4527,
+          "red_vertical_extent_m": 0.2965,
+          "visibly_up": false,
+          "samples_all_dry": false
+        }
+      ],
+      "max_change_outside_fill_m": 0.0,
+      "restored_at_output_precision": true
+    }
+  },
+  "reuse": {
+    "initial": {
+      "total_m": 46.827904,
+      "stations": 336,
+      "datum_m": 0.44,
+      "asphalt_vertices": 1008,
+      "unmatched_points_at_0.1mm": 0,
+      "post_instances": 30,
+      "specified_post_pairs": 15,
+      "flagged_polygons": 96,
+      "width_m": 4.4,
+      "crown_m": 0.06,
+      "max_pitch_m": 0.14,
+      "max_station_interval_m": 0.139786,
+      "inputs": {
+        "Lift centre": 35.0,
+        "Half span": 10.0,
+        "Raise by": 0.0,
+        "Posts every": 3.0,
+        "Dash length": 2.7,
+        "Dash cycle": 6.0,
+        "Show signals": true,
+        "Show markers": true
+      },
+      "largest_width_error_m": 8.7e-07,
+      "largest_crown_error_m": 6e-08,
+      "largest_clearance_error_m": 1e-08,
+      "halves": [
+        {
+          "stations": 168,
+          "centre_at_or_below": 0,
+          "edges_at_or_below": 0,
+          "low_chainage_m": 10.064503,
+          "min_crest_over_water_mm": 441.0266,
+          "min_edge_over_water_mm": 381.0266,
+          "red_vertical_extent_m": 3.785361,
+          "visibly_up": true,
+          "samples_all_dry": true
+        },
+        {
+          "stations": 168,
+          "centre_at_or_below": 40,
+          "edges_at_or_below": 102,
+          "low_chainage_m": 35.505333,
+          "min_crest_over_water_mm": -203.1176,
+          "min_edge_over_water_mm": -263.1176,
+          "red_vertical_extent_m": 0.2965,
+          "visibly_up": false,
+          "samples_all_dry": false
+        }
+      ],
+      "same_node_group": true,
+      "source_polyline": [
+        [
+          -23.0,
+          0.0,
+          1.24
+        ],
+        [
+          -13.0,
+          0.8,
+          0.88
+        ],
+        [
+          -1.0,
+          4.1,
+          1.37
+        ],
+        [
+          12.0,
+          3.68,
+          0.233
+        ],
+        [
+          23.0,
+          1.3,
+          0.96
+        ]
+      ]
+    },
+    "raised": {
+      "total_m": 46.827904,
+      "stations": 336,
+      "datum_m": 0.44,
+      "asphalt_vertices": 1008,
+      "unmatched_points_at_0.1mm": 0,
+      "post_instances": 30,
+      "specified_post_pairs": 15,
+      "flagged_polygons": 96,
+      "width_m": 4.4,
+      "crown_m": 0.06,
+      "max_pitch_m": 0.14,
+      "max_station_interval_m": 0.139786,
+      "inputs": {
+        "Lift centre": 35.0,
+        "Half span": 10.0,
+        "Raise by": 0.39,
+        "Posts every": 3.0,
+        "Dash length": 2.7,
+        "Dash cycle": 6.0,
+        "Show signals": true,
+        "Show markers": true
+      },
+      "largest_width_error_m": 8.7e-07,
+      "largest_crown_error_m": 6e-08,
+      "largest_clearance_error_m": 0.0,
+      "halves": [
+        {
+          "stations": 168,
+          "centre_at_or_below": 0,
+          "edges_at_or_below": 0,
+          "low_chainage_m": 10.064503,
+          "min_crest_over_water_mm": 441.0266,
+          "min_edge_over_water_mm": 381.0266,
+          "red_vertical_extent_m": 3.785361,
+          "visibly_up": true,
+          "samples_all_dry": true
+        },
+        {
+          "stations": 168,
+          "centre_at_or_below": 0,
+          "edges_at_or_below": 0,
+          "low_chainage_m": 35.505333,
+          "min_crest_over_water_mm": 186.4164,
+          "min_edge_over_water_mm": 126.4164,
+          "red_vertical_extent_m": 3.785361,
+          "visibly_up": true,
+          "samples_all_dry": true
+        }
+      ]
+    }
+  }
+}

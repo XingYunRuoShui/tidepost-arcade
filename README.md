@@ -2,6 +2,12 @@
 
 [打开作品页](https://xingyunruoshui.github.io/tidepost-arcade/)　·　[开电车](https://xingyunruoshui.github.io/tidepost-arcade/flower-tram/)　·　[看一招四解](https://xingyunruoshui.github.io/tidepost-arcade/second-beat/#113)　·　[送三封信](https://xingyunruoshui.github.io/tidepost-arcade/cape-post/)
 
+## 西口先开 · 程序化道路
+
+[![涨潮的路上露出红白示位杆，渔船停在灯塔前](ebb/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/ebb/)
+
+涨潮盖过了通往灯塔的两段路。西边已经垫高四十八厘米，黄线也露出来了，栏杆怎么还没抬？[再垫一厘米](https://xingyunruoshui.github.io/tidepost-arcade/ebb/#gate)　·　[看两根杆](ebb/preview.mp4)
+
 ## 晒书庭 · 现代住宅
 
 [![红枫、水院与带有木百叶的装订工作间](folio/cover.webp)](https://xingyunruoshui.github.io/tidepost-arcade/folio/)
