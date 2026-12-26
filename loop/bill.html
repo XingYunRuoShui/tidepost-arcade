@@ -1,0 +1,49 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第 397 帧再拍一次　·　这一圈给谁</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#1a3439;background:#f6eacd;font:17px/1.65 'Microsoft YaHei',sans-serif}
+main{margin:0 auto;width:min(1140px,92%);padding:24px 0 4em}
+header,nav,.bar,.data{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{border-top:4px double;padding:10px 0;border-bottom:1px solid}
+a{color:inherit;text-underline-offset:.2em}
+h1{font:800 clamp(30px,4.25vw,58px)/1.18 'SimSun',serif;margin:28px 0 15px}
+nav{font-size:15px}header span{font:700 17px Georgia,serif}
+small{font:15px Consolas,monospace;letter-spacing:.025em;color:#8b3422}
+button{padding:11px 22px;border:1px solid #253234;color:inherit;background:transparent;font:700 19px 'SimSun',serif;cursor:pointer}
+button[aria-pressed=true]{background:#ad3323;color:#fff3d7}
+button:focus-visible{outline:3px solid #db7435;outline-offset:3px}
+.bar{margin:18px 0}.bar div{display:flex}
+.film{position:relative;width:100%;display:block;aspect-ratio:16/9;background:#202e32;border:6px solid #192c31}
+img{width:100%;height:100%;object-fit:cover;display:block}
+output{font:600 21px/1.45 Consolas,monospace;color:#842b1c}
+.data{justify-content:flex-start;border-bottom:1px solid #958569;padding:15px 0;margin-bottom:18px;gap:42px;flex-wrap:wrap}
+.data b{display:block;font:600 21px Consolas,monospace}
+.data div:last-child{color:#993022}
+p{margin:9px 0}details{font-size:15px}summary{cursor:pointer;font-weight:bold}
+code{font:15px Consolas,monospace;overflow-wrap:anywhere}
+@media(max-width:640px){body{font-size:15px}main{padding-top:12px}.bar{flex-wrap:wrap;gap:10px}button{padding:9px 15px;font-size:17px}.data{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.data b{font-size:18px}.film{border-width:3px}nav{font-size:13px}header span{font-size:15px}h1{margin-top:18px}output{font-size:17px}}</style></head>
+<body><main>
+<header><span>这一圈给谁</span><nav><a href="./#film">放映全片</a><a href="./#pass">看两帧交接</a></nav></header>
+<h1>只动右边的下喙</h1>
+<small>SH050　/　F0397　/　RIG_WILLOW</small>
+<p>绿头鸭咬着救生圈。把下喙打开十度，留住它的上喙、眼睛和左边那只鸟。两张都从解压后的同一份 Blender 工程里拍。</p>
+<div class="bar"><div><button id="a" aria-pressed="true">收住</button><button id="b" aria-pressed="false">打开 10°</button></div><output id="line" aria-live="polite">下喙间距　0.2387 mm</output></div>
+<div class="film"><img id="f" src="held.webp" alt="同一画面里的两只鸟和救生圈"></div>
+<div class="data"><div>左上喙<b>1.1098 mm</b></div><div>左下喙<b>1.0475 mm</b></div><div>右上喙<b>0.3137 mm</b></div><div>右下喙<b id="gap">0.2387 mm</b></div></div>
+<details><summary>在工程里重做这一帧</summary><p>Blender 5.2.4 LTS 打开 <code>01_project/WhereTheRingGoes.blend</code>。到第 397 帧，关闭渲染运动模糊，先渲一张。选 <code>RIG_WILLOW</code>，切姿态模式，选 <code>BillLower</code>，沿局部 X 轴转 −10°。只给该骨的旋转插入临时关键帧，确保 F12 重新求值后仍保持新姿态。再渲一次。不要覆盖原件。</p>
+<p>测量先把依赖图里的上下喙细分顶点变换到圈体坐标系。逐顶点计算距理想软木圆环面的有符号距离，各取最小值。中心线半径 485 毫米，管半径 85 毫米，不计外绳和扣子。这是一次单帧补拍，成片保持原动作。两版都已在渲染后读回。</p></details>
+</main>
+<script>
+const a=document.getElementById('a'),b=document.getElementById('b'),f=document.getElementById('f'),line=document.getElementById('line'),gap=document.getElementById('gap');
+const preload=new Image();preload.src='opened.webp';
+function play(open){
+ const n=open?'77.2861 mm':'0.2387 mm';
+ f.src=open?'opened.webp':'held.webp';f.alt=open?'下喙打开，上喙仍搭在圈上':'绿头鸭正咬着圈';
+ line.textContent='下喙间距　'+n;gap.textContent=n;
+ a.setAttribute('aria-pressed',String(!open));b.setAttribute('aria-pressed',String(open));
+}
+a.onclick=()=>play(false);b.onclick=()=>play(true);f.onclick=()=>play(a.getAttribute('aria-pressed')==='true');
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')play(true);if(e.key==='ArrowLeft')play(false)})
+</script></body></html>
