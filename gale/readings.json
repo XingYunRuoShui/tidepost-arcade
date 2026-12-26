@@ -1,0 +1,114 @@
+{
+  "version": "5.2.4 LTS",
+  "objects": 759,
+  "materials": 53,
+  "meshes": 385,
+  "bones": 17,
+  "collections": 12,
+  "cameras": 4,
+  "curves": 321,
+  "shape_keys": 141,
+  "drivers": 143,
+  "modifiers": 310,
+  "external": 0,
+  "animation": [
+    1,
+    144,
+    24
+  ],
+  "fixed_frame": [
+    {
+      "frame": 10,
+      "wind_ms": 0,
+      "rotor_deg": 0.0,
+      "needle_deg": -120.0,
+      "scarf_x_mm": 339.63,
+      "spindle": [
+        0.354,
+        -0.266,
+        1.68
+      ],
+      "camera": "01 | Watch"
+    },
+    {
+      "frame": 10,
+      "wind_ms": 3,
+      "rotor_deg": 101.25,
+      "needle_deg": -60.0,
+      "scarf_x_mm": 410.06,
+      "spindle": [
+        0.354,
+        -0.266,
+        1.68
+      ],
+      "camera": "01 | Watch"
+    },
+    {
+      "frame": 10,
+      "wind_ms": 6,
+      "rotor_deg": 202.5,
+      "needle_deg": 0.0,
+      "scarf_x_mm": 480.42,
+      "spindle": [
+        0.354,
+        -0.266,
+        1.68
+      ],
+      "camera": "01 | Watch"
+    },
+    {
+      "frame": 10,
+      "wind_ms": 9,
+      "rotor_deg": 303.75,
+      "needle_deg": 60.0,
+      "scarf_x_mm": 551.1,
+      "spindle": [
+        0.354,
+        -0.266,
+        1.68
+      ],
+      "camera": "01 | Watch"
+    },
+    {
+      "frame": 10,
+      "wind_ms": 12,
+      "rotor_deg": 405.0,
+      "needle_deg": 120.0,
+      "scarf_x_mm": 621.74,
+      "spindle": [
+        0.354,
+        -0.266,
+        1.68
+      ],
+      "camera": "01 | Watch"
+    }
+  ],
+  "one_second": [
+    {
+      "frame": 1,
+      "wind_ms": 6,
+      "rotor_deg": 0.0,
+      "needle_deg": 0.0,
+      "scarf_x_mm": 480.42,
+      "spindle": [
+        0.354,
+        -0.266,
+        1.68
+      ],
+      "camera": "01 | Watch"
+    },
+    {
+      "frame": 25,
+      "wind_ms": 6,
+      "rotor_deg": 540.0,
+      "needle_deg": 0.0,
+      "scarf_x_mm": 480.42,
+      "spindle": [
+        0.354,
+        -0.266,
+        1.68
+      ],
+      "camera": "01 | Watch"
+    }
+  ]
+}

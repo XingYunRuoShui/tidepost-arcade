@@ -1,0 +1,49 @@
+<!doctype html><html lang=zh-Hans>
+<head><meta charset=UTF-8><meta name=viewport content="width=device-width, initial-scale=1">
+<title>七号观测站　/　林岚值早班</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#143b49;--paper:#f6f0dd;--rust:#b4432e;--sun:#ffbe52;--line:#9cae9d}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 "Microsoft YaHei",sans-serif}
+main{width:min(1170px,92%);margin:auto}
+header,nav,.key,footer,.south,.mast,.play{display:flex;align-items:center;justify-content:space-between;gap:13px;flex-wrap:wrap}
+header{padding:12px 0;border-bottom:3px double var(--ink);font:600 13px/1.55 Consolas,monospace;letter-spacing:.05em}
+button,a{color:inherit;font:inherit;cursor:pointer}
+button{background:none;border:0;padding:.3em .5em;border-bottom:2px solid transparent}button:hover,a:hover,button[aria-pressed=true]{color:var(--rust)}button[aria-pressed=true]{border-color:currentColor}button:focus-visible,input:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+header svg{width:64px;vertical-align:middle;margin-right:8px}h1,h2{font:800 clamp(34px,4.75vw,62px)/1.31 "SimSun",serif;letter-spacing:.04em;margin:5px 0}
+article{display:grid;grid-template-columns:minmax(0,1fr) minmax(310px,.89fr);align-items:center;gap:clamp(26px,4vw,77px);margin:21px 0 28px}
+figure{margin:0;position:relative}#still,video{display:block;width:100%;max-height:calc(100svh - 148px);min-height:385px;aspect-ratio:3/4;object-fit:contain;background:#d4dfd9}
+figure:before,figure:after{content:'';position:absolute;width:16px;height:16px;border:2px solid var(--ink);pointer-events:none}figure:before{left:-5px;top:-5px;border-right:0;border-bottom:0}figure:after{right:-5px;bottom:-5px;border-left:0;border-top:0}
+[hidden]{display:none!important}
+p{margin:.6em 0}.o{font:700 13px/1.5 'Consolas',monospace;color:var(--rust);letter-spacing:.08em}
+.lede{max-width:26em;font:400 18px/1.82 "SimSun",serif;margin:.45em 0 1.25em}
+#field{padding:16px 20px 15px;background:#164957;color:#fff0d1;border-top:4px solid #f2af49}
+.dial{display:grid;grid-template-columns:1.12fr 1fr;gap:20px;margin:6px auto;align-items:center}
+#field strong{font:normal clamp(52px,6vw,84px)/1 Georgia,serif;letter-spacing:-.04em;color:#ffca6c}
+#field svg{width:100%;margin:0}#field span{font-size:14px}input{display:block;width:100%;margin:14px 0 6px;accent-color:var(--sun);cursor:ew-resize}
+.speed{display:flex;justify-content:space-between}.speed button{padding:0 5px;color:var(--paper);font:700 17px/1.6 Consolas,monospace}.speed button[aria-pressed=true],.speed button:hover{color:#ffcd71;border-color:currentColor}
+table{width:100%;border-collapse:collapse;margin:12px 0}th,td{font-weight:400;border-bottom:1px solid var(--line);padding:7px 1px;text-align:left}td{text-align:right;font-weight:700;font-family:Consolas,monospace}
+.sub{font-size:14px}.play button{background:var(--ink);color:var(--paper);padding:6px 12px}summary{cursor:pointer;font-weight:bold}details{padding:10px 0;border-top:1px solid var(--line)}code{font:15px Consolas;color:var(--rust)}footer{font:13px/1.8 Consolas,monospace;border-top:3px double var(--ink);padding:17px 0 26px;margin-top:22px}a{text-underline-offset:4px}#note{min-height:3em;margin:.37em 0 .69em}
+@media(max-width:800px){header{gap:8px}header svg{width:42px}header div{font-size:12px}nav{gap:5px}article{grid-template-columns:1fr;margin-top:14px;gap:14px}.mast{display:none}#still,video{height:51svh;min-height:295px;max-height:560px;aspect-ratio:auto}article aside{display:flex;flex-direction:column}.lede{margin:6px 0 11px;font-size:16px;line-height:1.55}.dial{grid-template-columns:1fr 1fr;margin:0}.dial svg{max-height:86px}#field{padding:10px 14px}#field strong{font-size:56px}#field input{margin-top:7px}#field span{font-size:13px}h1{font-size:35px}footer{display:block}footer a{display:block;margin:6px 0}}
+</style></head>
+<body><main><header><div><svg viewBox="0 0 78 34" fill="none" stroke="currentColor" stroke-width="2.9" aria-hidden="true"><path d="M2 10H46C60 10 60 1 53 1S46 6 46 6 M12 17H66C78 17 78 7 71 7S65 12 65 12 M4 24H36C46 24 46 33 40 33S35 29 35 29"/></svg>岛上早班　07</div><nav aria-label=更换镜头><button data-scene=wind aria-pressed=true>测风</button><button data-scene=back>背面</button><button data-scene=film>看动作</button></nav></header>
+<article><figure><img id=still src="v6.webp" width=900 height=1200 alt="岛上测风员林岚正手持三杯风速仪"><video id=movie controls playsinline muted hidden preload=metadata poster="detail.webp" src="preview.mp4"></video></figure>
+<aside><div class=mast><span class=o>值班员　林岚</span><span class=o id=mode>F010　/　01 WATCH</span></div>
+<h1>七号观测站</h1><p id=intro class=lede>天气簿上有个墨点，恰好盖住了读数。看围巾、指针和风杯，能把风速补回来吗？</p>
+<div id=panel><div id=field><div class=dial><div><div>来风　<span>m/s</span></div><strong id=windnum>6</strong></div>
+<svg viewBox="-100 -92 200 141" aria-label="表针示意"><g id=ticks></g><path d="M-4 3 0-69 4 3Z" fill="#ffb846" id=needle></path><circle r=8 fill="#f1dba2"/><circle r=3.5 fill="#143b49"/></svg></div>
+<label for=speed><span>切换第 10 帧的五次独立渲染</span></label><input id=speed type=range min=0 max=12 value=6 step=3>
+<div class=speed><button data-n=0>0</button><button data-n=3>3</button><button data-n=6>6</button><button data-n=9>9</button><button data-n=12>12</button></div></div>
+<table aria-live=polite><tr><th>风杯累计转角</th><td id=turn>202.5°</td></tr><tr><th>指针相对正上方</th><td id=angle>0°</td></tr><tr><th>第一条围巾最右端 X</th><td id=tip>480.42 mm</td></tr></table><p id=note class=sub></p></div>
+<div id=other hidden><p id=take></p><div class=play><button id=return>回到第 10 帧</button></div></div>
+<details><summary>在 Blender 里复现</summary><p>打开 <code>Station07.blend</code>，停在第 10 帧。选择 <code>01 CONTROLS</code> 中的 WIND，把自定义属性 <code>wind_ms</code> 设为 0、3、6、9 或 12。F12 渲染。画面、表针和转子都来自同一个工程。</p>
+<p>风杯一圈对应 4 米风程，指针每增加 1 米每秒顺时针走 20°。这是演示用的匀速模型。衣摆和头发由形态键偏转，未做空气动力学仿真。</p><p>复核时，留意每档风杯中心都位于 (0.354, −0.266, 1.680) 米。把头转向风杯不会影响指针。</p></details></aside></article>
+<footer><span>BLENDER 5.2.4 LTS　/　原生角色 · 分件绑定 · 144 帧</span><a href="readings.json" id=download download=readings.json>下载五档观测记录</a><a href="../#gale">潮汐邮局</a></footer></main>
+<script>
+const rows={"version":"5.2.4 LTS","objects":759,"materials":53,"meshes":385,"bones":17,"collections":12,"cameras":4,"curves":321,"shape_keys":141,"drivers":143,"modifiers":310,"external":0,"animation":[1,144,24],"fixed_frame":[{"frame":10,"wind_ms":0,"rotor_deg":0.0,"needle_deg":-120.0,"scarf_x_mm":339.63,"spindle":[0.354,-0.266,1.68],"camera":"01 | Watch"},{"frame":10,"wind_ms":3,"rotor_deg":101.25,"needle_deg":-60.0,"scarf_x_mm":410.06,"spindle":[0.354,-0.266,1.68],"camera":"01 | Watch"},{"frame":10,"wind_ms":6,"rotor_deg":202.5,"needle_deg":0.0,"scarf_x_mm":480.42,"spindle":[0.354,-0.266,1.68],"camera":"01 | Watch"},{"frame":10,"wind_ms":9,"rotor_deg":303.75,"needle_deg":60.0,"scarf_x_mm":551.1,"spindle":[0.354,-0.266,1.68],"camera":"01 | Watch"},{"frame":10,"wind_ms":12,"rotor_deg":405.0,"needle_deg":120.0,"scarf_x_mm":621.74,"spindle":[0.354,-0.266,1.68],"camera":"01 | Watch"}],"one_second":[{"frame":1,"wind_ms":6,"rotor_deg":0.0,"needle_deg":0.0,"scarf_x_mm":480.42,"spindle":[0.354,-0.266,1.68],"camera":"01 | Watch"},{"frame":25,"wind_ms":6,"rotor_deg":540.0,"needle_deg":0.0,"scarf_x_mm":480.42,"spindle":[0.354,-0.266,1.68],"camera":"01 | Watch"}]}.fixed_frame,el=x=>document.getElementById(x),s=el('speed'),film=el('movie'),pic=el('still'),pictures={"0": "v0.webp", "3": "v3.webp", "6": "v6.webp", "9": "v9.webp", "12": "v12.webp"};let value=6;
+for(let j=0;j<25;j++){const tick=document.createElementNS('http://www.w3.org/2000/svg','path');tick.setAttribute('d','M 0 -85 V '+(j%3===0?-71:-79));tick.setAttribute('stroke',j>18?'#ffae55':'#ebe3bf');tick.setAttribute('stroke-width',j%3===0?3:1.3);tick.setAttribute('transform','rotate('+(-120+j*10)+')');el('ticks').append(tick)}
+function read(n){value=n;const r=rows[n/3];s.value=n;pic.src=pictures[n];pic.alt='第 10 帧，风速 '+n+' 米每秒';el('windnum').textContent=n;el('tip').textContent=r.scarf_x_mm.toFixed(2)+' mm';el('turn').textContent=r.rotor_deg+'°';el('angle').textContent=r.needle_deg+'°';el('needle').setAttribute('transform','rotate('+r.needle_deg+')');document.querySelectorAll('.speed button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===n));s.setAttribute('aria-valuetext',n+' 米每秒');el('note').textContent=['风杯停在起点。指针指向左下方，围巾的尾端垂下来。','风杯刚转过四分之一圈。头发开始偏向右边。','指针竖直，围巾末端接近表壳。再过一秒，转子会多转一圈半。','风杯还差 56.25° 转完一整圈。看右边的发梢。','转子已经绕过起点。记录里的 405° 等于一圈再加 45°。'][n/3]}
+function show(k,play=false){const w=k==='wind',f=k==='film';el('panel').hidden=!w;el('other').hidden=w;film.hidden=!f;pic.hidden=f;document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.scene===k));if(!f)film.pause();if(w)read(value);else if(f){if(play)film.play().catch(()=>{})}else{pic.src='reverse.webp';pic.alt='第 44 帧，观测员和仪器背面'}
+el('mode').textContent=w?'F010　/　01 WATCH':f?'06 秒　/　24 FPS':'F044　/　04 REVERSE';el('intro').textContent=w?'天气簿上有个墨点，恰好盖住了读数。看围巾、指针和风杯，能把风速补回来吗？':f?'林岚先看表盘，再沿着红白杆往上看。':'转到背后，才看得见耳机的压带、发梢和领口的接缝。';el('take').textContent=f?'三台相机在第 1、52、106 帧交接。这一段只演示每秒 6 米的恒定来风，保留转头、视线与眨眼。':'用第 4 台相机单独拍下这一帧。风速每秒 6 米，手持仪器的正面朝向林岚前方。'}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{show(b.dataset.scene,true);history.replaceState(null,'','#'+b.dataset.scene)});document.querySelectorAll('.speed button').forEach(b=>b.onclick=()=>read(+b.dataset.n));s.oninput=()=>read(+s.value);el('return').onclick=()=>{show('wind');history.replaceState(null,'','#wind')};show(['back','film'].includes(location.hash.slice(1))?location.hash.slice(1):'wind')
+</script></body></html>
