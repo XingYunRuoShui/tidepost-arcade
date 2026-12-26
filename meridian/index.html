@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>子午线咖啡馆 · 杯把朝哪边</title>
+<style>
+:root{--ink:#203d33;--deep:#113a34;--tile:#eff0dd;--gold:#dca863;--cream:#f7f3e8;--sage:#c9d2bf;--copper:#96401e;--apricot:#f8ddaa;--text:#414b3e;--hint:#626855}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);font:16px/1.76 "Microsoft YaHei","PingFang SC",sans-serif;color:var(--ink)}
+a{color:inherit;text-decoration:none}h1,h2,h3,p,ul,figure{margin:0}button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #cf8243;outline-offset:5px}header,nav,.navrow,.totals,.choose,.tools,.tiles,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px}
+main,header,footer{width:min(91vw,1350px);margin:auto}
+header{height:82px;border-bottom:1px solid var(--sage)}.mark{font:bold 17px Georgia,serif;letter-spacing:.24em;display:flex;align-items:center;gap:12px}.mark svg{width:39px;height:39px}nav{font-size:14px;gap:29px}nav a:hover{color:var(--copper);text-decoration:underline;text-underline-offset:7px}
+.lead{display:grid;grid-template-columns:1fr auto;align-items:end;margin:39px 0 27px;gap:15px 30px}
+h1,h2,h3,.value{font-family:"Songti SC","Noto Serif CJK SC","SimSun",serif}
+h1{font-size:clamp(43px,5.65vw,88px);line-height:1.18;font-weight:700;letter-spacing:.029em}
+.slogan{font:italic 18px Georgia;color:var(--copper);letter-spacing:.03em;margin:0 0 9px}
+.lead p{font-size:16px;max-width:26em;color:var(--text)}.lead a,.jumper{color:var(--copper);font-size:15px;text-decoration:underline;text-underline-offset:6px}
+.photograph{position:relative;background:var(--deep)}.photograph img{display:block;width:100%;aspect-ratio:2.23/1;object-fit:cover;object-position:50% 54%}.roomcap{background:var(--deep);color:var(--apricot);padding:10px 20px;font-size:14px}.roomcap button{font-size:13px;letter-spacing:.02em;color:var(--cream)}.roomcap .navrow{flex-wrap:nowrap;gap:20px}.roomcap b{font-weight:400;color:var(--cream)}
+.line{font-family:Consolas,monospace;letter-spacing:.034em;font-variant-numeric:tabular-nums}.tiles{justify-content:flex-start;margin-top:17px;gap:11px 32px}.tiles button{padding:5px 0 7px;color:var(--hint);font-size:15px;border-bottom:2px solid transparent}.tiles button[aria-pressed=true]{font-weight:bold;border-color:var(--copper);color:var(--copper)}.tiles button:hover{color:var(--ink)}
+section{scroll-margin-top:16px}.space{padding-top:54px;margin-top:64px;border-top:1px solid var(--sage)}.eyebrow{font:13px/1.5 Georgia,serif;letter-spacing:.18em;color:var(--copper);display:flex;gap:12px;align-items:center;margin-bottom:10px}.eyebrow:before{content:'✦';font-size:18px}
+h2{font-size:clamp(31px,3.34vw,52px);line-height:1.32;letter-spacing:.013em}
+.intro{max-width:37em;color:var(--hint);font-size:16px;margin:17px 0 26px}
+#try{display:grid;grid-template-columns:1.13fr .83fr;gap:5.7%;align-items:center}.railimg img{width:100%;display:block;aspect-ratio:1.6;object-fit:cover;background:#20433b}.railimg{border-top:4px solid #bb7038}.railimg figcaption{font-size:13px;padding-top:10px;color:var(--hint)}.choose{gap:0;border:1px solid var(--deep);border-radius:3px;overflow:hidden;flex-wrap:nowrap}.choose button{flex:1;font-size:15px;padding:11px 3px;border-right:1px solid var(--deep)}.choose button:last-child{border:none}.choose button[aria-pressed=true]{background:var(--deep);color:var(--cream)}.choose button[aria-pressed=false]:hover{background:#e4e5d6}
+.totals{margin-top:24px;display:grid;grid-template-columns:1.12fr 1fr;border-top:1px solid var(--sage);border-bottom:1px solid var(--sage);padding:15px 0 16px;gap:16px}.value{display:block;font-size:34px;line-height:1.32;color:var(--copper);font-family:Georgia,serif;font-weight:400}.totals span{font-size:13px;color:var(--hint)}.result{min-height:3.6em;margin-top:16px;color:var(--ink);font-weight:500}
+.footnote{font-size:13px;color:var(--hint);margin-top:17px}#order{padding:3.46%;background:var(--deep);color:var(--cream);border:0;display:grid;grid-template-columns:1.245fr 1fr;align-items:center;gap:4.54%}
+#order video{width:100%;aspect-ratio:1.6;object-fit:contain;background:#0b2621;display:block}.orderclip .navrow{font-size:13px;margin-top:12px;color:var(--sage)}#order .eyebrow{color:var(--gold)}#order h2{font-size:clamp(28px,2.7vw,44px)}#order p{font-size:15px;color:#d9dfc9;margin:12px 0 10px}#order input{width:100%;accent-color:var(--gold);cursor:pointer}#order .tools button{padding:6px 11px;border:1px solid #688e7e;color:#f1d7a3;font-size:13px;border-radius:2px}#order button:hover{color:var(--cream);border-color:#f1d7a3}.tools{gap:7px;justify-content:flex-start}#order .metrics{font-size:14px;line-height:1.9;margin:3px 0 15px;color:#ffdc99}
+.read{display:grid;grid-template-columns:1fr 1.16fr;align-items:center;gap:4%}.read p{margin:16px 0}.read img{display:block;width:100%}.read a{margin-top:10px;display:inline-block}
+details{margin-top:20px;border-top:1px solid var(--sage);font-size:14px}summary{cursor:pointer;font-weight:bold;padding-top:15px}details table{width:100%;text-align:left;border-collapse:collapse;white-space:nowrap;margin-top:16px;font-size:13px}th,td{border-bottom:1px solid var(--sage);padding:4px 10px 4px 0}.scroll{overflow:auto}code{font:14px Consolas;color:var(--copper)}footer{padding:26px 0 35px;border-top:1px solid var(--sage);margin-top:55px;font-size:13px;color:#596450}
+dialog{width:min(94vw,1490px);padding:9px;background:var(--deep);border:none;color:var(--cream)}dialog::backdrop{background:#0c1f1ed9}dialog img{display:block;width:100%;max-height:81vh;object-fit:contain}dialog .navrow{padding:11px}
+@media(max-width:1000px){.lead{grid-template-columns:1fr 1fr}.lead h1{font-size:clamp(33px,6.1vw,57px)}.lead p{font-size:15px}.photograph img{aspect-ratio:1.85}.space{padding-top:34px;margin-top:43px}#try{grid-template-columns:1fr 1fr;gap:3%}.result{min-height:5.2em}.tiles{gap:6px 20px}#order{grid-template-columns:1fr 1fr}.tools{gap:5px}}
+@media(max-width:736px){main,header,footer{width:92vw}header{height:67px;gap:4px}.mark{font-size:14px;letter-spacing:.12em;gap:6px}.mark svg{width:28px;height:28px}nav{gap:13px;font-size:13px}nav a:first-child{display:none}.lead,#try,#order,.read{display:flex;flex-direction:column;align-items:stretch;gap:18px}.lead{margin:26px 0 19px;gap:11px}.lead h1{font-size:clamp(36px,9.6vw,59px)}.lead .slogan{font-size:16px}.photograph img{aspect-ratio:1.46}.roomcap{gap:5px;padding:12px}.roomcap .navrow{gap:14px}.roomcap .line{font-size:11px}.tiles{gap:6px 16px}.tiles button{font-size:14px}.tiles button span{display:none}#try article{order:-1}.result{min-height:0}.space{padding-top:28px;margin-top:30px}.intro{font-size:15px;margin:11px 0 16px}.choose button{font-size:14px}.totals{margin-top:16px;padding:9px 0}.value{font-size:29px}#order{padding:17px}#order video{margin:0}#order h2{font-size:28px}.tools{flex-wrap:wrap}#order .tools button{font-size:12px;padding:5px 9px}.read img{order:-1}footer{gap:8px}}
+</style></head>
+<body><header><a href="#entrance" class="mark" aria-label="Meridian 子午线咖啡馆">
+<svg width="42" height="42" viewBox="-20 -20 40 40" aria-hidden="true"><circle fill="none" stroke="#20463d" r="17"/><ellipse fill="none" stroke="#20463d" rx="8" ry="17" transform="rotate(-27)"/><path d="M-20 -4Q0 4 20 4 M-19 0Q0 6 19 0" stroke="#ab743a" fill="none"/><circle cx="-3" cy="-2" r="4" fill="#a64627"/><path fill="#a64627" d="M14 -16L15 -13L19 -12L15 -11L14 -8L13 -11L9 -12L13 -13Z"/></svg>MERIDIAN</a>
+<nav><a href="#entrance">进店</a><a href="#try">转动杯把</a><a href="#order">跟一杯咖啡</a></nav></header>
+<main>
+<section id="entrance"><div class="lead"><div><div class="slogan">A table for twelve.</div><h1>子午线咖啡馆</h1></div><div><p>窗边的客人习惯用右手。圆台转过三格时，杯把还能正对桌沿那颗红星吗？</p><a href="#try">停在第 120 帧，试试看 ↓</a></div></div>
+<figure class="photograph"><img id="hero" alt="子午线咖啡馆的天体仪和双头咖啡机"><figcaption class="roomcap navrow"><div><span class="line" id="idx">01 / 05</span>　<b id="caption">夕阳照到吧台</b></div><div class="navrow"><button id="prev" aria-label="前一张">←</button><button id="zoom">查看全图</button><button id="next" aria-label="后一张">→</button></div></figcaption></figure>
+<div class="tiles" id="views" aria-label="五个相机视角"></div></section>
+<section class="space" id="try"><figure class="railimg"><img id="handle" alt="俯看三号位的红杯"><figcaption>相机 12　/　留意右侧固定的红星、盘边白星和杯把。</figcaption></figure>
+<article><div class="eyebrow">STATION 03　/　FRAME 120</div><h2>杯子到了，杯把呢？</h2>
+<p class="intro">同一个机位，同一帧。主盘转过 90°。试着让小托盘往回转一点，再看那片叶子朝向哪里。</p>
+<div class="choose" id="choices"><button data-v="0">不回转</button><button data-v="50">回转一半</button><button data-v="100">全部回转</button></div>
+<div class="totals" aria-live="polite"><div><span>杯把与右方夹角</span><b class="value" id="deg">90°</b></div><div><span>杯心位置 · 米</span><b class="value" id="coords">1.073, 0</b></div></div>
+<p class="result" id="result"></p>
+<p class="footnote">三张图从 Blender 工程分别渲染。只有 Counterturn 参数不同，主盘的行程和取餐位没有变。</p></article></section>
+<section class="space" id="order"><div class="orderclip"><video src="preview.mp4" id="movie" controls playsinline preload="auto" poster="room.webp" aria-label="五秒钟跟拍红杯的运送过程"></video><div class="navrow"><span>Blender 5.2.4 LTS</span><span class="line">24 fps　/　00:05</span></div></div>
+<div><div class="eyebrow">ORDER 01　/　IN MOTION</div><h2>跟着红杯走五秒。</h2><p>下面是原件启用回转时的实际行程。拖动进度，看杯子怎么从入口转到东侧。</p>
+<input id="slider" type="range" min="1" max="120" value="1" aria-label="选择动画帧">
+<p id="sample" class="metrics line"></p><div class="tools"><button id="replay">从头播放</button><button data-n="1">入口</button><button data-n="43">第一格</button><button data-n="83">途中</button><button data-n="120">三号位</button></div></div></section>
+<section class="space read"><article><div class="eyebrow">THE WORKSHOP</div><h2>再多送两格。</h2>
+<p>有一种修法只在三号位有效，把红杯扭回去 90°。如果把目的地换到第五格，杯把就会多转 60°。这也是为什么检验时要把行程和朝向分开量。</p>
+<p>在原工程中，主盘牵引十二只托盘，另有独立的回转控制。红杯位置随主盘走，把手方位由真实曲线网格读出。</p>
+<details><summary>查看同帧的五次实测</summary><div class="scroll"><table><thead><tr><th>格数</th><th>回转量</th><th>杯心 X / Y（米）</th><th>把手角</th></tr></thead><tbody id="rows"></tbody></table></div><p>打开 <code>Meridian.blend</code>，在 <code>SERVICE | Control</code> 里把 <code>OrderOffset</code> 从 0 改为 2，切换 <code>Counterturn</code>。表中数值取自第 120 帧。角度按世界坐标 +X 向 +Y 为正。</p></details></article>
+<img id="plan" alt="天体仪下十二套杯碟和甜点的俯视图"></section></main>
+<footer><span>TidepostLab　·　AI 辅助原创室内场景及控制实验</span><a href="#entrance">回到门口 ↑</a></footer>
+<dialog id="light"><img id="full" alt=""><div class="navrow"><span id="imageTitle"></span><button id="hide">关闭　×</button></div></dialog>
+<script src="take.js"></script>
+<script>
+const inside=null;
+const img=name=>inside?inside[name]:name+'.webp';
+const $=x=>document.getElementById(x);
+const list=[['room','吧台','夕阳照到吧台'],['window','拱窗','靠窗的六张小圆桌'],['espresso','双头机','操作台与磨豆机'],['seating','二号桌','靠窗一本没看完的书'],['sky','俯视','天体仪下的十二只托盘']];
+let index=0;
+function scene(n){index=(n+list.length)%list.length;let [name,title,cap]=list[index];$('hero').src=img(name);$('hero').alt=cap;$('idx').textContent='0'+(index+1)+' / 05';$('caption').textContent=cap;
+Array.from($('views').children).forEach((e,j)=>e.setAttribute('aria-pressed',String(index===j)));}
+list.forEach((v,j)=>{const b=document.createElement('button');b.innerHTML='<span class="line">0'+(j+1)+'　</span>'+v[1];b.onclick=()=>scene(j);$('views').append(b)});
+$('prev').onclick=()=>scene(index-1);$('next').onclick=()=>scene(index+1);$('zoom').onclick=()=>{$('full').src=img(list[index][0]);$('imageTitle').textContent=list[index][2];$('light').showModal()};$('hide').onclick=()=>$('light').close();
+$('plan').src=img('sky');scene(0);
+const outcomes=tape.filter(r=>r[0]===120);
+function choose(v){const r=outcomes.find(y=>y[2]===0&&y[3]===v/100);$('deg').textContent=Math.round(r[6])+'°';$('coords').textContent=r[4].toFixed(3)+', '+Math.round(r[5]);$('handle').src=img('handle'+v);$('handle').alt='同帧俯视，红杯把手从正右起偏转 '+Math.round(r[6])+' 度';$('result').textContent=v===0?'杯把跟主盘一起转到上方。白星也走到盘子的右边。':v===50?'杯把朝右上。再往回转 45° 就能对准红星。':'杯把向右，正对三号位。试着切回第一张，杯心还停在同一处。';
+Array.from($('choices').children).forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.v===v)));}
+for(const el of $('choices').children)el.onclick=()=>choose(+el.dataset.v);
+choose(0);
+for(const r of outcomes){const tr=document.createElement('tr');for(let z of [r[1]+r[2],r[3]*100+'%',r[4].toFixed(4)+' / '+r[5].toFixed(4),Math.round(r[6])+'°']){let td=document.createElement('td');td.textContent=z;tr.append(td);}$('rows').append(tr);}
+const v=$('movie'),sl=$('slider');
+function read(f){const r=tape[f-1];sl.value=f;$('sample').textContent='F'+String(f).padStart(3,'0')+'　主盘 '+(r[1]*30).toFixed(1)+'°　/　杯把 '+Math.round(r[6])+'°　 ·　('+r[4].toFixed(3)+', '+r[5].toFixed(3)+') m';}
+function jump(f){v.pause();v.currentTime=(f-.72)/24;read(f)}
+sl.oninput=()=>jump(+sl.value);
+for(const e of document.querySelectorAll('[data-n]'))e.onclick=()=>jump(+e.dataset.n);
+function sync(){let f=Math.min(120,1+Math.floor(v.currentTime*24+.0001));read(f);if(!v.paused&&!v.ended)requestAnimationFrame(sync)}
+v.onplay=sync;v.onseeked=()=>{if(v.paused)read(Math.min(120,Math.floor(v.currentTime*24+.0001)+1))};v.onended=()=>read(120);
+$('replay').onclick=()=>{v.currentTime=0;v.play().catch(()=>{})};read(1);
+</script></body></html>
