@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#193b35">
+<title>先去七床　·　松手的瞬间</title>
+<style>
+:root{--paper:#fffaf0;--black:#142e2b;--green:#17645a;--teal:#008571;--lilac:#804559;--clay:#ae4e28;--pale:#dfe5d7;--line:#bdc6b8;--mono:Consolas,"SFMono-Regular",monospace}
+*{box-sizing:border-box}html{scroll-padding-top:15px}body{margin:0;background-color:#e9eee6;color:var(--black);font:16px/1.7 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}a{color:inherit;text-decoration:none}button,select{font:inherit;color:inherit;cursor:pointer}button{border:1px solid var(--line);border-radius:3px;background:transparent;padding:7px 14px;transition:background .17s}a:hover{text-decoration:underline;text-underline-offset:6px}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #ec9736;outline-offset:3px}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:"Songti SC","STSong","Noto Serif SC",serif;line-height:1.22}img,video{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}video{background:#101d1b}.wrap{max-width:1264px;margin:auto;padding-inline:36px}.mast{background:#153e38;color:#fff9ed}.mast .wrap,nav,.line,.header,.controls,.cred,.tags,.player-info,.signal,.gridnav,.rail,.facts,.inside,.snapline{display:flex;gap:15px;align-items:center;justify-content:space-between}.mast .wrap{min-height:65px}.logo{display:flex;align-items:center;gap:15px;font-weight:700;letter-spacing:.08em}.logo svg{width:38px;height:21px}.mast nav{font-size:.93rem;gap:27px}.lead{display:grid;grid-template-columns:.69fr 1.31fr;align-items:center;gap:42px;padding-block:46px 41px}.header,.tags,.controls,.gridnav,.rail,.facts,.snapline{flex-wrap:wrap}.no,.time,.seq,.stamp,.digits,.display,figcaption b,.figure-index,output{font-family:var(--mono);font-variant-numeric:tabular-nums}.no{color:var(--clay);font-weight:700;font-size:.82rem;letter-spacing:.09em}.lead h1{font-size:clamp(3.3rem,6vw,5.36rem);letter-spacing:.038em;margin:8px 0 14px}.lead h3{font-size:1.28rem;line-height:1.5}.lead p{margin-top:8px;max-width:24em}.two{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:24px;max-width:306px}.light{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;color:#fff9e2;background:#155c50;border:3px double #83a999;border-radius:5px}.light.pink{background:#884e63;border-color:#cc9a9a}.light .badge{font:400 1.79rem/1 var(--mono);letter-spacing:.07em}.light i{width:20px;height:20px;border-radius:50%;background:#532e20;border:2px solid #b49871;box-shadow:0 0 0 2px #3a2f28}.light.on i{background:#fff2bd;box-shadow:0 0 0 2px #c89957,0 0 14px #ff984f}.light:hover{filter:brightness(1.13)}.hint,figcaption,footer,.explain,.faint,.small{font-size:.88rem;line-height:1.65;color:#4c635d}.hint{font-size:.82rem;margin-top:8px}.player{min-width:0}.player-info{align-items:baseline;padding-top:10px}.player-info .time{font-size:.93rem;font-weight:600}.player-info button,.link{font-size:.87rem;letter-spacing:.025em;padding:4px 9px}.player-info button:hover,.rail button:hover,.controls button:hover,.gridnav button:hover{background:#d3e1d4}.signal{gap:8px}.header{align-items:flex-end;margin-bottom:22px}.header p{max-width:32em}h2{font-size:clamp(1.93rem,3.5vw,3.03rem);margin-top:5px}.header h2{margin-bottom:0}.spread{border-top:1px solid var(--line);padding-top:40px;margin-bottom:48px}.case{background:var(--paper);padding:24px 26px 25px;border:1px solid #c8ccbb;border-top:4px solid var(--green);box-shadow:0 4px 0 #203c3012;border-radius:5px}.rail,.controls{justify-content:start;gap:8px}.rail{padding-bottom:18px;border-bottom:1px dashed var(--line);margin-bottom:20px}.rail button{padding:7px 15px;font-size:.91rem}.rail button[aria-pressed=true],.controls button[aria-pressed=true],.gridnav button[aria-pressed=true]{background:var(--green);color:#fffdf0;border-color:var(--green)}.rail em{margin-left:auto;font-style:normal;color:var(--clay);font-size:.91rem}
+.instrument{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:center}.plate{position:relative}.plate img{background:#dedfce}.fl{position:absolute;bottom:12px;left:12px;border-radius:3px;background:#142e2be6;color:#fff7e8;padding:4px 11px;font:600 .8rem/1.6 var(--mono)}.snapline{gap:4px;margin-top:12px}.snapline button{font-size:.87rem;border-color:transparent;white-space:nowrap;padding:4px}.snapline button:hover{border-color:var(--line)}.scrubber{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding-top:7px}input[type=range]{width:100%;accent-color:var(--green);cursor:pointer;margin:0;min-height:33px}.scrubber button{padding:4px 12px;font:700 1.25rem var(--mono)}.readout{min-width:0}.readout .line{margin-bottom:6px}.stamp{font-weight:700;color:var(--black);font-size:1.08rem}.seq{font-size:.81rem;color:#67553b}.measure{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid var(--line);margin-top:9px;padding-block:11px;gap:9px}.measure>div+div{border-left:1px solid var(--line);padding-left:16px}.measure span{font-size:.85rem}.measure small{font:normal .78rem var(--mono);margin-left:4px}.digits{display:block;font-size:clamp(1.18rem,2.1vw,1.9rem);line-height:1.36;margin-top:2px}.jun{color:#006a59}.qiao{color:var(--lilac)}.chart{display:block;width:100%;height:auto;background-image:linear-gradient(to right,#21463b0b 1px,transparent 1px),linear-gradient(to bottom,#21463b0b 1px,transparent 1px);background-size:24px 24px;margin-top:10px}.chart text{font:12px var(--mono);fill:#63736a}.explain{min-height:3.1em;margin-top:9px;font-size:.91rem}.shots{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:16px}.shots button{position:relative;padding:0;overflow:hidden;background:#ddd;border:2px solid transparent;border-radius:3px}.shots button img{object-fit:cover;transition:filter .15s}.shots button:hover img{filter:brightness(1.13)}.shots button span{position:absolute;bottom:0;left:0;color:white;font:600 .76rem/1.45 var(--mono);padding:2px 6px;background:#132a2abd}.shots button[aria-pressed=true]{border:2px solid var(--clay)}.shots button[aria-pressed=true] span{background:var(--clay)}details{margin-top:19px;font-size:.89rem;color:#435952}summary{cursor:pointer;color:var(--green);font-weight:700}details p{max-width:75em;margin-top:8px}
+.portraits{display:grid;grid-template-columns:1fr 1fr;gap:22px}.npc{background:var(--paper);overflow:hidden;border-radius:4px}.who{padding:20px 23px 23px}.who .line{margin-bottom:9px}.who h3{font-size:1.47rem}.who p{font-size:.95rem;line-height:1.68}.who .no{font-size:1.28rem}.gridnav{justify-content:start;gap:9px}.gridnav button{font-size:.9rem;padding:5px 11px}.strip{margin-top:20px;display:grid;grid-template-columns:repeat(4,1fr);gap:21px 13px}.strip button{padding:0;border:none;text-align:left;display:block;min-width:0}.strip button:hover img{filter:brightness(1.067)}.strip span,.strip b{display:inline-flex;gap:6px;align-items:baseline}.strip span{margin-top:8px;font-size:.94rem;text-wrap:balance}.strip .figure-index{color:#82503b;font-size:.81rem}.strip .where{display:block;font:normal .8rem var(--mono);margin-top:3px;color:#586c60}.strip img{border-radius:2px}.strip button[hidden]{display:none}.strip button[aria-pressed=true] img{outline:3px solid var(--green);outline-offset:1px}.facts{align-items:flex-start;gap:10px 31px;margin-bottom:13px}.facts b{display:block;font:600 1.68rem var(--mono);color:var(--black)}.facts span{font-size:.84rem}.credits{border-top:1px solid var(--line);padding:22px 0 42px}.credits .faint{max-width:61em}.cred{align-items:start;gap:30px}.cred a{white-space:nowrap}
+@media(max-width:1010px){.wrap{padding-inline:22px}.lead{gap:25px;grid-template-columns: .79fr 1.21fr}.lead h1{font-size:3.75rem}.instrument{grid-template-columns:1fr 1fr;gap:17px}.case{padding:16px}.measure .digits{font-size:1.25rem}.measure>div+div{padding-left:9px}.rail em{margin-left:0}.lead p{font-size:.95rem}}
+@media(max-width:780px){.lead,.instrument{grid-template-columns:1fr}.lead{padding-block:31px;gap:17px}.lead .copy p{max-width:39em}.lead h1{font-size:3.5rem;margin-block:4px}.lead h3{font-size:1.14rem}.two{margin-top:14px;max-width:246px}.light{padding:7px 12px}.light i{width:15px;height:15px}.mast nav{gap:16px;font-size:.85rem}.mast .wrap{min-height:53px}.strip{grid-template-columns:repeat(3,1fr)}.instrument{gap:16px}.rail{margin-bottom:13px;padding-bottom:13px}.readout{display:grid;grid-template-columns:1fr}.measure .digits{font-size:1.65rem}.header{gap:10px}.chart{max-height:176px}.explain{min-height:0}.portraits{gap:12px}.who{padding:15px}.who .line{gap:8px;align-items:baseline}.who h3{font-size:1.18rem}}
+@media(max-width:540px){.wrap{padding-inline:14px}.mast .logo{font-size:.86rem;gap:8px}.mast nav{gap:12px}.mast nav a:nth-child(2){display:none}.player-info{gap:5px;flex-wrap:wrap}.player-info button{padding:3px 7px;font-size:.82rem}.player-info .time{font-size:.82rem}.spread{padding-top:28px;margin-bottom:35px}.case{padding:11px;margin-inline:-5px}.rail{gap:6px}.rail button{font-size:.84rem;padding:5px 9px}.rail em{width:100%;font-size:.78rem}.measure .digits{font-size:1.28rem}.measure small{font-size:.69rem}.measure span{font-size:.8rem}.small{font-size:.81rem}.scrubber{gap:9px}.shots{grid-template-columns:repeat(4,1fr);gap:5px}.shots button span{font-size:.65rem;padding:0 3px}.explain{font-size:.86rem}.portraits{grid-template-columns:1fr}.strip{grid-template-columns:repeat(2,1fr)}.strip span{font-size:.8rem}.strip .figure-index{font-size:.7rem}.strip .where{font-size:.72rem}.header h2{font-size:1.78rem}.cred{display:block}.facts{display:grid;grid-template-columns:1fr 1fr}.hint{font-size:.78rem}.no{font-size:.75rem}}
+</style>
+</head>
+<body id="top">
+<header class="mast"><div class="wrap"><a href="#top" class="logo"><svg viewBox="0 0 64 32" aria-hidden="true"><path d="M1 17H15L23 4L31 28L41 8L47 17H63" stroke="#ffd6a3" fill="none" stroke-width="3.8" stroke-linejoin="round"/></svg>TIDEPOST LAB</a><nav><a href="#grip">松手特写</a><a href="#cast">两位护士</a><a href="#cuts">14 镜</a></nav></div></header>
+<main class="wrap">
+<div class="lead" id="movie">
+<div class="copy"><div class="no">FIRST TO SEVEN　/　0′22″</div><h1>先去七床</h1>
+<h3>两盏呼叫灯，一支检查灯。</h3>
+<p>护士君一把握住上端，乔也抓住了下端。两人拉来扯去，谁都不肯松手。直到君抬头，看见走廊上有盏灯灭了。</p>
+<div class="two"><button id="call6" class="light" aria-label="回看片头，六号先亮"><span class="badge">06</span><i></i></button><button id="call7" class="light pink" aria-label="回看只剩七号亮起"><span class="badge">07</span><i></i></button></div>
+<div class="hint">按 06 看起因，按 07 看君为什么松手。</div></div>
+<div class="player"><video id="movieFile" src="preview.mp4" poster="107.webp" controls playsinline muted preload="metadata" aria-label="先去七床，二十二秒无声动画"></video>
+<div class="player-info"><span id="movieNow" class="time">SH010　·　F001</span><div class="signal"><button id="slower" aria-pressed="false">半速</button><button id="solo">单看放手一镜</button></div></div></div>
+</div>
+<section id="grip" class="spread">
+<div class="header"><div><span class="no">01　/　TAKE 10</span><h2>谁先把手松开了？</h2></div><p class="small">从同一支检查灯的两个握位，量到两只手各自的握心。绿色看上手，梅紫看下手。选一格停住，也可以直接看第十镜。</p></div>
+<div class="case">
+<div class="rail" id="switch"><button data-clip="let" aria-pressed="true">松手的 58 帧</button><button data-clip="pull" aria-pressed="false">拉扯的 254 帧</button><button id="watch">▶ 播放这段</button><em id="angle">机位 10　·　一镜到底</em></div>
+<div class="instrument">
+<div><figure class="plate"><img id="contact" alt="检查灯的两只手"><span id="stamp" class="fl">SH100 / F338</span></figure>
+<div class="scrubber"><button id="prev" aria-label="上一张">‹</button><input type="range" id="cadence" min="0" max="10" value="5" aria-label="选择实际画格"><button id="next" aria-label="下一张">›</button></div>
+<div class="snapline"><button id="first">握紧</button><span id="middle" class="small">拖动切换原帧</span><button id="last">已经分开</button></div></div>
+<div class="readout"><div class="line"><span class="stamp" id="what"></span><output id="frame" class="seq"></output></div>
+<div class="measure"><div class="jun"><span id="legendA">君 · 绿色上手</span><b id="topmm" class="digits"></b></div><div class="qiao"><span id="legendB">乔 · 紫色下手</span><b id="bottommm" class="digits"></b></div></div>
+<svg class="chart" id="plot" viewBox="0 0 448 160" role="img" aria-label="握位偏差随帧号变化，竖线标记当前查看的帧"></svg>
+<p class="explain" id="detail"></p></div>
+</div>
+<div id="frames" class="shots" aria-label="从原片输出的核对图"></div>
+<details><summary>这几条线是怎样量出来的？</summary>
+<p>原工程在 Blender 5.2.4 LTS 中重新打开。每帧分别读取两处灯柄标记和两只手部骨骼下的握心标记，以世界坐标求三维距离。灯柄中心的横向位置使用世界 X 坐标。图中的曲线是逐帧实测，照片取自下方列出的帧。点击“播放这段”可连续看完整动作。</p>
+<p>第 74 到 327 帧，两个握位的最大偏差为 0.0009 毫米。另把食指到小指的近节近似为短圆柱，测其与半径 21 毫米灯柄的距离。相同区间八根近节都位于柄身长度范围内，名义圆柱间距的最大绝对值为 0.0007 毫米。这里只验证指定标记和近节，拇指、衣物与外观仍要看实际镜头。</p>
+</details>
+</div>
+</section>
+<section class="spread" id="cast">
+<div class="header"><div><div class="no">02　/　THE PAIR</div><h2>袖口一青一紫</h2></div><p class="small">第一轮争抢用左右两次反打。隔着灯看对方的眼睛，灯被拉向谁，另一人的手肘就跟着伸直。</p></div>
+<div class="portraits">
+<article class="npc"><img id="jun" alt="盘发、戴金边眼镜的青衣护士君"><div class="who"><div class="line jun"><h3>君　·　上握位</h3><b class="no">06</b></div><p>第 138 帧，她把检查灯往左拉到底。后面那次抬头，只用了几帧眼神动作，手上还在用劲。</p></div></article>
+<article class="npc"><img id="qiao" alt="有雀斑和铜红短发的紫衣护士乔"><div class="who"><div class="line qiao"><h3>乔　·　下握位</h3><b class="no">07</b></div><p>第 173 帧，她把灯拉了回来。君松开后，她还在往后使劲，脚先退，空着的手才抬起来找平衡。</p></div></article>
+</div></section>
+<section class="spread" id="cuts"><div class="header"><div><span class="no">03　/　THE CUTS</span><h2>从灯号亮起到走廊远景</h2></div><p class="small">点选任一格，从该镜起点播放。远处还有一辆拐弯的布草车。看看它在哪一次拉扯中从两人之间经过。</p></div>
+<div class="gridnav" id="filter"><button data-grp="all" aria-pressed="true">全部 14 镜</button><button data-grp="in">伸手</button><button data-grp="grip">争抢</button><button data-grp="away">松手以后</button></div>
+<div class="strip" id="cutsheet"></div></section>
+</main>
+<footer class="wrap"><div class="credits"><div class="facts"><span><b>22.000 s</b>无声短片</span><span><b>24 fps</b>单时间轴 · 528 帧</span><span><b>45 + 45</b>两人原生控制骨骼</span><span><b>14</b>绑定相机</span><span><b>1536 × 864</b>原始 EXR 尺寸</span></div>
+<div class="cred"><p class="faint">TidepostLab · Blender 5.2.4 LTS。AI 辅助原创人物、动画、走廊和道具。片中场景为虚构。网页使用缩小版影片与核对图，原始工程及连续画格另随订单交付。</p><a href="#movie">回到影片 ↑</a></div></div></footer>
+<script src="signal.js"></script>
+<script>
+const inline=null;
+const $=id=>document.getElementById(id),src=key=>inline?inline[key]:key+'.webp';
+const player=$('movieFile'),shots=record.takes,pad=n=>String(n).padStart(3,'0'),getShot=n=>shots.find(k=>n>=k[1]&&n<=k[2])||shots[0];
+let lastFrame=528,slow=false,replaying=false;
+function statusOf(n){
+ let info=getShot(n);$('movieNow').textContent=info[0]+'　·　F'+pad(n)+'　'+info[3];
+ $('call6').classList.toggle('on',n>=9&&n<302);$('call7').classList.toggle('on',n>=20);
+ for(let btn of $('cutsheet').children)btn.setAttribute('aria-pressed',btn.dataset.key===info[0])
+}
+function update(){let n=Math.min(528,1+Math.floor(player.currentTime*24+.00001));if(n>lastFrame&&replaying){player.pause();player.currentTime=(lastFrame-.6)/24;replaying=false;n=lastFrame;lastFrame=528}statusOf(n)}
+player.addEventListener('timeupdate',update);player.addEventListener('seeked',update);player.addEventListener('ended',()=>{lastFrame=528;replaying=false});
+if('requestVideoFrameCallback'in player){function frame(){if(!player.paused)update();player.requestVideoFrameCallback(frame)}player.requestVideoFrameCallback(frame)}
+function watch(a,b=528){
+ lastFrame=b;replaying=b<528;player.currentTime=(a-1)/24;player.playbackRate=slow?.5:1;
+ player.play().catch(()=>{$('movieNow').textContent='请按影片播放键'});$('movie').scrollIntoView({block:'start'})
+}
+$('call6').onclick=()=>watch(1);$('call7').onclick=()=>watch(292);$('solo').onclick=()=>watch(312,369);
+$('slower').onclick=()=>{slow=!slow;player.playbackRate=slow?.5:1;$('slower').setAttribute('aria-pressed',slow);$('slower').textContent=slow?'恢复常速':'半速'};
+let mode='let',chosen=0,allowed=[];
+function graph(n){
+ const end=mode==='let'?369:327,begin=mode==='let'?312:74;const data=record.read.slice(begin-1,end);
+ const series=mode==='let'?[4,5]:[1],lo=mode==='let'?0:-150,hi=mode==='let'?Math.max(500,...data.map(v=>v[4]))*1.04:150;
+ const chart=$('plot'),x=f=>43+(f-begin)/(end-begin)*392,y=v=>130-(v-lo)*110/(hi-lo);
+ const svg=(tag,params,txt='')=>{const el=document.createElementNS('http://www.w3.org/2000/svg',tag);for(let [k,v]of Object.entries(params))el.setAttribute(k,v);el.textContent=txt;chart.appendChild(el)};
+ chart.replaceChildren();chart.setAttribute('aria-label',mode==='let'?'两手握位偏差，毫米':'检查灯中心左右位移，毫米');
+ for(let v of mode==='let'?[0,250,500]:[-125,0,125]){svg('line',{x1:43,x2:435,y1:y(v),y2:y(v),stroke:'#bcbfae','stroke-dasharray':v?'4 4':'0'});svg('text',{x:36,y:y(v)+4,'text-anchor':'end'},String(v))}
+ svg('text',{x:7,y:12},'mm');svg('text',{x:43,y:150},'F'+pad(begin));svg('text',{x:435,y:150,'text-anchor':'end'},'F'+pad(end));
+ svg('line',{x1:x(n),x2:x(n),y1:13,y2:133,stroke:'#ae4e28','stroke-width':1.52});
+ for(let ix of series){
+  const color=ix===5?'#894f6c':ix===4?'#007664':'#124a49';
+  svg('polyline',{points:data.map(r=>x(r[0])+','+y(r[ix])).join(' '),fill:'none',stroke:color,'stroke-linejoin':'round','stroke-width':2.65});
+  svg('circle',{cx:x(n),cy:y(record.read[n-1][ix]),r:4.4,fill:color,stroke:'#fffaf0','stroke-width':1.06})
+ }
+}
+function select(index){
+ chosen=Math.max(0,Math.min(allowed.length-1,index));let n=allowed[chosen],row=record.read[n-1],clip=getShot(n);
+ $('cadence').value=chosen;$('cadence').setAttribute('aria-valuetext','第 '+n+' 帧');$('prev').disabled=chosen===0;$('next').disabled=chosen===allowed.length-1;
+ $('contact').src=src(n);$('contact').alt=clip[3]+' · 第 '+n+' 帧';$('stamp').textContent=clip[0]+' / F'+pad(n);
+ $('frame').textContent='F'+pad(n)+'　/　528';$('middle').textContent='第 '+(chosen+1)+' 张，共 '+allowed.length+' 张';
+ const letgo=mode==='let';$('what').textContent=letgo?'握心离灯柄标记多远':'灯柄横向位置';
+ $('legendA').textContent=letgo?'君 · 绿色上手':'相对中央';$('legendB').textContent=letgo?'乔 · 紫色下手':'两手最大偏差';
+ $('topmm').innerHTML=(letgo?row[4].toFixed(4):(row[1]>0?'+':'')+row[1].toFixed(1))+'<small>mm</small>';
+ $('bottommm').innerHTML=(letgo?row[5]:Math.max(row[4],row[5])).toFixed(4)+'<small>mm</small>';
+ let note=letgo?(n<=327?'两人还握着同一支检查灯。君的手在上，乔的手在下。':n<339?'君的手指依次展开，绿色曲线开始升高。乔的手还贴着自己的握位。':n<346?'手指已经摊开。君的握心已离开原处，灯柄正往乔的方向移动。':'君的手停在左边，乔向右后方收。灯仍在乔手里。'):(n===138?'这一帧拉到最左，灯柄中心横坐标为 −124 毫米。':n===173?'乔把检查灯拉到最右端。两次极值的距离为 237 毫米。':'两手稳稳跟随灯柄。横坐标小于零代表向画面左侧移动，大于零代表向右。');
+ $('detail').textContent=note;graph(n);
+ for(let b of $('frames').children)b.setAttribute('aria-pressed',Number(b.dataset.n)===n);
+}
+function reset(k){
+ mode=k;const letgo=k==='let';let frames=letgo?[312,320,327,331,334,338,342,346,356,369]:[74,107,138,142,173,180,204,237,279,327];
+ allowed=frames.filter(n=>record.stills.includes(n));
+ $('cadence').max=Math.max(0,allowed.length-1);$('first').textContent=letgo?'握紧':'最左';$('last').textContent=letgo?'已经分开':'最右';
+ $('angle').textContent=letgo?'SH100　·　连续镜头':'F074 至 F327　·　跨镜头';
+ for(let btn of $('switch').children)if(btn.dataset.clip)btn.setAttribute('aria-pressed',btn.dataset.clip===mode);
+ $('frames').replaceChildren();
+ allowed.forEach((n,i)=>{const b=document.createElement('button');b.dataset.n=n;b.setAttribute('aria-label','查看第 '+n+' 帧');let img=new Image();img.alt='';img.src=src(n);b.appendChild(img);let txt=document.createElement('span');txt.textContent='F'+pad(n);b.appendChild(txt);b.onclick=()=>select(i);$('frames').appendChild(b)});
+ if(allowed.length)select(Math.max(0,allowed.indexOf(letgo?338:138)))
+}
+$('cadence').oninput=e=>select(Number(e.target.value));$('prev').onclick=()=>select(chosen-1);$('next').onclick=()=>select(chosen+1);
+$('first').onclick=()=>select(mode==='let'?allowed.indexOf(327):allowed.indexOf(138));$('last').onclick=()=>select(mode==='let'?allowed.indexOf(356):allowed.indexOf(173));
+$('watch').onclick=()=>mode==='let'?watch(312,369):watch(74,327);
+for(let b of $('switch').children)if(b.dataset.clip)b.onclick=()=>reset(b.dataset.clip);
+$('jun').src=src(142);$('qiao').src=src(180);
+for(const [i,[tag,a,b,zh,en,hero]]of shots.entries()){
+ const card=document.createElement('button');card.dataset.key=tag;card.dataset.grp=i<3?'in':i<9?'grip':'away';card.setAttribute('aria-label','播放 '+zh+' 镜头');
+ const img=document.createElement('img');img.loading='lazy';img.alt=zh;img.src=src(hero);card.appendChild(img);
+ const label=document.createElement('span');label.innerHTML='<b class="figure-index">'+tag+'</b>'+zh;card.appendChild(label);
+ const range=document.createElement('span');range.className='where';range.textContent='F'+pad(a)+' – '+pad(b);card.appendChild(range);
+ card.onclick=()=>watch(a,b);$('cutsheet').appendChild(card)
+}
+for(const btn of $('filter').children)btn.onclick=()=>{for(const b of $('filter').children)b.setAttribute('aria-pressed',b===btn);for(const b of $('cutsheet').children)b.hidden=btn.dataset.grp!=='all'&&btn.dataset.grp!==b.dataset.grp};
+reset('let');statusOf(1);
+</script>
+</body></html>
