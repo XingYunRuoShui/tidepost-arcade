@@ -1,0 +1,170 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#163738"><title>今晚七点 · 四楼见 · 第八班自由试车</title>
+<style>
+*{box-sizing:border-box}
+:root{--dark:#112e30;--under:#234c4a;--paper:#fff0c8;--copper:#dba451;--ver:#b23e23;--sans:"Microsoft YaHei","PingFang SC",sans-serif;--serif:SimSun,"Songti SC",serif}
+body{background:#0d2629;color:#f9e8bf;margin:0;font:16px/1.6 var(--sans)}
+main{display:grid;grid-template-columns:11fr 5.6fr;max-width:min(166vh,1850px);margin:auto;min-height:100vh;align-content:center}
+nav,header,.read,.meters,.strip,.cmd,.row,.foot,.rest{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.house{position:relative;align-self:center;grid-row:1;grid-column:1;min-width:0}
+canvas{display:block;width:100%;height:auto;aspect-ratio:1.1;background:#1d4544}
+#buttons{position:absolute;inset:0}
+button{cursor:pointer;font:inherit;color:inherit;background:none;line-height:1.4;padding:0;touch-action:manipulation;border:0}
+button:disabled{opacity:.53;cursor:default}button:focus-visible,a:focus-visible{outline:3px solid #f39540;outline-offset:2px}
+#buttons button{width:50%;position:absolute;height:10.4%;border:1px solid transparent;outline-offset:-3px}
+#buttons button:hover,#buttons button:focus-visible,#buttons button.pair{background:#fff4af18;border-color:#fff2b976}
+aside{min-width:0;background:#1c4543;container-type:inline-size;display:flex;flex-direction:column;border-left:5px double #e0ac53}
+.side{margin:4cqw 5cqw;display:flex;flex-direction:column;flex:auto;justify-content:space-evenly;gap:2.25cqw}
+nav{font-size:2.92cqw;color:#f2d591}
+a{color:inherit;text-underline-offset:5px}
+h1,h2,p{margin:0}
+h1{font:900 8.1cqw/1.36 var(--serif);color:#ffd88a;letter-spacing:.18em}
+h2{font:700 4.2cqw var(--serif);color:#f1e6c6}
+.meters{background:var(--dark);padding:2.35cqw 3cqw;border-bottom:1px solid #49766b}
+.meters div{display:grid;align-items:center;justify-items:center;gap:.5cqw;font:700 2.7cqw var(--sans);white-space:nowrap;color:#f2ddab}
+.meters b{font:800 6.2cqw/1.18 Georgia,serif;color:#fcca6b}.meters b.bad{color:#ff976d}
+.meters .reading b{color:#f2e5bd}
+.sheet{background:var(--paper);color:var(--dark);padding:2.35cqw 3.35cqw;box-shadow:0 .71cqw 2cqw #0c2829}
+.row{font-size:3.44cqw;gap:1.86cqw;border-bottom:1px solid #d3bd8b;min-height:9.5cqw;line-height:1.42}
+.row b{width:3cqw;font:700 3.7cqw Georgia,serif;color:#70472f}
+.row .name{width:15cqw;font-weight:750}.row .name small{display:block;font-size:2.68cqw;color:#6c4734}
+.row .way{font-size:3.3cqw;letter-spacing:.04em;font-weight:650;white-space:nowrap}
+.row .state{margin-left:auto;color:#ffefc6;background:#256456;padding:.52cqw 1.52cqw;font-size:3.19cqw}
+.state.cab{background:var(--ver)}.state.wait{background:#79441e}
+.row.gone{color:#816b4b}.gone .state{background:transparent;color:#4f513a}
+.row .size{font-size:2.85cqw;margin-left:2cqw}
+.caption{border-bottom:3px double #b3976c;color:#804c29;font-size:2.91cqw;font-weight:600}
+.read{padding-top:1.91cqw;font:600 3.02cqw var(--sans)}.read b{font-family:Consolas,monospace}
+#msg{min-height:10.9cqw;font-size:3.56cqw;line-height:1.51;font-weight:600;color:#ffe2a6}
+.cmd button{flex:1;font-size:3.52cqw;font-weight:700;background:#f5d8a3;color:#1a3130;border-radius:1cqw;box-shadow:0 .83cqw #825b3d;padding:1.78cqw .5cqw}
+.cmd button:last-child{background:#fcc259}.cmd button:enabled:hover{background:#fff5d3}
+#how,.foot{font-size:2.85cqw;line-height:1.68;color:#dccda6}
+#how{background:#112f30;padding:2.31cqw 3.1cqw}
+.foot{padding-block:1cqw}#route{white-space:nowrap;overflow-x:auto;max-width:68cqw;scrollbar-width:thin}
+@media(max-width:810px),(max-aspect-ratio:23/20){
+ main{grid-template-columns:1fr;max-width:610px;align-content:start}
+ .house{grid-row:2}.side,aside{display:contents}
+ nav,header{margin:7px 4% 0}nav{font-size:13px;grid-row:1;min-height:30px;margin:3px 4%}
+ header{grid-row:3}h1{font-size:24px}h2{font-size:17px}
+ .meters{grid-row:4;margin:5px 4%;padding:7px 9px;justify-content:space-around}
+ .meters div{font-size:12px}.meters b{font-size:21px}
+ #msg{grid-row:5;font-size:14px;min-height:42px;margin:3px 4%}
+ .cmd{grid-row:6;margin:3px 4% 11px}.cmd button{font-size:15px;padding:9px 0;box-shadow:0 3px #825b3d}
+ .sheet{grid-row:7;padding:9px 12px;margin:0 3%}
+ .row{min-height:40px;font-size:14px;gap:5px}
+ .row.caption{min-height:24px;font-size:13px}.row .name small,.row .size{font-size:12px}
+ .row .way{font-size:14px}.row .state{font-size:13px}
+ .row .name{width:49px}.row b{font-size:16px}.row .size{margin-left:0}
+ .read,.foot,#how{font-size:13px}#how{margin:4px 3%;padding:9px}.foot{margin:0 4% 10px}
+}
+</style></head>
+<body>
+<main>
+<section class="house">
+<canvas width="1100" height="1000" id="stage" role="img" aria-label="大光里过街楼，点左侧或右侧任一楼层开车"></canvas>
+<div id="buttons"></div></section>
+<aside><div class="side">
+<nav><a href="./#bridge">← 看两个开头</a><span>第八班　随便开</span></nav>
+<header><h1>四楼见</h1><h2>四楼借过</h2></header>
+<div class="meters">
+ <div>西厢到<b id="w">1</b></div><div>东厢到<b id="e">7</b></div><div class="reading">已送到<b id="count">0 / 5</b></div><div>用时 / 准点<b id="clock">0 / 21</b></div>
+</div>
+<section class="sheet">
+<div class="row caption"><span>今晚放映 · 凭票入场</span><span>每厢三格</span></div>
+<div id="roster"></div>
+<div class="read"><span>西厢 <b id="west"></b></span><span>东厢 <b id="east"></b></span></div>
+</section>
+<p id="msg" role="status">准备乘车图…</p>
+<div class="cmd"><button id="undo">退一步</button><button id="reset">从头开</button><button id="hint">问值班员</button></div>
+<p id="how">点楼层整排，或按 1 到 7 控制西厢。绳子两头的层数相加为 8。移动一层花一格钟，开门再花一格。两边先下后上，过桥的先上。队首挤不下，后面也要等。</p>
+<div class="foot"><span>西厢走过</span><span id="route"></span></div>
+<div class="foot"><a href="./#hall">放映三段邻里小事 ↗</a><span>单班试车 · 不写存档</span></div>
+</div></aside></main>
+<script src="projector.js"></script>
+<script>
+const $=id=>document.getElementById(id)
+const {pages,cols,w,h,ox,oy}=projection
+const people=[['鲁师傅','幕布','东7 ⇢ 西2',2,'东'],['顾师傅','放映机','西1 → 西6',2,'西'],['阿苹','凉茶','西4 → 西5',1,'西'],['冯姐','海报','东2 → 东5',1,'东'],['小麦','凳子','东3 → 东6',1,'东']]
+const ctx=$('stage').getContext('2d'),background=new Image(),slide=new Image()
+background.src='block.webp';slide.src='strip.webp'
+let ready=false,stack=[[0,0,'']],hold=0
+const el=(tag,cls,text)=>{let d=document.createElement(tag);d.className=cls;d.textContent=text;return d}
+function figure(panels){
+  ctx.drawImage(background,0,0)
+  panels.forEach((k,j)=>ctx.drawImage(slide,(k%cols)*w,Math.floor(k/cols)*h,w,h,ox+(j%2)*w,oy+Math.floor(j/2)*h,w,h))
+}
+function events(log){
+ let entries=[]
+ for(let i=0;i<log.length;i+=2){
+   let n=+log[i+1]-1
+   const what={a:'到了',m:'没挤上',b:'上车',w:'过桥'}
+   entries.push(people[n][0]+what[log[i]])
+ }
+ return entries.join('，')||'空开一趟门'
+}
+function paint(){
+ const [page,t,log]=stack.at(-1),[f,phase,links,panels]=pages[page],n=phase.split('4').length-1
+ if(ready)figure(panels)
+ $('w').textContent=f;$('e').textContent=8-f
+ $('count').textContent=n+' / 5';$('clock').textContent=t+' / 21';$('clock').classList.toggle('bad',t>21)
+ $('roster').replaceChildren()
+ const loads={西:0,东:0}
+ people.forEach(([name,luggage,path,k,cabin],i)=>{
+   let state=+phase[i],car=state===3?'西':cabin
+   if(state===1||state===3)loads[car]+=k
+   const desc=['候车',car+'厢','桥上等',car+'厢','到了'][state]
+   const q=el('div',state===4?'row gone':'row',''),z=el('span','name',name)
+   z.append(el('small','',luggage))
+   q.append(el('b','',i+1),z,el('span','way',path),el('span','size',k+'格'),el('span','state '+(state===2?'wait':[1,3].includes(state)?'cab':''),desc))
+   $('roster').append(q)
+ })
+ $('west').textContent=loads.西+' / 3';$('east').textContent=loads.东+' / 3'
+ $('route').textContent=stack.map(s=>pages[s[0]][0]).join(' › ');$('route').scrollLeft=$('route').scrollWidth
+ $('undo').disabled=stack.length===1;$('hint').disabled=!links.length||!ready
+ $('msg').textContent=!ready?'正在从放映室取图。':!links.length?(t===16?'最短！':t<=21?'准点。':'全员到齐。')+'共开 '+(stack.length-1)+' 次门，用 '+t+' 格。今晚七点见。':stack.length===1?'两厢都坐了人。先按楼层试试，亮红灯的要送，亮绿灯的要接。':events(log)+'。'
+ for(const b of $('buttons').children)b.disabled=!ready||!links.length
+}
+function openDoor(west){
+ const [page,t]=stack.at(-1),[f,,links]=pages[page]
+ if(!ready||!links.length||!links[west-1])return
+ const [next,log]=links[west-1]
+ stack.push([next,t+1+Math.abs(west-f),log]);paint()
+}
+function help(){
+ const [start,current]=stack.at(-1)
+ let pending=[[current,start,0]],dist=new Map([[start,current]])
+ while(pending.length){
+    pending.sort((a,b)=>b[0]-a[0])
+    let [cost,u,first]=pending.pop()
+    if(dist.get(u)!==cost)continue
+    const [f,,exits]=pages[u]
+    if(!exits.length){
+      $('msg').textContent='下一站试西 '+first+'，东 '+(8-first)+'。从现在起走最快的路线，第 '+cost+' 格收班。';return
+    }
+    exits.forEach(([v],j)=>{
+      let d=cost+Math.abs(f-j-1)+1
+      if(d>=(dist.get(v)??Infinity))return
+      dist.set(v,d);pending.push([d,v,first||j+1])
+    })
+ }
+}
+for(let j=0;j<2;j++)for(let f=7;f>=1;f--){
+ let b=el('button','',''),pair=j?8-f:f
+ b.style.top=(17.4+10.4*(7-f))+'%';b.style.left=j*50+'%';b.dataset.pair=pair
+ b.setAttribute('aria-label',(j?'东':'西')+f+'楼')
+ b.onclick=()=>openDoor(pair)
+ b.onpointerenter=e=>{if(e.pointerType!=='touch')for(let a of $('buttons').children)a.classList.toggle('pair',+a.dataset.pair===pair)}
+ b.onpointerleave=()=>{for(let a of $('buttons').children)a.classList.remove('pair')}
+ $('buttons').append(b)
+}
+$('undo').onclick=()=>{if(stack.length>1)stack.pop();paint()}
+$('reset').onclick=()=>{stack.length=1;paint()};$('hint').onclick=help
+document.addEventListener('keydown',e=>{
+ if(e.repeat||e.ctrlKey||e.altKey||e.metaKey)return
+ if(/^[1-7]$/.test(e.key)){e.preventDefault();openDoor(+e.key)}
+ if(e.code==='KeyZ')$('undo').click()
+})
+paint()
+Promise.all([background.decode(),slide.decode()]).then(()=>{ready=true;paint()}).catch(()=>{$('msg').textContent='放映图没取全。请刷新，或回到选段看短片。'})
+</script></body></html>
