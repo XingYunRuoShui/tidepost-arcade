@@ -595,7 +595,7 @@ function draw(){
 }
 function begin(first){
  g={s:Dig.start(m),map:m,family:0,book:{reduce:true},records:[],cursor:0,tool:'cut',clock:0,vert:false,
-   pick:10,screen:'pit',modal:first?'brief':'',m:null,hover:'',cursorOn:false,guide:null,message:'',banner:'',stageTime:0,review:false,badFit:null,count:v=>(v&1)+((v>>1)&1)+((v>>2)&1)}
+   pick:10,screen:'pit',modal:first?'brief':'',m:null,hover:'',cursorOn:false,guide:null,message:'',banner:'',stageTime:0,review:false,badFit:null,stamp:()=>0,count:v=>(v&1)+((v>>1)&1)+((v>>2)&1)}
  his=[];cursor=-1;remember();draw()
 }
 function remember(){
@@ -694,6 +694,6 @@ document.onkeydown=e=>{
  const tools=isDig?{Digit1:'tool:cut',Digit2:'tool:brush',Digit3:'tool:trace',KeyF:'hint',Space:'flip'}:{Digit1:'choose:0',Digit2:'choose:1',Digit3:'choose:2',KeyF:'sheet',Space:'turn:1',KeyQ:'turn:-1'}
  choose(tools[k]||({KeyH:'guide',KeyR:'retry',KeyZ:'undo',KeyY:'redo',Enter:(isDig?'soil:':'seat:')+g.pick})[k])
 }
-Promise.all([[horn,'horn'],[bluff,'bluff'],[car,'car']].map(([a,name])=>new Promise((res,rej)=>{a.onload=res;a.onerror=rej;a.src=name+'.webp'}))).then(()=>begin(true)).catch(()=>{state.textContent='首站图片加载失败，请刷新后重试。'})
+Promise.all([[horn,'horn'],[bluff,'bluff'],[car,'car']].map(([a,name])=>new Promise((res,rej)=>{a.onload=res;a.onerror=rej;a.src=name+'.webp'}))).then(()=>begin(true),()=>{state.textContent='首站图片加载失败，请刷新后重试。'}).catch(e=>{state.textContent='开工画面无法显示。请返回样片。';console.error(e)})
 
 })();</script></html>
