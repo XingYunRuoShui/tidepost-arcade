@@ -3,7 +3,7 @@ const art=null;
 const g=id=>document.getElementById(id),all=s=>[...document.querySelectorAll(s)],say=(id,v)=>g(id).textContent=v,pic=x=>art?art[x+'.webp']:x+'.webp',press=(b,v)=>b.setAttribute('aria-pressed',String(!!v));
 const takes=[
 ['look2','10　To the tree','从屋里，望到木台尽头','靠近餐厨的一侧看过去，窗格前有把柿红色的木扶手椅。远处的树在院里，檐下的两盆植物已经到门跟前。',96],
-['look0','09　From the garden','一大一小，一高一低','深色圆几顶面离地 370 毫米，浅色圆几高 99 毫米。矮桌上摞书，高桌上放绿釉瓶，叶子刚好露在座垫前。',96],
+['look0','09　From the garden','一大一小，一高一低','深色圆几顶面离地 370 毫米，浅色圆几比它再高 99 毫米。矮桌上摞书，高桌上放绿釉瓶，叶子刚好露在座垫前。',96],
 ['look3','11　Between levels','楼梯从沙发背后升起','纸灯沿挑空处往上升，公共区域顺着楼梯转入夹层。厨房沿另一侧展开，中间没有额外隔墙。',96],
 ['room1','02　Salon','向上看三盏纸灯','光从顶窗落进来。灯罩的细圈、木栏杆和踏步后的竖向格栅各自保留，视点抬高，便能看到它们的疏密。',96],
 ['room4','00　Fold','屋里还亮着灯','两组木框在外侧叠起。沿黑色导轨看向右上角，那里的小轮决定了门收拢的路线。',56]
@@ -33,3 +33,8 @@ g('movie').onclick=()=>{if(key)return stop();let start=performance.now();say('mo
 all('[data-f]').forEach(el=>el.onclick=()=>jump(+el.dataset.f));g('scrub').oninput=e=>jump(+e.target.value);
 function plates(f){jump(f);g('right').src=pic('Along'+f);g('wrong').src=pic('Drift'+f);say('rc','原件　/　偏离 '+fixed(samples[f-1][3],5)+' mm');say('wc','练习件　/　偏离 '+fixed(samples[f-1][4],3)+' mm');all('[data-shot]').forEach(el=>press(el,+el.dataset.shot===f))}
 all('[data-shot]').forEach(el=>el.onclick=()=>plates(+el.dataset.shot));plates(48);
+function light(late){
+ press(g('day'),!late);press(g('dusk'),late);g('night').src=pic(late?'twilight':'look3');g('night').alt=late?'傍晚，椅子移近桌沿，两个蓝色靠垫':'白天，扶手椅在原位';
+ g('editdata').innerHTML=[['右椅中心 X',late?'4,085 mm':'4,365 mm'],['右椅朝向 Z',late?'−43°':'−62°'],['两只靠垫',late?'Blue × 2':'Pumpkin / Olive'],['太阳强度',late?'0':'5.071']].map(q=>'<div><dt>'+q[0]+'</dt><dd>'+q[1]+'</dd></div>').join('')
+}
+g('day').onclick=()=>light(false);g('dusk').onclick=()=>light(true);light(true);
