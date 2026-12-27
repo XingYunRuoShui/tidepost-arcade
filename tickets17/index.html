@@ -1,0 +1,43 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>海湾花电 17 路 · 四张车票</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#efe8d5;color:#1c3731;font:16px/1.66 system-ui,"Microsoft YaHei",sans-serif}header,main,footer{max-width:1250px;margin:auto;padding:24px 4vw}header{display:flex;justify-content:space-between;align-items:center;gap:14px;border-bottom:1px solid #637969}header a,footer a{color:inherit;text-underline-offset:5px;text-decoration-color:#9f4d38}header b{font:800 24px Georgia;background:#a63f2d;color:#fff0ce;padding:5px 10px;margin-right:12px}header div{font-size:14px;letter-spacing:.08em}h1{font:800 clamp(28px,4.6vw,56px)/1.28 "Songti SC",SimSun,serif;letter-spacing:-.02em;margin:.1em 0 .35em}p{margin:.45em 0}.lead{color:#5b5a45;max-width:840px;font-size:16px}nav{display:grid;grid-template-columns:repeat(4,1fr);margin:22px 0;gap:14px}button{font:inherit;cursor:pointer;color:inherit;border:1px solid #8b917b;background:transparent;padding:8px 14px;text-align:left}nav button{position:relative;font-size:17px;font-weight:bold;background:#f9f3df;border:none;border-left:5px solid #9f9e80;padding:9px 15px}nav button[aria-pressed=true]{border-color:#cd6c42;background:#18483f;color:#fff3cd}small,.mono,time{font:14px/1.4 Consolas,monospace;letter-spacing:.025em}nav small{display:block;margin-bottom:3px;letter-spacing:.06em}button:hover:not(:disabled){box-shadow:inset 0 0 0 2px #bd6239}button:disabled{opacity:.4;cursor:default}
+section{display:grid;grid-template-columns:1.95fr 1fr;gap:26px}figure{margin:0;min-width:0}img{display:block;width:100%;background:#1c3731}figcaption{display:flex;justify-content:space-between;gap:6px;margin-top:12px;align-items:center}figcaption button[aria-pressed=true]{background:#1a493f;color:#f7e8c1}#position{white-space:nowrap;font-size:14px}aside{border-top:3px solid #2a5042;padding-top:14px}h2{font:700 24px/1.35 SimSun,serif;margin:8px 0 12px}#context{font-size:15px;min-height:3.5em}dl{margin:13px 0}dl div{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed #a2a18a;padding:6px 0;align-items:center;font-size:14px}dd{font-family:Consolas,monospace;font-size:16px;margin:0;text-align:right}#delta{color:#a63f2d;font-weight:bold}.mono{word-break:break-all}summary{cursor:pointer;font-weight:600}details{border-top:1px solid #91937b;padding:13px 0}pre{white-space:pre-wrap;word-break:break-word;overflow:auto;padding:16px;background:#203b36;color:#f8ebca;line-height:1.55;font-size:14px}footer{border-top:1px solid #637969;font-size:14px;padding-bottom:42px}footer p{margin-bottom:14px}footer a{display:inline-block;margin-right:24px;color:#873725}details p{max-width:950px}#locator{font-size:13px;color:#685840;margin:12px 0 20px}strong{color:#8c3527}
+@media(max-width:850px){section{grid-template-columns:1fr;gap:0}nav{grid-template-columns:1fr 1fr;gap:7px}aside{margin-bottom:10px}header div{font-size:12px}header a{font-size:13px}header,main{padding:18px 4vw}figcaption button{padding:7px 9px;font-size:14px}nav button{font-size:15px;padding:9px}#position{font-size:12px}nav small{font-size:12px}#context{min-height:0}}
+</style><header><div><b>17</b>海湾花电　随车记录</div><a href="#method">取样与复算 ↓</a></header>
+<main><h1>同一个报亭，两次递花。</h1><p class="lead">第一次进了停车区，花还在车上。第二次倒回来，报亭拿到了花。换一张票，看看错过一站和最后一秒各留下了什么。</p>
+<nav aria-label="四张事件车票">
+<button data-ticket="B135"><small>B / 0135　04.500 s</small>报亭　车没停稳</button>
+<button data-ticket="B262"><small>B / 0262　08.733 s</small>报亭　倒车补送</button>
+<button data-ticket="C390"><small>C / 0390　13.000 s</small>影院　越过一站</button>
+<button data-ticket="D1139"><small>D / 1139　37.967 s</small>钟表铺　时间到了</button>
+</nav>
+<section aria-live="polite"><figure><img id="photo" width="960" height="540" style="height:auto" alt="对应帧游戏实录"><figcaption><button id="back">前一帧</button><button id="focus">事件帧</button><button id="ahead">后一帧</button><span class="mono" id="position"></span></figcaption><div id="locator" class="mono"></div></figure>
+<aside><span id="stamp" class="mono"></span><h2 id="outcome"></h2><p id="context"></p>
+<dl><div><dt>持有按键</dt><dd id="keys"></dd></div><div><dt>刚按下 / 刚松开</dt><dd id="change"></dd></div><div><dt>距本站中心</dt><dd id="dist"></dd></div><div><dt>车速 · cm/s</dt><dd id="speed"></dd></div><div><dt>分数</dt><dd id="delta"></dd></div><div><dt>本帧事件</dt><dd id="event"></dd></div></dl></aside></section>
+<details><summary>展开这一帧的原始 JSON 记录</summary><pre id="record"></pre></details>
+<details id="method" open><summary>怎样找到同一帧</summary>
+<p>从匿名下载的固定版本中抽取 11 张录像静帧，单独转为 WebP 便于浏览。选一张车票，用左右方向键查看相邻帧。右下角显示车次和帧号。每秒 30 帧，帧号从 0 算起，表格行号从 1 算起。D1139 已是录像末帧。</p>
+<p><strong>报亭在 2,400 cm，影院在 5,870 cm，钟表铺在 9,930 cm。</strong>空格按下时，须在站牌前后 145 cm 内，且速度绝对值不超过 35 cm/s。距中心不超过 35 cm 得 120 分。前进 D，制动 A，倒车 R，递花 Space。</p>
+<p>解压后打开 view/index.html 可查四趟完整录像与索引。命令行进入含 verify.py 的目录，使用 Python 3.10 或更新版本及可在 PATH 调用的 FFmpeg、ffprobe。下列文本为下载版本的实际运行输出，环境为 Windows、Python 3.12、FFmpeg 9.0。</p>
+<pre>python verify.py
+FULL: video timestamps and ticket stamps + records
+PASS A  frames=688  edges=16  delivered=3  points=360  complete
+PASS B  frames=779  edges=16  delivered=3  points=340  complete
+PASS C  frames=565  edges=12  delivered=2  points=220  partial
+PASS D  frames=1140  edges=46  delivered=2  points=240  timeout
+PASS 3172 aligned records at 30 Hz with frame stamps</pre></details>
+</main><footer>
+<p>一套 · 四趟原始行程 · 3,172 帧 · 90 条按键变化 · 105.73 秒<br>line17-1.0.0 / bay17-evening　·　TidepostLab 使用 AI 辅助创作。四套驾驶策略输入按键，逐帧录制游戏画面与结果，未采集真人玩家数据。使用范围详见随件 SOURCES.md。</p>
+<a id="full">固定交付版本 ↗</a><a id="zip">下载四趟行程 ↗</a><a id="format">字段与票码 ↗</a><a id="source">来源与授权 ↗</a></footer>
+<script src="frames.js"></script>
+<script>
+const images=null;
+const ref='79ca2af3a97bba15fa4e7142c2d9f6ece8ffb1e4', base='https://github.com/XingYunRuoShui/line17-traces/', get=id=>document.getElementById(id), write=(k,v)=>get(k).textContent=v;
+for(let [id,u] of Object.entries({full:'tree/'+ref,zip:'archive/'+ref+'.zip',format:'blob/'+ref+'/FORMAT.md',source:'blob/'+ref+'/SOURCES.md'}))get(id).href=base+u;
+const story={B135:[2400,'按下空格时，时速仍有 22.5 公里','制动键一直按着，速度从 640 降到了 626 cm/s。车身在范围内，车速仍超过上限，花留在车上。'],B262:[2400,'车停在报亭右侧 13 厘米','回到同一个站牌，松开制动并按下空格。这次车速为零，第一格收据从 0 变成 2。'],C390:[5870,'影院的花没人拿到','前一帧距影院 627 cm，这一帧超过了 650 cm 的界线。第二格收据变成 −1，目标改为钟表铺。'],D1139:[9930,'钟表铺就在跟前','倒计时结束时，电车距站心 9 cm。最后一帧只有制动，没有按下递花键。两束已送出，第三格收据仍是 0。']};
+let active='B135',index=1;
+function choose(){let id=location.hash.slice(1);if(Object.hasOwn(group,id))active=id;render(1)}
+function render(i){const list=group[active];if(!list[i])return;index=i;const r=list[i],line=active[0],name=line+r.frame+'.webp',a=r.after,b=r.before,offset=a.x_cm-story[active][0],join=x=>x.join(' + ')||'—';get('photo').src=images?images[name]:name;get('photo').alt='海湾花电 '+line+' 车第 '+r.frame+' 帧';get('back').disabled=i===0;get('ahead').disabled=i===list.length-1;get('focus').setAttribute('aria-pressed',String(i===1));for(const btn of document.querySelectorAll('[data-ticket]'))btn.setAttribute('aria-pressed',String(active===btn.dataset.ticket));write('position',line+' / F'+String(r.frame).padStart(4,'0'));write('locator','tracks/'+line+'/frames.jsonl　行 '+(r.frame+1)+'　·　'+(r.frame/30).toFixed(3)+' s');write('stamp',r.sample_id);write('outcome',i===1?story[active][1]:i===0?'动作发生前一帧':'动作发生后一帧');write('context',i===1?story[active][2]:'对照事件帧，观察按键边沿和分数。当前三格收据为 ['+a.receipts.join(', ')+']，本趟已送出 '+a.delivered+' 束。');write('keys',join(r.held));write('change',join(r.down)+' / '+join(r.up));write('dist',(offset>0?'+':'')+offset+' cm');write('speed',b.v_cm_s+' → '+a.v_cm_s);write('delta',b.score+' → '+a.score);write('event',join(a.events.map(x=>x.kind)));write('record',JSON.stringify(r,null,2))}
+for(let btn of document.querySelectorAll('[data-ticket]'))btn.onclick=()=>{active=btn.dataset.ticket;history.replaceState(null,'','#'+active);render(1)};
+get('back').onclick=()=>render(index-1);get('ahead').onclick=()=>render(index+1);get('focus').onclick=()=>render(1);addEventListener('hashchange',choose);addEventListener('keydown',e=>{if(e.key==='ArrowRight')render(index+1);if(e.key==='ArrowLeft')render(index-1)});choose();
+</script></html>
