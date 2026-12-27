@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>半塘　·　第四步的两种走法</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f4eedf;color:#163c40;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}header,main,footer{max-width:1296px;margin:auto;padding:0 4vw}nav,nav div,footer div,.choice,.stack,.tabs{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}nav{padding:18px 0;border-bottom:1px solid #8a9583}nav b{letter-spacing:.13em;font:700 26px STKaiti,serif}nav div{gap:22px;font-size:14px}a{color:inherit;text-decoration-color:#afae8f;text-underline-offset:5px}h1,h2,p,figure,dl,dd{margin:0}h1,h2{font:600 clamp(33px,4.5vw,62px)/1.24 STKaiti,SimSun,serif}h2{font-size:clamp(28px,3.2vw,43px)}.head{display:grid;grid-template-columns:1.12fr 1fr;gap:22px;align-items:center;padding:27px 0}.head p{max-width:590px}small,.num,dd{font:15px/1.45 Consolas,monospace}.tag{font:14px/1.55 Consolas,monospace;letter-spacing:.08em;color:#96401e;margin-bottom:7px;display:block}.stage{display:grid;grid-template-columns:1.98fr 1fr;gap:29px;align-items:center}img,video{width:100%;display:block;height:auto;aspect-ratio:1.6;background:#27434a}figcaption{font-size:14px;margin-top:10px;color:#55695f}button{color:inherit;font:inherit;background:none;border:1px solid #9ba390;padding:8px 14px;cursor:pointer;text-align:left}button:hover,button[aria-pressed=true]{background:#174b4b;color:#fff2ce;border-color:#174b4b}button:focus-visible{outline:3px solid #be663a;outline-offset:3px}.choice{gap:9px;flex-wrap:nowrap;margin-top:14px}.choice button{flex:1}.choice b{font-family:Consolas,monospace;display:block;letter-spacing:.1em}dl{margin:15px 0}dl div{display:flex;gap:12px;justify-content:space-between;border-bottom:1px solid #bfbdac;padding:6px 0;align-items:center}dt{font-size:14px}dd{font:bold 18px/1.5 Consolas,monospace}#power{color:#a04524}.stack{gap:8px}.stack button{font-size:14px;border:0;border-bottom:1px solid #8e9e8e;padding:5px 10px}.panel{border-top:1px solid #839488;margin:40px 0 20px;padding-top:24px}.show{display:grid;grid-template-columns:1fr 1.37fr;align-items:center;gap:30px}.show p{margin-top:14px}.show .tabs{gap:6px;justify-content:flex-start;margin:17px 0}.show button{font-size:14px;padding:7px 10px}#reply{font-size:15px;min-height:4.8em}ol{padding-left:20px}li{margin:8px 0}details{padding:12px 0;border-top:1px solid #bab397}summary{cursor:pointer;font-weight:bold}details p{max-width:910px;margin:8px 0}pre{background:#153b40;color:#fff4cd;padding:18px;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere}footer div{font-size:14px;border-top:1px solid #6f8478;padding:18px 0 44px;margin-top:24px}.film{display:grid;grid-template-columns:1.61fr 1fr;gap:32px;align-items:center}.film p{margin-top:17px}
+@media(max-width:900px){.stage,.show,.film{grid-template-columns:1fr;gap:15px}.head{grid-template-columns:1fr;gap:13px}.show .tabs{margin-bottom:0}.stack{justify-content:flex-start}.choice{margin-top:5px}.stage aside{display:flex;flex-direction:column}.stage aside p{min-height:0}.stage aside dl{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.stage .tag{margin-top:8px}.panel{margin-top:28px}.film .txt{grid-row:1}.stack button{font-size:13px}.tabs button{flex:1}.tabs{flex-wrap:nowrap}}
+@media(max-width:550px){nav{gap:7px;padding:13px 0}nav div{gap:12px}body{font-size:15px}nav b{font-size:21px}.head{padding:18px 0}.stage aside dl{gap:0 8px}.stage dl div{gap:6px}dd,dt{font-size:14px}.choice button{padding:8px}header,main,footer{padding:0 3vw}.show .tabs{flex-wrap:wrap}.tabs button{flex-basis:40%}}
+</style><header><nav><b>半塘</b><div><a href="#four">第四步</a><a href="#river">航程</a><a href="#film">行船录像</a><a href="#check">验收</a></div></nav>
+<div class="head"><div><span class="tag">HALF POND　/　04</span><h1>水回来了，电呢？</h1></div><p>小船从西岸出发，驶进甲闸。开一次底阀，乙闸的一半水流到甲闸。接下来有两种走法。到第四步时，船位、水量和用时都一样。</p></div></header>
+<main><section class="stage" id="four"><figure><img id="mainPic" width="1248" height="780" alt="第四关两闸等高"><figcaption class="stack"><button id="open">看第二步 · 刚开底阀</button><button id="finish">看第十步 · 船到东岸</button></figcaption></figure>
+<aside><span class="tag">试着换掉第三、四步</span><div class="choice"><button id="wait"><b>RXTT</b>等两拍</button><button id="reuse"><b>RXaA</b>回一格，再加回</button></div><div aria-live="polite">
+<dl><div><dt>甲闸 / 乙闸</dt><dd id="locks"></dd></div><div><dt>边池存水</dt><dd id="pool"></dd></div><div><dt>剩余电量</dt><dd id="power"></dd></div><div><dt>最少还要</dt><dd id="left"></dd></div></dl><p id="reply"></p></div></aside></section>
+<section id="river" class="panel show"><div><span class="tag">01　/　八趟船</span><h2>过桥看这一拍</h2><p>航线从西到东依次是西岸、甲闸、乙闸、东岸。水面齐了才可以过闸。中桥还有一盏信号灯，必须在出发那一拍放行。</p>
+<div class="tabs"><button data-photo="7">头班船</button><button data-photo="4">小石桥</button><button data-photo="6">水往低处</button><button data-photo="5">两岸灯会</button></div><p id="voyage"></p></div>
+<figure><img id="still" alt="航程示例" width="1248" height="780"></figure></section>
+<section class="panel film" id="film"><figure><video controls playsinline muted preload="metadata" src="preview.mp4"></video><figcaption>24 fps　/　730 帧　·　用原生 Three.js 场景和实际规则按步还原，镜头另行调度。</figcaption></figure><div class="txt"><span class="tag">02　/　航线实录</span><h2>把水送回去</h2><p>先试那条耗电的路线。撤回两步，把它们换成等待。然后把两格水从船后送回边池，转入船下，船就能升到与东岸相同的高度。</p><p>游戏里的回水不补电。每次起水要用一格电。底阀能在两闸间直接转水，不经过边池。八关都有限定步数，过桥、灯号和留水目标一起决定路线。</p></div></section>
+<section class="panel" id="check"><span class="tag">03　/　如何验收</span><h2>同样四步，只有一条能走完</h2><ol><li>选第四关，向右、开底阀、甲闸回水、甲闸加水。提示应说明剩余资源不足。再撤回两步，等两拍。提示应说明最短还需六步。</li><li>继续向右，甲闸回两格，乙闸加两格，再向右。总计十步，边池剩一格，送达东岸。撤回最后一步可以恢复到送达之前。</li><li>第三关向右、乙闸回两格后等一次。此时等高却不能过中桥。无效操作保留时钟、步数和历史。再等两次才可以向右。</li></ol>
+<details><summary>查看已运行的行为检查</summary><p>完整开发题含起始工程、原始需求、参考实现、离线版、八组检查、试玩评分与过程记录。样片采用其中四关的静帧。下方是 Node.js 24.18.0 的执行摘录。人工试玩另核对升降、开闸、转向、回退和镜头。</p>
+<pre>node check/locks.cjs
+PASS R6 same water and clock, different remaining energy
+  route 4 RXRaaBBR 8 turns, reserve 1 power 0
+  route 8 aBBLXTLaaLRXTRaBBBRLXLaaL 25 turns, reserve 4 power 0
+PASS R7 plan quality and replay on 8 crossings
+PASS R8 current-state hint including undo and post-landing work
+8/8 groups passed</pre><p>R 和 L 表示向右和向左，A 和 B 是给两闸加水，小写是回水，X 开底阀，T 等一拍。</p></details>
+<details><summary>制作说明</summary><p>图中的木船、水轮、江南屋檐、树木、灯笼、双闸和水面由 TidepostLab 使用 AI 辅助程序建模。玩法、题面、记录和检查工具为本题制作。Three.js 0.181.2 采用 MIT 许可，随项目附许可证。这里展示的是虚构的水量谜题。</p></details>
+</section></main><footer><div><span>TidepostLab　/　半塘</span><a href="#four">回到第四步 ↑</a></div></footer>
+<script>
+const G=n=>document.getElementById(n),txt=(k,v)=>G(k).textContent=v;
+const boards=[
+['2 / 2','1 / 4','2 / 2','6 步','还有两格电。向右进乙闸，把甲闸的两格水先退到边池，给乙闸加满。最后一次向右，刚好到岸。'],
+['2 / 2','1 / 4','1 / 2','无解','只够把乙闸升到 3，东岸水位是 4。现在甲闸也没有更高的水位可供借用。只有撤回，才能找回被花掉的电。'],
+['2 / 2','1 / 4','2 / 2','6 步','开底阀前甲为 0，乙为 4。落差的一半从乙流向甲，边池没变。现在选择等两拍或回水再加水。'],
+['0 / 4','1 / 4','0 / 2','已到岸','有电的那条航线在第十步送完，省掉两次等待还能再快两步。']];
+const notes={4:'第三程，甲乙等高但桥未开。再按向右，船位和步数都应保持。',5:'第八程共三次交货。五格电全部用完，25 步到岸，边池还剩四格水。',6:'第四程，从这一池水开始。高处有四格，低处是空的。',7:'第一程只用五步。先到乙闸，再花两格电把船抬到东岸。'};
+const controls=['wait','reuse','open','finish'];
+function choose(i){controls.forEach((q,j)=>G(q).setAttribute('aria-pressed',String(i===j)));G('mainPic').src='dock'+i+'.webp';G('mainPic').alt=G(controls[i]).textContent+'的水位和电量';['locks','pool','power','left','reply'].forEach((k,j)=>txt(k,boards[i][j]))}
+controls.forEach((q,i)=>G(q).onclick=()=>choose(i));choose(0);
+function inspect(i){G('still').src='dock'+i+'.webp';txt('voyage',notes[i]);for(let b of document.querySelectorAll('[data-photo]'))b.setAttribute('aria-pressed',String(+b.dataset.photo===i))}
+for(let b of document.querySelectorAll('[data-photo]'))b.onclick=()=>inspect(+b.dataset.photo);inspect(4);
+document.querySelector('video').poster='dock6.webp'
+</script></html>
